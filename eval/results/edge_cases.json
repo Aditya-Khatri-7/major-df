@@ -5,7 +5,7 @@
   "status": 200,
   "verdict": "inconclusive",
   "detail": null,
-  "seconds": 1.6,
+  "seconds": 1.5,
   "failure": false
  },
  {
@@ -14,7 +14,7 @@
   "status": 200,
   "verdict": "inconclusive",
   "detail": null,
-  "seconds": 4.3,
+  "seconds": 2.8,
   "failure": false
  },
  {
@@ -23,7 +23,7 @@
   "status": 200,
   "verdict": "inconclusive",
   "detail": null,
-  "seconds": 11.8,
+  "seconds": 6.5,
   "failure": false
  },
  {
@@ -32,7 +32,7 @@
   "status": 200,
   "verdict": "inconclusive",
   "detail": null,
-  "seconds": 4.7,
+  "seconds": 2.4,
   "failure": false
  },
  {
@@ -41,7 +41,7 @@
   "status": 200,
   "verdict": "inconclusive",
   "detail": null,
-  "seconds": 4.8,
+  "seconds": 2.4,
   "failure": false
  },
  {
@@ -50,7 +50,7 @@
   "status": 200,
   "verdict": "inconclusive",
   "detail": null,
-  "seconds": 4.4,
+  "seconds": 2.2,
   "failure": false
  },
  {
@@ -59,7 +59,7 @@
   "status": 200,
   "verdict": "inconclusive",
   "detail": null,
-  "seconds": 4.4,
+  "seconds": 2.2,
   "failure": false
  },
  {
@@ -68,7 +68,7 @@
   "status": 200,
   "verdict": "inconclusive",
   "detail": null,
-  "seconds": 4.3,
+  "seconds": 2.2,
   "failure": false
  },
  {
@@ -77,7 +77,7 @@
   "status": 200,
   "verdict": "inconclusive",
   "detail": null,
-  "seconds": 4.4,
+  "seconds": 2.2,
   "failure": false
  },
  {
@@ -86,7 +86,7 @@
   "status": 200,
   "verdict": "no_traces",
   "detail": null,
-  "seconds": 4.3,
+  "seconds": 2.2,
   "failure": false
  },
  {
@@ -95,7 +95,7 @@
   "status": 200,
   "verdict": "inconclusive",
   "detail": null,
-  "seconds": 4.2,
+  "seconds": 2.2,
   "failure": false
  },
  {
@@ -104,7 +104,7 @@
   "status": 200,
   "verdict": "inconclusive",
   "detail": null,
-  "seconds": 4.4,
+  "seconds": 2.3,
   "failure": false
  },
  {
@@ -122,7 +122,7 @@
   "status": 200,
   "verdict": "inconclusive",
   "detail": null,
-  "seconds": 4.3,
+  "seconds": 2.2,
   "failure": false
  },
  {
@@ -131,7 +131,7 @@
   "status": 200,
   "verdict": "uncertain",
   "detail": null,
-  "seconds": 0.1,
+  "seconds": 0.0,
   "failure": false
  },
  {
@@ -176,7 +176,7 @@
   "status": 200,
   "verdict": "uncertain",
   "detail": null,
-  "seconds": 0.3,
+  "seconds": 10.5,
   "failure": false
  },
  {
@@ -185,7 +185,7 @@
   "status": 200,
   "verdict": "uncertain",
   "detail": null,
-  "seconds": 0.4,
+  "seconds": 0.5,
   "failure": false
  },
  {
@@ -203,7 +203,7 @@
   "status": 200,
   "verdict": "synthetic",
   "detail": null,
-  "seconds": 0.5,
+  "seconds": 0.6,
   "failure": false
  },
  {
@@ -212,7 +212,7 @@
   "status": 200,
   "verdict": "synthetic",
   "detail": null,
-  "seconds": 0.4,
+  "seconds": 0.3,
   "failure": false
  }
 ]
