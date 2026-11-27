@@ -38,7 +38,7 @@ from torchvision import datasets, transforms  # noqa: E402
 from tqdm import tqdm  # noqa: E402
 
 from agents.image_agent.tools.dl_classifier import IMG_SIZE, IMAGENET_MEAN, IMAGENET_STD, build_model  # noqa: E402
-from eval.datasets import IMAGE_EXTENSIONS, image_subset  # noqa: E402
+from eval.eval_datasets import IMAGE_EXTENSIONS, image_subset  # noqa: E402
 from eval.metrics import best_threshold, binary_metrics, nan_to_none, train_metrics_row  # noqa: E402
 from eval.plots import generate_report_plots, plot_training_curves  # noqa: E402
 from training.common import (EarlyStopping, History, atomic_torch_save, format_row, resolve_precision,  # noqa: E402

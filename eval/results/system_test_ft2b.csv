@@ -1,0 +1,1154 @@
+set,path,truth,verdict,detail,trufor_score,edited_area,gated
+real_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\real\test_0001_331.jpg,0,authentic,no_traces,0.002,0.0,False
+real_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\real\test_0001_1054.jpg,0,authentic,no_traces,0.005,0.0,False
+real_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\real\test_0001_1041.jpg,0,authentic,no_traces,0.127,0.0,False
+real_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\real\test_0001_497.jpg,0,authentic,no_traces,0.137,0.0156,False
+real_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\real\test_0001_170.jpg,0,authentic,no_traces,0.25,0.0292,False
+real_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\real\test_0001_985.jpg,0,authentic,no_traces,0.004,0.0,False
+real_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\real\test_0001_991.jpg,0,authentic,no_traces,0.007,0.0,False
+real_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\real\test_0001_593.jpg,0,synthetic,ai_generated,0.246,0.0149,False
+real_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\real\test_0001_737.jpg,0,uncertain,inconclusive,0.005,0.0,False
+real_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\real\test_0001_1030.jpg,0,authentic,no_traces,0.105,0.0,False
+real_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\real\test_0001_976.jpg,0,uncertain,inconclusive,0.036,0.0,False
+real_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\real\test_0001_956.jpg,0,authentic,no_traces,0.501,0.2612,False
+real_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\real\test_0001_1039.jpg,0,authentic,no_traces,0.021,0.0,False
+real_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\real\test_0001_732.jpg,0,uncertain,inconclusive,0.056,0.0,True
+real_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\real\test_0001_1245.jpg,0,uncertain,inconclusive,0.638,0.4269,False
+real_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\real\test_0001_936.jpg,0,authentic,no_traces,0.019,0.0,False
+real_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\real\test_0001_139.jpg,0,authentic,no_traces,0.008,0.0,False
+real_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\real\test_0001_716.jpg,0,uncertain,inconclusive,0.067,0.0,False
+real_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\real\test_0001_867.jpg,0,authentic,no_traces,0.069,0.0,False
+real_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\real\test_0001_516.jpg,0,uncertain,inconclusive,0.04,0.0,False
+real_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\real\test_0001_25.jpg,0,authentic,no_traces,0.481,0.0965,False
+real_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\real\test_0001_684.jpg,0,authentic,no_traces,0.002,0.0,False
+real_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\real\test_0001_851.jpg,0,authentic,no_traces,0.265,0.0019,False
+real_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\real\test_0001_39.jpg,0,authentic,no_traces,0.315,0.0328,False
+real_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\real\test_0001_341.jpg,0,authentic,no_traces,0.002,0.0,False
+real_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\real\test_0001_180.jpg,0,authentic,no_traces,0.012,0.0,False
+real_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\real\test_0001_1102.jpg,0,synthetic,ai_edited,0.881,0.2229,False
+real_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\real\test_0001_493.jpg,0,authentic,no_traces,0.009,0.0,False
+real_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\real\test_0001_883.jpg,0,authentic,no_traces,0.731,0.2655,False
+real_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\real\test_0001_214.jpg,0,authentic,no_traces,0.008,0.0,False
+real_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\real\test_0001_186.jpg,0,authentic,no_traces,0.001,0.0,False
+real_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\real\test_0001_815.jpg,0,synthetic,ai_edited,0.839,0.3654,False
+real_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\real\test_0001_1155.jpg,0,authentic,no_traces,0.004,0.0,False
+real_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\real\test_0001_645.jpg,0,authentic,no_traces,0.018,0.0,False
+real_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\real\test_0001_606.jpg,0,authentic,no_traces,0.001,0.0,False
+real_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\real\test_0001_551.jpg,0,authentic,no_traces,0.009,0.0,False
+real_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\real\test_0001_1241.jpg,0,authentic,no_traces,0.018,0.0,False
+real_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\real\test_0001_1123.jpg,0,uncertain,inconclusive,0.544,0.13,False
+real_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\real\test_0001_590.jpg,0,authentic,no_traces,0.072,0.0,False
+real_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\real\test_0001_84.jpg,0,authentic,no_traces,0.008,0.0,False
+real_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\real\test_0001_1009.jpg,0,authentic,no_traces,0.0,0.0,False
+real_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\real\test_0001_143.jpg,0,uncertain,inconclusive,0.008,0.0,True
+real_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\real\test_0001_1176.jpg,0,uncertain,inconclusive,0.535,0.197,False
+real_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\real\test_0001_1168.jpg,0,authentic,no_traces,0.007,0.0,False
+real_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\real\test_0001_632.jpg,0,authentic,no_traces,0.004,0.0,False
+real_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\real\test_0001_231.jpg,0,uncertain,inconclusive,0.001,0.0,False
+real_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\real\test_0001_91.jpg,0,uncertain,inconclusive,0.029,0.0,False
+real_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\real\test_0001_426.jpg,0,uncertain,inconclusive,0.01,0.0,False
+real_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\real\test_0001_1194.jpg,0,uncertain,inconclusive,0.016,0.0018,False
+real_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\real\test_0001_831.jpg,0,uncertain,inconclusive,0.007,0.0,False
+real_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\real\test_0001_128.jpg,0,authentic,no_traces,0.228,0.0339,False
+real_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\real\test_0001_1196.jpg,0,authentic,no_traces,0.042,0.0,False
+real_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\real\test_0001_307.jpg,0,authentic,no_traces,0.01,0.0,False
+real_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\real\test_0001_626.jpg,0,uncertain,inconclusive,0.16,0.004,False
+real_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\real\test_0001_670.jpg,0,authentic,no_traces,0.277,0.1002,False
+real_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\real\test_0001_62.jpg,0,authentic,no_traces,0.002,0.0,False
+real_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\real\test_0001_846.jpg,0,authentic,no_traces,0.003,0.0,False
+real_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\real\test_0001_1211.jpg,0,uncertain,inconclusive,0.003,0.0,False
+real_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\real\test_0001_809.jpg,0,uncertain,inconclusive,0.29,0.0547,False
+real_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\real\test_0001_177.jpg,0,authentic,no_traces,0.006,0.0,False
+real_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\real\test_0001_892.jpg,0,authentic,no_traces,0.009,0.0,False
+real_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\real\test_0001_604.jpg,0,authentic,no_traces,0.053,0.0002,False
+real_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\real\test_0001_1170.jpg,0,uncertain,inconclusive,0.176,0.0188,False
+real_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\real\test_0001_938.jpg,0,authentic,no_traces,0.002,0.0,False
+real_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\real\test_0001_843.jpg,0,authentic,no_traces,0.071,0.0,False
+real_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\real\test_0001_0.jpg,0,authentic,no_traces,0.007,0.0,False
+real_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\real\test_0001_230.jpg,0,authentic,no_traces,0.006,0.0,False
+real_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\real\test_0001_989.jpg,0,authentic,no_traces,0.181,0.0179,False
+real_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\real\test_0001_320.jpg,0,authentic,no_traces,0.006,0.0,False
+real_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\real\test_0001_381.jpg,0,authentic,no_traces,0.006,0.0,False
+real_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\real\test_0001_322.jpg,0,uncertain,inconclusive,0.075,0.0,True
+real_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\real\test_0001_594.jpg,0,authentic,no_traces,0.12,0.0085,False
+real_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\real\test_0001_255.jpg,0,authentic,no_traces,0.006,0.0,False
+real_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\real\test_0001_776.jpg,0,synthetic,ai_edited,0.9,0.4444,False
+real_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\real\test_0001_640.jpg,0,authentic,no_traces,0.674,0.2427,False
+real_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\real\test_0001_701.jpg,0,authentic,no_traces,0.746,0.0585,False
+real_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\real\test_0001_138.jpg,0,authentic,no_traces,0.003,0.0,False
+real_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\real\test_0001_23.jpg,0,authentic,no_traces,0.029,0.0,False
+real_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\real\test_0001_1118.jpg,0,uncertain,inconclusive,0.113,0.0027,False
+real_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\real\test_0001_530.jpg,0,authentic,no_traces,0.001,0.0001,False
+real_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\real\test_0001_1062.jpg,0,authentic,no_traces,0.189,0.0233,False
+real_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\real\test_0001_1156.jpg,0,authentic,no_traces,0.198,0.0,False
+real_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\real\test_0001_1070.jpg,0,authentic,no_traces,0.007,0.0,False
+real_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\real\test_0001_668.jpg,0,authentic,no_traces,0.47,0.1141,False
+real_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\real\test_0001_1242.jpg,0,uncertain,inconclusive,0.045,0.0,False
+real_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\real\test_0001_589.jpg,0,authentic,no_traces,0.1,0.0103,False
+real_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\real\test_0001_375.jpg,0,authentic,no_traces,0.002,0.0,False
+real_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\real\test_0001_1045.jpg,0,authentic,no_traces,0.024,0.0,False
+real_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\real\test_0001_455.jpg,0,authentic,no_traces,0.536,0.1762,False
+real_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\real\test_0001_874.jpg,0,uncertain,inconclusive,0.037,0.0,False
+real_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\real\test_0001_949.jpg,0,authentic,no_traces,0.386,0.2245,False
+real_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\real\test_0001_799.jpg,0,synthetic,ai_edited,0.945,0.0107,False
+real_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\real\test_0001_95.jpg,0,authentic,no_traces,0.048,0.0019,False
+real_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\real\test_0001_707.jpg,0,authentic,no_traces,0.695,0.0894,False
+real_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\real\test_0001_1003.jpg,0,authentic,no_traces,0.577,0.0863,False
+real_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\real\test_0001_534.jpg,0,authentic,no_traces,0.446,0.1802,False
+real_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\real\test_0001_633.jpg,0,authentic,no_traces,0.244,0.0459,False
+real_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\real\test_0001_564.jpg,0,authentic,no_traces,0.004,0.0,False
+real_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\real\test_0001_560.jpg,0,authentic,no_traces,0.001,0.0,False
+real_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\real\test_0001_205.jpg,0,authentic,no_traces,0.001,0.0,False
+real_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\real\test_0001_221.jpg,0,authentic,no_traces,0.281,0.0441,False
+real_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\real\test_0001_1106.jpg,0,uncertain,inconclusive,0.025,0.0,True
+real_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\real\test_0001_495.jpg,0,uncertain,inconclusive,0.544,0.1931,False
+real_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\real\test_0001_390.jpg,0,authentic,no_traces,0.111,0.0,False
+real_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\real\test_0001_1066.jpg,0,authentic,no_traces,0.02,0.0,False
+real_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\real\test_0001_1153.jpg,0,authentic,no_traces,0.002,0.0,False
+real_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\real\test_0001_368.jpg,0,uncertain,inconclusive,0.015,0.0,False
+real_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\real\test_0001_618.jpg,0,authentic,no_traces,0.002,0.0,False
+real_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\real\test_0001_869.jpg,0,authentic,no_traces,0.002,0.0,False
+real_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\real\test_0001_293.jpg,0,authentic,no_traces,0.568,0.2304,False
+real_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\real\test_0001_133.jpg,0,synthetic,ai_generated,0.344,0.0229,False
+real_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\real\test_0001_447.jpg,0,authentic,no_traces,0.005,0.0,False
+real_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\real\test_0001_498.jpg,0,authentic,no_traces,0.002,0.0,False
+real_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\real\test_0001_727.jpg,0,authentic,no_traces,0.373,0.0649,False
+real_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\real\test_0001_900.jpg,0,authentic,no_traces,0.001,0.0,False
+real_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\real\test_0001_1027.jpg,0,authentic,no_traces,0.001,0.0,False
+real_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\real\test_0001_550.jpg,0,authentic,no_traces,0.007,0.0,False
+real_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\real\test_0001_738.jpg,0,authentic,no_traces,0.066,0.0441,False
+real_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\real\test_0001_695.jpg,0,uncertain,inconclusive,0.055,0.0,True
+real_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\real\test_0001_32.jpg,0,authentic,no_traces,0.016,0.0,False
+real_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\real\test_0001_499.jpg,0,authentic,no_traces,0.002,0.0,False
+real_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\real\test_0001_1165.jpg,0,uncertain,inconclusive,0.183,0.0,True
+real_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\real\test_0001_130.jpg,0,uncertain,inconclusive,0.028,0.0,True
+real_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\real\test_0001_335.jpg,0,authentic,no_traces,0.015,0.0,False
+real_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\real\test_0001_183.jpg,0,authentic,no_traces,0.019,0.0001,False
+real_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\real\test_0001_259.jpg,0,authentic,no_traces,0.061,0.0,False
+real_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\real\test_0001_901.jpg,0,uncertain,inconclusive,0.048,0.0002,False
+real_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\real\test_0001_52.jpg,0,authentic,no_traces,0.015,0.0,False
+real_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\real\test_0001_1147.jpg,0,uncertain,inconclusive,0.422,0.0981,False
+real_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\real\test_0001_1209.jpg,0,authentic,no_traces,0.002,0.0,False
+real_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\real\test_0001_1228.jpg,0,authentic,no_traces,0.008,0.0,False
+real_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\real\test_0001_722.jpg,0,authentic,no_traces,0.115,0.0073,False
+real_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\real\test_0001_804.jpg,0,authentic,no_traces,0.007,0.0,False
+real_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\real\test_0001_832.jpg,0,uncertain,inconclusive,0.274,0.0609,False
+real_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\real\test_0001_913.jpg,0,uncertain,inconclusive,0.076,0.0,False
+real_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\real\test_0001_207.jpg,0,authentic,no_traces,0.024,0.0,False
+real_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\real\test_0001_278.jpg,0,authentic,no_traces,0.056,0.0,False
+real_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\real\test_0001_1065.jpg,0,authentic,no_traces,0.002,0.0004,False
+real_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\real\test_0001_167.jpg,0,authentic,no_traces,0.243,0.0265,False
+real_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\real\test_0001_742.jpg,0,synthetic,ai_edited,0.996,0.0319,False
+real_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\real\test_0001_699.jpg,0,authentic,no_traces,0.003,0.0,False
+real_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\real\test_0001_11.jpg,0,authentic,no_traces,0.002,0.0,False
+real_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\real\test_0001_299.jpg,0,authentic,no_traces,0.535,0.1212,False
+real_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\real\test_0001_19.jpg,0,authentic,no_traces,0.005,0.0,False
+real_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\real\test_0001_444.jpg,0,uncertain,inconclusive,0.052,0.0,True
+real_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\real\test_0001_779.jpg,0,authentic,no_traces,0.001,0.0,False
+real_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\real\test_0001_1217.jpg,0,authentic,no_traces,0.003,0.0,False
+real_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\real\test_0001_1072.jpg,0,authentic,no_traces,0.084,0.0197,False
+real_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\real\test_0001_295.jpg,0,authentic,no_traces,0.003,0.0,False
+real_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\real\test_0001_1201.jpg,0,authentic,no_traces,0.001,0.0,False
+real_mllm,D:\!Forensics agent\data\raw\mllm_gen\images\Real\Texture Images\0854.jpg,0,authentic,no_traces,0.011,0.0,False
+real_mllm,D:\!Forensics agent\data\raw\mllm_gen\images\Real\Hybrid Images\0677.png,0,synthetic,ai_generated,0.003,0.0,False
+real_mllm,D:\!Forensics agent\data\raw\mllm_gen\images\Real\Structure Images\2184.jpeg,0,authentic,no_traces,0.0,0.0,False
+real_mllm,D:\!Forensics agent\data\raw\mllm_gen\images\Real\Hybrid Images\0900.jpg,0,authentic,no_traces,0.066,0.0108,False
+real_mllm,D:\!Forensics agent\data\raw\mllm_gen\images\Real\Texture Images\0828.jpg,0,authentic,no_traces,0.037,0.0,False
+real_mllm,D:\!Forensics agent\data\raw\mllm_gen\images\Real\Texture Images\2044.jpg,0,authentic,no_traces,0.238,0.01,False
+real_mllm,D:\!Forensics agent\data\raw\mllm_gen\images\Real\Hybrid Images\0380.png,0,uncertain,inconclusive,0.012,0.0,False
+real_mllm,D:\!Forensics agent\data\raw\mllm_gen\images\Real\Structure Images\1338.jpeg,0,synthetic,ai_generated,0.007,0.0,False
+real_mllm,D:\!Forensics agent\data\raw\mllm_gen\images\Real\Hybrid Images\0086.jpg,0,authentic,no_traces,0.603,0.045,False
+real_mllm,D:\!Forensics agent\data\raw\mllm_gen\images\Real\Texture Images\1304.jpg,0,authentic,no_traces,0.005,0.0,False
+real_mllm,D:\!Forensics agent\data\raw\mllm_gen\images\Real\Hybrid Images\0698.jpg,0,authentic,no_traces,0.027,0.0,False
+real_mllm,D:\!Forensics agent\data\raw\mllm_gen\images\Real\Structure Images\0895.jpeg,0,authentic,no_traces,0.545,0.1684,False
+real_mllm,D:\!Forensics agent\data\raw\mllm_gen\images\Real\Structure Images\2333.jpeg,0,uncertain,inconclusive,0.006,0.0,False
+real_mllm,D:\!Forensics agent\data\raw\mllm_gen\images\Real\Hybrid Images\2120.jpg,0,authentic,no_traces,0.025,0.0,False
+real_mllm,D:\!Forensics agent\data\raw\mllm_gen\images\Real\Hybrid Images\2037.jpg,0,authentic,no_traces,0.023,0.0,False
+real_mllm,D:\!Forensics agent\data\raw\mllm_gen\images\Real\Texture Images\0403.jpg,0,authentic,no_traces,0.072,0.0001,False
+real_mllm,D:\!Forensics agent\data\raw\mllm_gen\images\Real\Hybrid Images\2777.jpg,0,uncertain,inconclusive,0.085,0.0,True
+real_mllm,D:\!Forensics agent\data\raw\mllm_gen\images\Real\Hybrid Images\2338.jpg,0,authentic,no_traces,0.441,0.0525,False
+real_mllm,D:\!Forensics agent\data\raw\mllm_gen\images\Real\Structure Images\0025.jpeg,0,uncertain,inconclusive,0.022,0.0,False
+real_mllm,D:\!Forensics agent\data\raw\mllm_gen\images\Real\Structure Images\1786.jpeg,0,authentic,no_traces,0.005,0.0,False
+real_mllm,D:\!Forensics agent\data\raw\mllm_gen\images\Real\Texture Images\0472.jpg,0,authentic,no_traces,0.054,0.0,False
+real_mllm,D:\!Forensics agent\data\raw\mllm_gen\images\Real\Texture Images\1930.jpg,0,uncertain,inconclusive,0.165,0.0015,True
+real_mllm,D:\!Forensics agent\data\raw\mllm_gen\images\Real\Hybrid Images\0960.png,0,authentic,no_traces,0.001,0.0,False
+real_mllm,D:\!Forensics agent\data\raw\mllm_gen\images\Real\Texture Images\2323.jpg,0,authentic,no_traces,0.015,0.0,False
+real_mllm,D:\!Forensics agent\data\raw\mllm_gen\images\Real\Hybrid Images\0149.jpg,0,authentic,no_traces,0.003,0.0,False
+real_mllm,D:\!Forensics agent\data\raw\mllm_gen\images\Real\Structure Images\0972.jpeg,0,uncertain,inconclusive,0.004,0.0,False
+real_mllm,D:\!Forensics agent\data\raw\mllm_gen\images\Real\Structure Images\2279.jpeg,0,authentic,no_traces,0.009,0.0,False
+real_mllm,D:\!Forensics agent\data\raw\mllm_gen\images\Real\Texture Images\1227.jpg,0,authentic,no_traces,0.212,0.0143,False
+real_mllm,D:\!Forensics agent\data\raw\mllm_gen\images\Real\Hybrid Images\1953.jpg,0,uncertain,inconclusive,0.291,0.1434,False
+real_mllm,D:\!Forensics agent\data\raw\mllm_gen\images\Real\Texture Images\0514.jpg,0,authentic,no_traces,0.335,0.0253,False
+real_mllm,D:\!Forensics agent\data\raw\mllm_gen\images\Real\Hybrid Images\2743.png,0,authentic,no_traces,0.001,0.0,False
+real_mllm,D:\!Forensics agent\data\raw\mllm_gen\images\Real\Structure Images\1096.jpeg,0,authentic,no_traces,0.039,0.0,False
+real_mllm,D:\!Forensics agent\data\raw\mllm_gen\images\Real\Hybrid Images\1541.jpg,0,uncertain,inconclusive,0.016,0.0,False
+real_mllm,D:\!Forensics agent\data\raw\mllm_gen\images\Real\Texture Images\2618.jpg,0,uncertain,inconclusive,0.044,0.0,True
+real_mllm,D:\!Forensics agent\data\raw\mllm_gen\images\Real\Structure Images\0579.jpeg,0,authentic,no_traces,0.007,0.0,False
+real_mllm,D:\!Forensics agent\data\raw\mllm_gen\images\Real\Hybrid Images\0797.jpg,0,authentic,no_traces,0.58,0.0759,False
+real_mllm,D:\!Forensics agent\data\raw\mllm_gen\images\Real\Texture Images\1195.jpg,0,authentic,no_traces,0.015,0.0,False
+real_mllm,D:\!Forensics agent\data\raw\mllm_gen\images\Real\Hybrid Images\2234.jpg,0,authentic,no_traces,0.232,0.0031,False
+real_mllm,D:\!Forensics agent\data\raw\mllm_gen\images\Real\Hybrid Images\2559.png,0,authentic,no_traces,0.002,0.0,False
+real_mllm,D:\!Forensics agent\data\raw\mllm_gen\images\Real\Texture Images\0599.jpg,0,authentic,no_traces,0.004,0.0,False
+real_mllm,D:\!Forensics agent\data\raw\mllm_gen\images\Real\Texture Images\2401.jpg,0,authentic,no_traces,0.025,0.0,False
+real_mllm,D:\!Forensics agent\data\raw\mllm_gen\images\Real\Hybrid Images\2471.jpg,0,authentic,no_traces,0.004,0.0,False
+real_mllm,D:\!Forensics agent\data\raw\mllm_gen\images\Real\Texture Images\0213.jpg,0,uncertain,inconclusive,0.022,0.0,False
+real_mllm,D:\!Forensics agent\data\raw\mllm_gen\images\Real\Hybrid Images\2237.jpg,0,authentic,no_traces,0.087,0.0,False
+real_mllm,D:\!Forensics agent\data\raw\mllm_gen\images\Real\Texture Images\2811.jpg,0,authentic,no_traces,0.155,0.021,False
+real_mllm,D:\!Forensics agent\data\raw\mllm_gen\images\Real\Texture Images\2566.jpg,0,authentic,no_traces,0.044,0.0,False
+real_mllm,D:\!Forensics agent\data\raw\mllm_gen\images\Real\Hybrid Images\0889.jpg,0,uncertain,inconclusive,0.093,0.0,False
+real_mllm,D:\!Forensics agent\data\raw\mllm_gen\images\Real\Texture Images\0024.jpg,0,authentic,no_traces,0.004,0.0,False
+real_mllm,D:\!Forensics agent\data\raw\mllm_gen\images\Real\Structure Images\1662.jpeg,0,authentic,no_traces,0.003,0.0,False
+real_mllm,D:\!Forensics agent\data\raw\mllm_gen\images\Real\Texture Images\2380.jpg,0,authentic,no_traces,0.488,0.0851,False
+real_mllm,D:\!Forensics agent\data\raw\mllm_gen\images\Real\Texture Images\0345.jpg,0,authentic,no_traces,0.074,0.0151,False
+real_mllm,D:\!Forensics agent\data\raw\mllm_gen\images\Real\Hybrid Images\0214.jpg,0,synthetic,ai_edited,0.9,0.0757,False
+real_mllm,D:\!Forensics agent\data\raw\mllm_gen\images\Real\Texture Images\0818.jpg,0,authentic,no_traces,0.054,0.0,False
+real_mllm,D:\!Forensics agent\data\raw\mllm_gen\images\Real\Hybrid Images\2680.png,0,authentic,no_traces,0.671,0.1196,False
+real_mllm,D:\!Forensics agent\data\raw\mllm_gen\images\Real\Structure Images\0148.jpeg,0,authentic,no_traces,0.005,0.0,False
+real_mllm,D:\!Forensics agent\data\raw\mllm_gen\images\Real\Texture Images\1553.jpg,0,authentic,no_traces,0.049,0.0,False
+real_mllm,D:\!Forensics agent\data\raw\mllm_gen\images\Real\Structure Images\1075.jpeg,0,uncertain,inconclusive,0.005,0.0,False
+real_mllm,D:\!Forensics agent\data\raw\mllm_gen\images\Real\Texture Images\1448.jpg,0,authentic,no_traces,0.154,0.0119,False
+real_mllm,D:\!Forensics agent\data\raw\mllm_gen\images\Real\Hybrid Images\1492.png,0,authentic,no_traces,0.005,0.0,False
+real_mllm,D:\!Forensics agent\data\raw\mllm_gen\images\Real\Texture Images\0538.jpg,0,authentic,no_traces,0.423,0.0816,False
+real_mllm,D:\!Forensics agent\data\raw\mllm_gen\images\Real\Texture Images\2099.jpg,0,uncertain,inconclusive,0.133,0.0,True
+real_mllm,D:\!Forensics agent\data\raw\mllm_gen\images\Real\Hybrid Images\1211.jpg,0,uncertain,inconclusive,0.291,0.0493,False
+real_mllm,D:\!Forensics agent\data\raw\mllm_gen\images\Real\Hybrid Images\1865.jpg,0,uncertain,inconclusive,0.484,0.0321,False
+real_mllm,D:\!Forensics agent\data\raw\mllm_gen\images\Real\Structure Images\2431.jpeg,0,authentic,no_traces,0.026,0.0,False
+real_mllm,D:\!Forensics agent\data\raw\mllm_gen\images\Real\Structure Images\1481.jpeg,0,authentic,no_traces,0.005,0.0,False
+real_mllm,D:\!Forensics agent\data\raw\mllm_gen\images\Real\Structure Images\2543.jpeg,0,uncertain,inconclusive,0.013,0.0,False
+real_mllm,D:\!Forensics agent\data\raw\mllm_gen\images\Real\Structure Images\0166.jpeg,0,authentic,no_traces,0.011,0.0,False
+real_mllm,D:\!Forensics agent\data\raw\mllm_gen\images\Real\Structure Images\1806.jpeg,0,uncertain,inconclusive,0.014,0.0,False
+real_mllm,D:\!Forensics agent\data\raw\mllm_gen\images\Real\Hybrid Images\0948.png,0,authentic,no_traces,0.002,0.0,False
+real_mllm,D:\!Forensics agent\data\raw\mllm_gen\images\Real\Texture Images\0371.jpg,0,synthetic,ai_generated,0.05,0.0,False
+real_mllm,D:\!Forensics agent\data\raw\mllm_gen\images\Real\Texture Images\2563.jpg,0,synthetic,ai_edited,0.911,0.0738,False
+real_mllm,D:\!Forensics agent\data\raw\mllm_gen\images\Real\Texture Images\1566.jpg,0,authentic,no_traces,0.015,0.0,False
+real_mllm,D:\!Forensics agent\data\raw\mllm_gen\images\Real\Structure Images\0564.jpeg,0,authentic,no_traces,0.034,0.0,False
+real_mllm,D:\!Forensics agent\data\raw\mllm_gen\images\Real\Texture Images\2259.jpg,0,authentic,no_traces,0.011,0.0,False
+real_mllm,D:\!Forensics agent\data\raw\mllm_gen\images\Real\Structure Images\0182.jpeg,0,authentic,no_traces,0.033,0.0,False
+real_mllm,D:\!Forensics agent\data\raw\mllm_gen\images\Real\Texture Images\2917.jpg,0,authentic,no_traces,0.062,0.0,False
+real_mllm,D:\!Forensics agent\data\raw\mllm_gen\images\Real\Hybrid Images\1893.png,0,authentic,no_traces,0.577,0.0323,False
+real_mllm,D:\!Forensics agent\data\raw\mllm_gen\images\Real\Texture Images\2112.jpg,0,authentic,no_traces,0.009,0.0,False
+real_mllm,D:\!Forensics agent\data\raw\mllm_gen\images\Real\Texture Images\2634.jpg,0,uncertain,inconclusive,0.035,0.0,True
+real_mllm,D:\!Forensics agent\data\raw\mllm_gen\images\Real\Hybrid Images\0530.jpeg,0,synthetic,ai_generated,0.051,0.0,False
+real_mllm,D:\!Forensics agent\data\raw\mllm_gen\images\Real\Structure Images\2882.jpeg,0,authentic,no_traces,0.008,0.0,False
+real_mllm,D:\!Forensics agent\data\raw\mllm_gen\images\Real\Texture Images\1440.jpg,0,authentic,no_traces,0.035,0.0,False
+real_mllm,D:\!Forensics agent\data\raw\mllm_gen\images\Real\Hybrid Images\0254.jpg,0,authentic,no_traces,0.008,0.0,False
+real_mllm,D:\!Forensics agent\data\raw\mllm_gen\images\Real\Hybrid Images\2025.jpg,0,authentic,no_traces,0.318,0.073,False
+real_mllm,D:\!Forensics agent\data\raw\mllm_gen\images\Real\Texture Images\2124.jpg,0,authentic,no_traces,0.004,0.0,False
+real_mllm,D:\!Forensics agent\data\raw\mllm_gen\images\Real\Structure Images\0658.jpeg,0,authentic,no_traces,0.008,0.0,False
+real_mllm,D:\!Forensics agent\data\raw\mllm_gen\images\Real\Hybrid Images\0738.jpg,0,authentic,no_traces,0.134,0.0225,False
+real_mllm,D:\!Forensics agent\data\raw\mllm_gen\images\Real\Structure Images\2160.jpeg,0,authentic,no_traces,0.007,0.0,False
+real_mllm,D:\!Forensics agent\data\raw\mllm_gen\images\Real\Texture Images\2142.jpg,0,uncertain,inconclusive,0.02,0.0,False
+real_mllm,D:\!Forensics agent\data\raw\mllm_gen\images\Real\Texture Images\2798.jpg,0,uncertain,inconclusive,0.423,0.1062,False
+real_mllm,D:\!Forensics agent\data\raw\mllm_gen\images\Real\Structure Images\2686.jpeg,0,authentic,no_traces,0.004,0.0,False
+real_mllm,D:\!Forensics agent\data\raw\mllm_gen\images\Real\Hybrid Images\0593.jpg,0,authentic,no_traces,0.0,0.0,False
+real_mllm,D:\!Forensics agent\data\raw\mllm_gen\images\Real\Structure Images\1249.jpeg,0,authentic,no_traces,0.009,0.0,False
+real_mllm,D:\!Forensics agent\data\raw\mllm_gen\images\Real\Texture Images\1866.jpg,0,authentic,no_traces,0.053,0.0,False
+real_mllm,D:\!Forensics agent\data\raw\mllm_gen\images\Real\Hybrid Images\0701.png,0,authentic,no_traces,0.006,0.0,False
+real_mllm,D:\!Forensics agent\data\raw\mllm_gen\images\Real\Hybrid Images\2859.png,0,authentic,no_traces,0.001,0.0,False
+real_mllm,D:\!Forensics agent\data\raw\mllm_gen\images\Real\Texture Images\1321.jpg,0,authentic,no_traces,0.027,0.0,False
+real_mllm,D:\!Forensics agent\data\raw\mllm_gen\images\Real\Texture Images\1528.jpg,0,authentic,no_traces,0.01,0.0,False
+real_mllm,D:\!Forensics agent\data\raw\mllm_gen\images\Real\Structure Images\2855.jpeg,0,authentic,no_traces,0.027,0.0,False
+real_mllm,D:\!Forensics agent\data\raw\mllm_gen\images\Real\Structure Images\2112.jpeg,0,authentic,no_traces,0.01,0.0,False
+real_mllm,D:\!Forensics agent\data\raw\mllm_gen\images\Real\Texture Images\0985.jpg,0,authentic,no_traces,0.14,0.0,False
+real_mllm,D:\!Forensics agent\data\raw\mllm_gen\images\Real\Texture Images\2929.jpg,0,synthetic,ai_edited,0.991,0.0453,False
+real_mllm,D:\!Forensics agent\data\raw\mllm_gen\images\Real\Hybrid Images\2506.png,0,authentic,no_traces,0.0,0.0,False
+real_mllm,D:\!Forensics agent\data\raw\mllm_gen\images\Real\Texture Images\0701.jpg,0,authentic,no_traces,0.091,0.0013,False
+real_mllm,D:\!Forensics agent\data\raw\mllm_gen\images\Real\Texture Images\1356.jpg,0,authentic,no_traces,0.008,0.0,False
+real_mllm,D:\!Forensics agent\data\raw\mllm_gen\images\Real\Hybrid Images\1937.png,0,authentic,no_traces,0.002,0.0,False
+real_mllm,D:\!Forensics agent\data\raw\mllm_gen\images\Real\Structure Images\2681.jpeg,0,uncertain,inconclusive,0.007,0.0,False
+real_mllm,D:\!Forensics agent\data\raw\mllm_gen\images\Real\Texture Images\0051.jpg,0,authentic,no_traces,0.118,0.0012,False
+real_mllm,D:\!Forensics agent\data\raw\mllm_gen\images\Real\Structure Images\2436.jpeg,0,authentic,no_traces,0.0,0.0,False
+real_mllm,D:\!Forensics agent\data\raw\mllm_gen\images\Real\Hybrid Images\1045.jpg,0,authentic,no_traces,0.015,0.0,False
+real_mllm,D:\!Forensics agent\data\raw\mllm_gen\images\Real\Structure Images\2740.jpeg,0,authentic,no_traces,0.007,0.0,False
+real_mllm,D:\!Forensics agent\data\raw\mllm_gen\images\Real\Texture Images\2868.jpg,0,uncertain,inconclusive,0.007,0.0,False
+real_mllm,D:\!Forensics agent\data\raw\mllm_gen\images\Real\Structure Images\2244.jpeg,0,authentic,no_traces,0.015,0.0,False
+real_mllm,D:\!Forensics agent\data\raw\mllm_gen\images\Real\Texture Images\1614.jpg,0,authentic,no_traces,0.015,0.0,False
+real_mllm,D:\!Forensics agent\data\raw\mllm_gen\images\Real\Structure Images\2674.jpeg,0,authentic,no_traces,0.005,0.0,False
+real_mllm,D:\!Forensics agent\data\raw\mllm_gen\images\Real\Hybrid Images\0901.png,0,authentic,no_traces,0.004,0.0,False
+real_mllm,D:\!Forensics agent\data\raw\mllm_gen\images\Real\Texture Images\1522.jpg,0,uncertain,inconclusive,0.042,0.0,False
+real_mllm,D:\!Forensics agent\data\raw\mllm_gen\images\Real\Hybrid Images\2146.png,0,authentic,no_traces,0.0,0.0,False
+real_mllm,D:\!Forensics agent\data\raw\mllm_gen\images\Real\Structure Images\0787.jpeg,0,authentic,no_traces,0.048,0.0,False
+real_mllm,D:\!Forensics agent\data\raw\mllm_gen\images\Real\Texture Images\1458.jpg,0,authentic,no_traces,0.358,0.0809,False
+real_mllm,D:\!Forensics agent\data\raw\mllm_gen\images\Real\Texture Images\2159.jpg,0,synthetic,ai_edited,0.996,0.0052,False
+real_mllm,D:\!Forensics agent\data\raw\mllm_gen\images\Real\Texture Images\2598.jpg,0,authentic,no_traces,0.044,0.0,False
+real_mllm,D:\!Forensics agent\data\raw\mllm_gen\images\Real\Structure Images\1782.jpeg,0,uncertain,inconclusive,0.01,0.0,False
+real_mllm,D:\!Forensics agent\data\raw\mllm_gen\images\Real\Texture Images\2150.jpg,0,authentic,no_traces,0.003,0.0,False
+real_mllm,D:\!Forensics agent\data\raw\mllm_gen\images\Real\Hybrid Images\1160.jpg,0,authentic,no_traces,0.692,0.0432,False
+real_mllm,D:\!Forensics agent\data\raw\mllm_gen\images\Real\Texture Images\0497.jpg,0,authentic,no_traces,0.058,0.0,False
+real_mllm,D:\!Forensics agent\data\raw\mllm_gen\images\Real\Structure Images\2526.jpeg,0,authentic,no_traces,0.016,0.0,False
+real_mllm,D:\!Forensics agent\data\raw\mllm_gen\images\Real\Structure Images\0090.jpeg,0,authentic,no_traces,0.001,0.0,False
+real_mllm,D:\!Forensics agent\data\raw\mllm_gen\images\Real\Hybrid Images\2446.jpg,0,authentic,no_traces,0.296,0.0326,False
+real_mllm,D:\!Forensics agent\data\raw\mllm_gen\images\Real\Hybrid Images\1075.jpeg,0,authentic,no_traces,0.016,0.0,False
+real_mllm,D:\!Forensics agent\data\raw\mllm_gen\images\Real\Hybrid Images\0586.jpg,0,authentic,no_traces,0.237,0.0,False
+real_mllm,D:\!Forensics agent\data\raw\mllm_gen\images\Real\Hybrid Images\2683.jpg,0,authentic,no_traces,0.076,0.0,False
+real_mllm,D:\!Forensics agent\data\raw\mllm_gen\images\Real\Hybrid Images\1252.jpg,0,authentic,no_traces,0.181,0.0032,False
+real_mllm,D:\!Forensics agent\data\raw\mllm_gen\images\Real\Texture Images\0713.jpg,0,authentic,no_traces,0.019,0.0,False
+real_mllm,D:\!Forensics agent\data\raw\mllm_gen\images\Real\Structure Images\0078.jpeg,0,authentic,no_traces,0.012,0.0,False
+real_mllm,D:\!Forensics agent\data\raw\mllm_gen\images\Real\Hybrid Images\2303.png,0,authentic,no_traces,0.0,0.0,False
+real_mllm,D:\!Forensics agent\data\raw\mllm_gen\images\Real\Texture Images\0058.jpg,0,authentic,no_traces,0.008,0.0,False
+real_mllm,D:\!Forensics agent\data\raw\mllm_gen\images\Real\Hybrid Images\0202.jpg,0,uncertain,inconclusive,0.595,0.1514,False
+real_mllm,D:\!Forensics agent\data\raw\mllm_gen\images\Real\Structure Images\2722.jpeg,0,authentic,no_traces,0.001,0.0,False
+real_mllm,D:\!Forensics agent\data\raw\mllm_gen\images\Real\Structure Images\1592.jpeg,0,authentic,no_traces,0.009,0.0,False
+real_mllm,D:\!Forensics agent\data\raw\mllm_gen\images\Real\Hybrid Images\1812.jpg,0,uncertain,inconclusive,0.149,0.0,False
+real_mllm,D:\!Forensics agent\data\raw\mllm_gen\images\Real\Texture Images\0537.jpg,0,authentic,no_traces,0.071,0.0,False
+real_mllm,D:\!Forensics agent\data\raw\mllm_gen\images\Real\Structure Images\0865.jpeg,0,authentic,no_traces,0.104,0.0047,False
+real_mllm,D:\!Forensics agent\data\raw\mllm_gen\images\Real\Hybrid Images\1988.jpg,0,authentic,no_traces,0.065,0.0,False
+real_mllm,D:\!Forensics agent\data\raw\mllm_gen\images\Real\Structure Images\0489.jpeg,0,uncertain,inconclusive,0.003,0.0,False
+real_mllm,D:\!Forensics agent\data\raw\mllm_gen\images\Real\Texture Images\1134.jpg,0,authentic,no_traces,0.025,0.0,False
+real_mllm,D:\!Forensics agent\data\raw\mllm_gen\images\Real\Hybrid Images\1074.jpg,0,authentic,no_traces,0.057,0.0,False
+real_mllm,D:\!Forensics agent\data\raw\mllm_gen\images\Real\Hybrid Images\0283.jpg,0,authentic,no_traces,0.017,0.0,False
+real_mllm,D:\!Forensics agent\data\raw\mllm_gen\images\Real\Hybrid Images\0774.jpg,0,authentic,no_traces,0.001,0.0,False
+real_mllm,D:\!Forensics agent\data\raw\mllm_gen\images\Real\Texture Images\1567.jpg,0,authentic,no_traces,0.027,0.0,False
+ai_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\fake\test_0001_489.jpg,1,uncertain,inconclusive,0.752,0.1721,False
+ai_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\fake\test_0001_512.jpg,1,synthetic,ai_generated,0.003,0.0,False
+ai_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\fake\test_0001_1022.jpg,1,authentic,no_traces,0.3,0.105,False
+ai_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\fake\test_0001_1223.jpg,1,synthetic,ai_generated,0.236,0.0354,False
+ai_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\fake\test_0001_414.jpg,1,synthetic,ai_generated,0.752,0.2033,False
+ai_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\fake\test_0001_1243.jpg,1,synthetic,ai_generated,0.856,0.1707,False
+ai_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\fake\test_0001_404.jpg,1,synthetic,ai_generated,0.006,0.0,False
+ai_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\fake\test_0001_984.jpg,1,uncertain,inconclusive,0.067,0.0,False
+ai_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\fake\test_0001_500.jpg,1,synthetic,ai_generated,0.001,0.0,False
+ai_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\fake\test_0001_979.jpg,1,synthetic,ai_generated,0.12,0.0005,False
+ai_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\fake\test_0001_410.jpg,1,uncertain,inconclusive,0.09,0.0,False
+ai_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\fake\test_0001_1.jpg,1,synthetic,ai_generated,0.013,0.0,False
+ai_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\fake\test_0001_864.jpg,1,synthetic,ai_generated,0.005,0.0,False
+ai_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\fake\test_0001_54.jpg,1,synthetic,ai_generated,0.71,0.2431,False
+ai_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\fake\test_0001_1033.jpg,1,synthetic,ai_generated,0.109,0.0,False
+ai_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\fake\test_0001_1069.jpg,1,synthetic,ai_edited,0.935,0.0939,False
+ai_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\fake\test_0001_355.jpg,1,authentic,no_traces,0.596,0.1358,False
+ai_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\fake\test_0001_1090.jpg,1,authentic,no_traces,0.159,0.0054,False
+ai_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\fake\test_0001_247.jpg,1,synthetic,ai_generated,0.004,0.0,False
+ai_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\fake\test_0001_100.jpg,1,authentic,no_traces,0.04,0.0,False
+ai_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\fake\test_0001_116.jpg,1,uncertain,inconclusive,0.03,0.0,False
+ai_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\fake\test_0001_98.jpg,1,synthetic,ai_generated,0.563,0.1625,False
+ai_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\fake\test_0001_369.jpg,1,synthetic,ai_generated,0.187,0.0033,False
+ai_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\fake\test_0001_1126.jpg,1,synthetic,ai_generated,0.002,0.0,False
+ai_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\fake\test_0001_30.jpg,1,uncertain,inconclusive,0.389,0.1081,False
+ai_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\fake\test_0001_912.jpg,1,synthetic,ai_generated,0.054,0.0,False
+ai_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\fake\test_0001_702.jpg,1,synthetic,ai_generated,0.195,0.0573,False
+ai_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\fake\test_0001_182.jpg,1,synthetic,ai_generated,0.811,0.1345,False
+ai_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\fake\test_0001_160.jpg,1,synthetic,ai_generated,0.021,0.0,False
+ai_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\fake\test_0001_1149.jpg,1,uncertain,inconclusive,0.387,0.0671,False
+ai_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\fake\test_0001_1031.jpg,1,synthetic,ai_generated,0.434,0.1447,False
+ai_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\fake\test_0001_125.jpg,1,synthetic,ai_edited,0.976,0.0375,False
+ai_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\fake\test_0001_770.jpg,1,synthetic,ai_generated,0.982,0.0786,False
+ai_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\fake\test_0001_1225.jpg,1,synthetic,ai_generated,0.327,0.0861,False
+ai_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\fake\test_0001_943.jpg,1,uncertain,inconclusive,0.622,0.014,False
+ai_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\fake\test_0001_1011.jpg,1,synthetic,ai_generated,0.568,0.1224,False
+ai_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\fake\test_0001_288.jpg,1,synthetic,ai_generated,0.865,0.1281,False
+ai_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\fake\test_0001_592.jpg,1,authentic,no_traces,0.033,0.001,False
+ai_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\fake\test_0001_800.jpg,1,synthetic,ai_generated,0.011,0.0,False
+ai_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\fake\test_0001_165.jpg,1,uncertain,inconclusive,0.015,0.0,False
+ai_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\fake\test_0001_1020.jpg,1,synthetic,ai_generated,0.004,0.0,False
+ai_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\fake\test_0001_624.jpg,1,synthetic,ai_generated,0.843,0.1959,False
+ai_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\fake\test_0001_1221.jpg,1,synthetic,ai_generated,0.128,0.0008,False
+ai_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\fake\test_0001_175.jpg,1,synthetic,ai_generated,0.216,0.0331,False
+ai_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\fake\test_0001_572.jpg,1,synthetic,ai_generated,0.006,0.0,False
+ai_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\fake\test_0001_753.jpg,1,synthetic,ai_generated,0.556,0.0911,False
+ai_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\fake\test_0001_980.jpg,1,synthetic,ai_generated,0.377,0.1309,False
+ai_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\fake\test_0001_71.jpg,1,synthetic,ai_generated,0.003,0.0,False
+ai_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\fake\test_0001_740.jpg,1,uncertain,inconclusive,0.095,0.0123,False
+ai_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\fake\test_0001_250.jpg,1,synthetic,ai_generated,0.274,0.0624,False
+ai_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\fake\test_0001_124.jpg,1,synthetic,ai_generated,0.015,0.0,False
+ai_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\fake\test_0001_216.jpg,1,synthetic,ai_generated,0.002,0.0,False
+ai_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\fake\test_0001_849.jpg,1,uncertain,inconclusive,0.421,0.0763,False
+ai_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\fake\test_0001_1238.jpg,1,synthetic,ai_generated,0.006,0.0,False
+ai_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\fake\test_0001_888.jpg,1,synthetic,ai_generated,0.002,0.0,False
+ai_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\fake\test_0001_887.jpg,1,synthetic,ai_generated,0.266,0.0858,False
+ai_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\fake\test_0001_173.jpg,1,synthetic,ai_generated,0.208,0.122,False
+ai_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\fake\test_0001_1173.jpg,1,authentic,no_traces,0.496,0.0517,False
+ai_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\fake\test_0001_833.jpg,1,synthetic,ai_generated,0.155,0.0398,False
+ai_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\fake\test_0001_80.jpg,1,synthetic,ai_generated,0.868,0.1364,False
+ai_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\fake\test_0001_318.jpg,1,synthetic,ai_generated,0.111,0.0922,False
+ai_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\fake\test_0001_1063.jpg,1,authentic,no_traces,0.658,0.1845,False
+ai_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\fake\test_0001_939.jpg,1,synthetic,ai_generated,0.856,0.0754,False
+ai_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\fake\test_0001_1124.jpg,1,synthetic,ai_generated,0.194,0.0126,False
+ai_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\fake\test_0001_554.jpg,1,synthetic,ai_generated,0.323,0.0701,False
+ai_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\fake\test_0001_393.jpg,1,synthetic,ai_generated,0.429,0.1526,False
+ai_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\fake\test_0001_121.jpg,1,synthetic,ai_generated,0.797,0.4209,False
+ai_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\fake\test_0001_650.jpg,1,uncertain,inconclusive,0.271,0.0362,False
+ai_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\fake\test_0001_990.jpg,1,uncertain,inconclusive,0.37,0.0776,False
+ai_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\fake\test_0001_763.jpg,1,synthetic,ai_generated,0.618,0.2226,False
+ai_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\fake\test_0001_556.jpg,1,synthetic,ai_generated,0.374,0.1603,False
+ai_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\fake\test_0001_1061.jpg,1,synthetic,ai_generated,0.054,0.0,False
+ai_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\fake\test_0001_41.jpg,1,synthetic,ai_generated,0.376,0.1393,False
+ai_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\fake\test_0001_346.jpg,1,synthetic,ai_generated,0.415,0.1517,False
+ai_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\fake\test_0001_117.jpg,1,synthetic,ai_generated,0.036,0.0,False
+ai_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\fake\test_0001_545.jpg,1,synthetic,ai_generated,0.019,0.0,False
+ai_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\fake\test_0001_853.jpg,1,synthetic,ai_generated,0.929,0.0969,False
+ai_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\fake\test_0001_649.jpg,1,synthetic,ai_generated,0.318,0.0582,False
+ai_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\fake\test_0001_914.jpg,1,uncertain,inconclusive,0.022,0.0,False
+ai_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\fake\test_0001_1232.jpg,1,authentic,no_traces,0.147,0.0561,False
+ai_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\fake\test_0001_296.jpg,1,synthetic,ai_generated,0.081,0.0,False
+ai_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\fake\test_0001_64.jpg,1,authentic,no_traces,0.096,0.0298,False
+ai_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\fake\test_0001_1200.jpg,1,synthetic,ai_generated,0.789,0.239,False
+ai_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\fake\test_0001_380.jpg,1,synthetic,ai_generated,0.436,0.1145,False
+ai_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\fake\test_0001_803.jpg,1,synthetic,ai_generated,0.015,0.0006,False
+ai_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\fake\test_0001_1129.jpg,1,uncertain,inconclusive,0.012,0.0,False
+ai_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\fake\test_0001_463.jpg,1,synthetic,ai_generated,0.146,0.0275,False
+ai_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\fake\test_0001_902.jpg,1,uncertain,inconclusive,0.118,0.0015,False
+ai_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\fake\test_0001_982.jpg,1,synthetic,ai_generated,0.274,0.0661,False
+ai_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\fake\test_0001_875.jpg,1,synthetic,ai_generated,0.637,0.0649,False
+ai_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\fake\test_0001_232.jpg,1,synthetic,ai_generated,0.024,0.0,False
+ai_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\fake\test_0001_526.jpg,1,synthetic,ai_generated,0.296,0.0206,False
+ai_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\fake\test_0001_909.jpg,1,authentic,no_traces,0.375,0.0676,False
+ai_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\fake\test_0001_741.jpg,1,uncertain,inconclusive,0.091,0.0,False
+ai_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\fake\test_0001_1154.jpg,1,uncertain,inconclusive,0.421,0.0645,False
+ai_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\fake\test_0001_964.jpg,1,uncertain,inconclusive,0.201,0.0336,False
+ai_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\fake\test_0001_157.jpg,1,uncertain,inconclusive,0.662,0.2028,False
+ai_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\fake\test_0001_1222.jpg,1,uncertain,inconclusive,0.444,0.101,False
+ai_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\fake\test_0001_771.jpg,1,synthetic,ai_generated,0.022,0.0,False
+ai_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\fake\test_0001_917.jpg,1,synthetic,ai_generated,0.058,0.0385,False
+ai_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\fake\test_0001_905.jpg,1,authentic,no_traces,0.011,0.0001,False
+ai_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\fake\test_0001_5.jpg,1,synthetic,ai_generated,0.254,0.0516,False
+ai_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\fake\test_0001_321.jpg,1,synthetic,ai_generated,0.452,0.1322,False
+ai_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\fake\test_0001_15.jpg,1,synthetic,ai_generated,0.772,0.1797,False
+ai_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\fake\test_0001_424.jpg,1,uncertain,inconclusive,0.279,0.0502,False
+ai_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\fake\test_0001_935.jpg,1,synthetic,ai_generated,0.004,0.0,False
+ai_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\fake\test_0001_1183.jpg,1,synthetic,ai_generated,0.466,0.1304,False
+ai_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\fake\test_0001_637.jpg,1,authentic,no_traces,0.011,0.0,False
+ai_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\fake\test_0001_696.jpg,1,authentic,no_traces,0.057,0.0,False
+ai_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\fake\test_0001_437.jpg,1,synthetic,ai_generated,0.738,0.292,False
+ai_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\fake\test_0001_926.jpg,1,synthetic,ai_generated,0.972,0.1083,False
+ai_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\fake\test_0001_662.jpg,1,synthetic,ai_generated,0.806,0.1336,False
+ai_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\fake\test_0001_567.jpg,1,uncertain,inconclusive,0.004,0.0,False
+ai_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\fake\test_0001_1117.jpg,1,synthetic,ai_generated,0.555,0.0595,False
+ai_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\fake\test_0001_347.jpg,1,synthetic,ai_generated,0.04,0.0,False
+ai_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\fake\test_0001_422.jpg,1,synthetic,ai_generated,0.008,0.0,False
+ai_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\fake\test_0001_1078.jpg,1,synthetic,ai_generated,0.102,0.0202,False
+ai_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\fake\test_0001_129.jpg,1,uncertain,inconclusive,0.182,0.0161,False
+ai_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\fake\test_0001_79.jpg,1,synthetic,ai_generated,0.013,0.0012,False
+ai_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\fake\test_0001_834.jpg,1,synthetic,ai_generated,0.536,0.1002,False
+ai_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\fake\test_0001_364.jpg,1,synthetic,ai_generated,0.944,0.1719,False
+ai_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\fake\test_0001_787.jpg,1,authentic,no_traces,0.047,0.0,False
+ai_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\fake\test_0001_1131.jpg,1,synthetic,ai_generated,0.995,0.0209,False
+ai_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\fake\test_0001_1121.jpg,1,synthetic,ai_generated,0.83,0.0696,False
+ai_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\fake\test_0001_7.jpg,1,synthetic,ai_generated,0.089,0.0074,False
+ai_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\fake\test_0001_970.jpg,1,authentic,no_traces,0.727,0.1256,False
+ai_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\fake\test_0001_1174.jpg,1,synthetic,ai_generated,0.066,0.0,False
+ai_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\fake\test_0001_963.jpg,1,synthetic,ai_generated,0.001,0.0,False
+ai_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\fake\test_0001_458.jpg,1,uncertain,inconclusive,0.008,0.0,False
+ai_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\fake\test_0001_76.jpg,1,authentic,no_traces,0.007,0.0,False
+ai_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\fake\test_0001_568.jpg,1,authentic,no_traces,0.584,0.2227,False
+ai_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\fake\test_0001_676.jpg,1,uncertain,inconclusive,0.285,0.1098,False
+ai_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\fake\test_0001_713.jpg,1,synthetic,ai_generated,0.01,0.0,False
+ai_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\fake\test_0001_126.jpg,1,synthetic,ai_generated,0.019,0.0,False
+ai_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\fake\test_0001_262.jpg,1,synthetic,ai_generated,0.114,0.0,False
+ai_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\fake\test_0001_78.jpg,1,uncertain,inconclusive,0.021,0.0,False
+ai_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\fake\test_0001_1177.jpg,1,synthetic,ai_generated,0.045,0.0001,False
+ai_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\fake\test_0001_862.jpg,1,uncertain,inconclusive,0.421,0.0148,False
+ai_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\fake\test_0001_639.jpg,1,authentic,no_traces,0.113,0.0089,False
+ai_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\fake\test_0001_683.jpg,1,synthetic,ai_edited,0.897,0.0642,False
+ai_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\fake\test_0001_760.jpg,1,synthetic,ai_generated,0.007,0.0,False
+ai_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\fake\test_0001_928.jpg,1,synthetic,ai_edited,0.903,0.0505,False
+ai_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\fake\test_0001_1180.jpg,1,synthetic,ai_generated,0.169,0.0237,False
+ai_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\fake\test_0001_838.jpg,1,synthetic,ai_generated,0.86,0.058,False
+ai_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\fake\test_0001_67.jpg,1,authentic,no_traces,0.115,0.0007,False
+ai_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\fake\test_0001_352.jpg,1,uncertain,inconclusive,0.067,0.0,False
+ai_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\fake\test_0001_189.jpg,1,synthetic,ai_generated,0.695,0.1756,False
+ai_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\fake\test_0001_496.jpg,1,uncertain,inconclusive,0.068,0.0003,False
+ai_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\fake\test_0001_382.jpg,1,uncertain,inconclusive,0.1,0.0,False
+ai_openfake,D:\!Forensics agent\data\processed\image\openfake_tiny\test\fake\test_0001_720.jpg,1,uncertain,inconclusive,0.729,0.2728,False
+ai_mllm_fair,D:\!Forensics agent\data\processed\image\mllm_fair\test\Nano_Banana_2\Hybrid_Images_2273.jpg,1,synthetic,ai_generated,0.629,0.1693,False
+ai_mllm_fair,D:\!Forensics agent\data\processed\image\mllm_fair\test\Nano_Banana_2\Structure_Images_2342.jpg,1,uncertain,inconclusive,0.02,0.0,False
+ai_mllm_fair,D:\!Forensics agent\data\processed\image\mllm_fair\test\Nano_Banana_2\Texture_Images_2226.jpg,1,authentic,no_traces,0.139,0.0,False
+ai_mllm_fair,D:\!Forensics agent\data\processed\image\mllm_fair\test\GPT_Image_2\Hybrid_Images_2792.jpg,1,synthetic,ai_generated,0.004,0.0,False
+ai_mllm_fair,D:\!Forensics agent\data\processed\image\mllm_fair\test\FLUX.2\Hybrid_Images_0283.jpg,1,synthetic,ai_generated,0.005,0.0,False
+ai_mllm_fair,D:\!Forensics agent\data\processed\image\mllm_fair\test\Nano_Banana_2\Hybrid_Images_0070.jpg,1,uncertain,inconclusive,0.017,0.0,False
+ai_mllm_fair,D:\!Forensics agent\data\processed\image\mllm_fair\test\Nano_Banana_2\Texture_Images_1891.jpg,1,authentic,no_traces,0.172,0.0034,False
+ai_mllm_fair,D:\!Forensics agent\data\processed\image\mllm_fair\test\Nano_Banana_2\Hybrid_Images_1551.jpg,1,synthetic,ai_generated,0.006,0.0,False
+ai_mllm_fair,D:\!Forensics agent\data\processed\image\mllm_fair\test\GPT_Image_2\Texture_Images_1431.jpg,1,synthetic,ai_generated,0.949,0.1266,False
+ai_mllm_fair,D:\!Forensics agent\data\processed\image\mllm_fair\test\GPT_Image_2\Structure_Images_2828.jpg,1,uncertain,inconclusive,0.004,0.0,False
+ai_mllm_fair,D:\!Forensics agent\data\processed\image\mllm_fair\test\FLUX.2\Hybrid_Images_0202.jpg,1,synthetic,ai_generated,0.001,0.0,False
+ai_mllm_fair,D:\!Forensics agent\data\processed\image\mllm_fair\test\Nano_Banana_2\Structure_Images_2217.jpg,1,synthetic,ai_generated,0.003,0.0,False
+ai_mllm_fair,D:\!Forensics agent\data\processed\image\mllm_fair\test\Nano_Banana_2\Hybrid_Images_2563.jpg,1,synthetic,ai_generated,0.013,0.0,False
+ai_mllm_fair,D:\!Forensics agent\data\processed\image\mllm_fair\test\Nano_Banana_2\Hybrid_Images_0452.jpg,1,synthetic,ai_generated,0.145,0.0367,False
+ai_mllm_fair,D:\!Forensics agent\data\processed\image\mllm_fair\test\FLUX.2\Hybrid_Images_0677.jpg,1,synthetic,ai_generated,0.002,0.0,False
+ai_mllm_fair,D:\!Forensics agent\data\processed\image\mllm_fair\test\FLUX.2\Hybrid_Images_0723.jpg,1,synthetic,ai_generated,0.011,0.0,False
+ai_mllm_fair,D:\!Forensics agent\data\processed\image\mllm_fair\test\Nano_Banana_2\Texture_Images_0907.jpg,1,synthetic,ai_generated,0.036,0.0,False
+ai_mllm_fair,D:\!Forensics agent\data\processed\image\mllm_fair\test\Nano_Banana_2\Texture_Images_0599.jpg,1,uncertain,inconclusive,0.044,0.0,False
+ai_mllm_fair,D:\!Forensics agent\data\processed\image\mllm_fair\test\FLUX.2\Hybrid_Images_0282.jpg,1,synthetic,ai_generated,0.021,0.0,False
+ai_mllm_fair,D:\!Forensics agent\data\processed\image\mllm_fair\test\Nano_Banana_2\Texture_Images_0488.jpg,1,authentic,no_traces,0.083,0.0005,False
+ai_mllm_fair,D:\!Forensics agent\data\processed\image\mllm_fair\test\FLUX.2\Hybrid_Images_0178.jpg,1,synthetic,ai_generated,0.004,0.0,False
+ai_mllm_fair,D:\!Forensics agent\data\processed\image\mllm_fair\test\Nano_Banana_2\Hybrid_Images_0187.jpg,1,synthetic,ai_generated,0.031,0.0,False
+ai_mllm_fair,D:\!Forensics agent\data\processed\image\mllm_fair\test\GPT_Image_2\Texture_Images_2919.jpg,1,authentic,no_traces,0.006,0.0,False
+ai_mllm_fair,D:\!Forensics agent\data\processed\image\mllm_fair\test\GPT_Image_2\Structure_Images_2674.jpg,1,synthetic,ai_generated,0.007,0.0,False
+ai_mllm_fair,D:\!Forensics agent\data\processed\image\mllm_fair\test\GPT_Image_2\Hybrid_Images_0094.jpg,1,uncertain,inconclusive,0.022,0.0004,False
+ai_mllm_fair,D:\!Forensics agent\data\processed\image\mllm_fair\test\GPT_Image_2\Hybrid_Images_1893.jpg,1,synthetic,ai_generated,0.008,0.0,False
+ai_mllm_fair,D:\!Forensics agent\data\processed\image\mllm_fair\test\FLUX.2\Hybrid_Images_0328.jpg,1,synthetic,ai_generated,0.002,0.0,False
+ai_mllm_fair,D:\!Forensics agent\data\processed\image\mllm_fair\test\Nano_Banana_2\Hybrid_Images_2635.jpg,1,synthetic,ai_generated,0.377,0.1436,False
+ai_mllm_fair,D:\!Forensics agent\data\processed\image\mllm_fair\test\Nano_Banana_2\Hybrid_Images_0167.jpg,1,uncertain,inconclusive,0.029,0.0,False
+ai_mllm_fair,D:\!Forensics agent\data\processed\image\mllm_fair\test\Nano_Banana_2\Texture_Images_2480.jpg,1,uncertain,inconclusive,0.015,0.0,False
+ai_mllm_fair,D:\!Forensics agent\data\processed\image\mllm_fair\test\Nano_Banana_2\Hybrid_Images_0385.jpg,1,synthetic,ai_generated,0.413,0.072,False
+ai_mllm_fair,D:\!Forensics agent\data\processed\image\mllm_fair\test\Nano_Banana_2\Hybrid_Images_1839.jpg,1,synthetic,ai_generated,0.604,0.0955,False
+ai_mllm_fair,D:\!Forensics agent\data\processed\image\mllm_fair\test\Nano_Banana_2\Structure_Images_2831.jpg,1,authentic,no_traces,0.011,0.0,False
+ai_mllm_fair,D:\!Forensics agent\data\processed\image\mllm_fair\test\GPT_Image_2\Hybrid_Images_2719.jpg,1,synthetic,ai_generated,0.003,0.0,False
+ai_mllm_fair,D:\!Forensics agent\data\processed\image\mllm_fair\test\GPT_Image_2\Structure_Images_2108.jpg,1,synthetic,ai_generated,0.01,0.0,False
+ai_mllm_fair,D:\!Forensics agent\data\processed\image\mllm_fair\test\GPT_Image_2\Texture_Images_1711.jpg,1,uncertain,inconclusive,0.027,0.0,True
+ai_mllm_fair,D:\!Forensics agent\data\processed\image\mllm_fair\test\Nano_Banana_2\Structure_Images_1188.jpg,1,uncertain,inconclusive,0.011,0.0,False
+ai_mllm_fair,D:\!Forensics agent\data\processed\image\mllm_fair\test\Nano_Banana_2\Texture_Images_2487.jpg,1,authentic,no_traces,0.012,0.0,False
+ai_mllm_fair,D:\!Forensics agent\data\processed\image\mllm_fair\test\FLUX.2\Hybrid_Images_0346.jpg,1,synthetic,ai_generated,0.142,0.0094,False
+ai_mllm_fair,D:\!Forensics agent\data\processed\image\mllm_fair\test\Nano_Banana_2\Structure_Images_2436.jpg,1,authentic,no_traces,0.001,0.0,False
+ai_mllm_fair,D:\!Forensics agent\data\processed\image\mllm_fair\test\GPT_Image_2\Hybrid_Images_1061.jpg,1,synthetic,ai_generated,0.002,0.0,False
+ai_mllm_fair,D:\!Forensics agent\data\processed\image\mllm_fair\test\GPT_Image_2\Hybrid_Images_1209.jpg,1,synthetic,ai_generated,0.021,0.0,False
+ai_mllm_fair,D:\!Forensics agent\data\processed\image\mllm_fair\test\Nano_Banana_2\Hybrid_Images_2658.jpg,1,synthetic,ai_generated,0.463,0.1313,False
+ai_mllm_fair,D:\!Forensics agent\data\processed\image\mllm_fair\test\FLUX.2\Hybrid_Images_0370.jpg,1,synthetic,ai_generated,0.068,0.0,False
+ai_mllm_fair,D:\!Forensics agent\data\processed\image\mllm_fair\test\Nano_Banana_2\Hybrid_Images_2384.jpg,1,synthetic,ai_generated,0.001,0.0,False
+ai_mllm_fair,D:\!Forensics agent\data\processed\image\mllm_fair\test\Nano_Banana_2\Structure_Images_0895.jpg,1,uncertain,inconclusive,0.046,0.0,False
+ai_mllm_fair,D:\!Forensics agent\data\processed\image\mllm_fair\test\Nano_Banana_2\Texture_Images_1059.jpg,1,uncertain,inconclusive,0.013,0.0,False
+ai_mllm_fair,D:\!Forensics agent\data\processed\image\mllm_fair\test\GPT_Image_2\Structure_Images_1461.jpg,1,synthetic,ai_generated,0.007,0.0,False
+ai_mllm_fair,D:\!Forensics agent\data\processed\image\mllm_fair\test\Nano_Banana_2\Structure_Images_1338.jpg,1,synthetic,ai_generated,0.005,0.0,False
+ai_mllm_fair,D:\!Forensics agent\data\processed\image\mllm_fair\test\FLUX.2\Hybrid_Images_0774.jpg,1,synthetic,ai_generated,0.472,0.0444,False
+ai_mllm_fair,D:\!Forensics agent\data\processed\image\mllm_fair\test\Nano_Banana_2\Structure_Images_1989.jpg,1,uncertain,inconclusive,0.006,0.0,False
+ai_mllm_fair,D:\!Forensics agent\data\processed\image\mllm_fair\test\GPT_Image_2\Texture_Images_0750.jpg,1,synthetic,ai_edited,0.992,0.1392,False
+ai_mllm_fair,D:\!Forensics agent\data\processed\image\mllm_fair\test\GPT_Image_2\Texture_Images_0228.jpg,1,synthetic,ai_generated,0.063,0.0,False
+ai_mllm_fair,D:\!Forensics agent\data\processed\image\mllm_fair\test\GPT_Image_2\Texture_Images_1245.jpg,1,synthetic,ai_generated,0.078,0.0,False
+ai_mllm_fair,D:\!Forensics agent\data\processed\image\mllm_fair\test\Nano_Banana_2\Texture_Images_0804.jpg,1,uncertain,inconclusive,0.233,0.0016,False
+ai_mllm_fair,D:\!Forensics agent\data\processed\image\mllm_fair\test\Nano_Banana_2\Structure_Images_1147.jpg,1,uncertain,inconclusive,0.011,0.0,False
+ai_mllm_fair,D:\!Forensics agent\data\processed\image\mllm_fair\test\Nano_Banana_2\Hybrid_Images_2170.jpg,1,uncertain,inconclusive,0.024,0.0,False
+ai_mllm_fair,D:\!Forensics agent\data\processed\image\mllm_fair\test\Nano_Banana_2\Structure_Images_2256.jpg,1,uncertain,inconclusive,0.001,0.0,False
+ai_mllm_fair,D:\!Forensics agent\data\processed\image\mllm_fair\test\GPT_Image_2\Texture_Images_1553.jpg,1,synthetic,ai_generated,0.015,0.0,False
+ai_mllm_fair,D:\!Forensics agent\data\processed\image\mllm_fair\test\Nano_Banana_2\Texture_Images_2314.jpg,1,uncertain,inconclusive,0.163,0.0,False
+ai_mllm_fair,D:\!Forensics agent\data\processed\image\mllm_fair\test\FLUX.2\Hybrid_Images_0948.jpg,1,synthetic,ai_generated,0.023,0.0,False
+ai_mllm_fair,D:\!Forensics agent\data\processed\image\mllm_fair\test\Nano_Banana_2\Hybrid_Images_2757.jpg,1,authentic,no_traces,0.033,0.0,False
+ai_mllm_fair,D:\!Forensics agent\data\processed\image\mllm_fair\test\GPT_Image_2\Structure_Images_0647.jpg,1,synthetic,ai_generated,0.007,0.0,False
+ai_mllm_fair,D:\!Forensics agent\data\processed\image\mllm_fair\test\Nano_Banana_2\Texture_Images_2808.jpg,1,uncertain,inconclusive,0.191,0.0159,False
+ai_mllm_fair,D:\!Forensics agent\data\processed\image\mllm_fair\test\Nano_Banana_2\Hybrid_Images_1964.jpg,1,synthetic,ai_generated,0.003,0.0,False
+ai_mllm_fair,D:\!Forensics agent\data\processed\image\mllm_fair\test\Nano_Banana_2\Hybrid_Images_2792.jpg,1,synthetic,ai_generated,0.982,0.0714,False
+ai_mllm_fair,D:\!Forensics agent\data\processed\image\mllm_fair\test\Nano_Banana_2\Hybrid_Images_1344.jpg,1,synthetic,ai_generated,0.002,0.0,False
+ai_mllm_fair,D:\!Forensics agent\data\processed\image\mllm_fair\test\Nano_Banana_2\Texture_Images_2091.jpg,1,synthetic,ai_generated,0.222,0.002,False
+ai_mllm_fair,D:\!Forensics agent\data\processed\image\mllm_fair\test\GPT_Image_2\Texture_Images_0562.jpg,1,synthetic,ai_generated,0.114,0.0,False
+ai_mllm_fair,D:\!Forensics agent\data\processed\image\mllm_fair\test\Nano_Banana_2\Hybrid_Images_2237.jpg,1,uncertain,inconclusive,0.076,0.0,False
+ai_mllm_fair,D:\!Forensics agent\data\processed\image\mllm_fair\test\Nano_Banana_2\Hybrid_Images_1286.jpg,1,synthetic,ai_generated,0.034,0.0,False
+ai_mllm_fair,D:\!Forensics agent\data\processed\image\mllm_fair\test\FLUX.2\Hybrid_Images_0452.jpg,1,synthetic,ai_generated,0.139,0.0119,False
+ai_mllm_fair,D:\!Forensics agent\data\processed\image\mllm_fair\test\GPT_Image_2\Hybrid_Images_1547.jpg,1,synthetic,ai_generated,0.006,0.0,False
+ai_mllm_fair,D:\!Forensics agent\data\processed\image\mllm_fair\test\GPT_Image_2\Texture_Images_1866.jpg,1,synthetic,ai_generated,0.041,0.0,False
+ai_mllm_fair,D:\!Forensics agent\data\processed\image\mllm_fair\test\Nano_Banana_2\Texture_Images_1267.jpg,1,synthetic,ai_edited,0.982,0.2772,False
+ai_mllm_fair,D:\!Forensics agent\data\processed\image\mllm_fair\test\Nano_Banana_2\Texture_Images_1245.jpg,1,uncertain,inconclusive,0.019,0.0,False
+ai_mllm_fair,D:\!Forensics agent\data\processed\image\mllm_fair\test\GPT_Image_2\Structure_Images_1587.jpg,1,synthetic,ai_generated,0.005,0.0,False
+ai_mllm_fair,D:\!Forensics agent\data\processed\image\mllm_fair\test\Nano_Banana_2\Structure_Images_0142.jpg,1,authentic,no_traces,0.034,0.0,False
+ai_mllm_fair,D:\!Forensics agent\data\processed\image\mllm_fair\test\GPT_Image_2\Texture_Images_1227.jpg,1,uncertain,inconclusive,0.181,0.0205,False
+ai_mllm_fair,D:\!Forensics agent\data\processed\image\mllm_fair\test\GPT_Image_2\Hybrid_Images_0901.jpg,1,synthetic,ai_generated,0.01,0.0,False
+ai_mllm_fair,D:\!Forensics agent\data\processed\image\mllm_fair\test\GPT_Image_2\Structure_Images_0797.jpg,1,uncertain,inconclusive,0.005,0.0,False
+ai_mllm_fair,D:\!Forensics agent\data\processed\image\mllm_fair\test\GPT_Image_2\Hybrid_Images_0282.jpg,1,synthetic,ai_generated,0.006,0.0,False
+ai_mllm_fair,D:\!Forensics agent\data\processed\image\mllm_fair\test\Nano_Banana_2\Structure_Images_0972.jpg,1,synthetic,ai_generated,0.006,0.0,False
+ai_mllm_fair,D:\!Forensics agent\data\processed\image\mllm_fair\test\Nano_Banana_2\Hybrid_Images_2220.jpg,1,synthetic,ai_generated,0.014,0.0013,False
+ai_mllm_fair,D:\!Forensics agent\data\processed\image\mllm_fair\test\GPT_Image_2\Structure_Images_0690.jpg,1,synthetic,ai_generated,0.006,0.0,False
+ai_mllm_fair,D:\!Forensics agent\data\processed\image\mllm_fair\test\GPT_Image_2\Hybrid_Images_2554.jpg,1,synthetic,ai_generated,0.002,0.0,False
+ai_mllm_fair,D:\!Forensics agent\data\processed\image\mllm_fair\test\GPT_Image_2\Hybrid_Images_2798.jpg,1,synthetic,ai_generated,0.089,0.0055,False
+ai_mllm_fair,D:\!Forensics agent\data\processed\image\mllm_fair\test\Nano_Banana_2\Hybrid_Images_1503.jpg,1,synthetic,ai_generated,0.01,0.0,False
+ai_mllm_fair,D:\!Forensics agent\data\processed\image\mllm_fair\test\Nano_Banana_2\Hybrid_Images_0586.jpg,1,authentic,no_traces,0.109,0.0,False
+ai_mllm_fair,D:\!Forensics agent\data\processed\image\mllm_fair\test\Nano_Banana_2\Texture_Images_0797.jpg,1,authentic,no_traces,0.013,0.0,False
+ai_mllm_fair,D:\!Forensics agent\data\processed\image\mllm_fair\test\GPT_Image_2\Hybrid_Images_0187.jpg,1,synthetic,ai_generated,0.004,0.0,False
+ai_mllm_fair,D:\!Forensics agent\data\processed\image\mllm_fair\test\Nano_Banana_2\Hybrid_Images_0938.jpg,1,uncertain,inconclusive,0.014,0.0,False
+ai_mllm_fair,D:\!Forensics agent\data\processed\image\mllm_fair\test\Nano_Banana_2\Texture_Images_2566.jpg,1,uncertain,inconclusive,0.012,0.0,False
+ai_mllm_fair,D:\!Forensics agent\data\processed\image\mllm_fair\test\GPT_Image_2\Hybrid_Images_2618.jpg,1,synthetic,ai_generated,0.002,0.0,False
+ai_mllm_fair,D:\!Forensics agent\data\processed\image\mllm_fair\test\GPT_Image_2\Structure_Images_1248.jpg,1,synthetic,ai_generated,0.113,0.0016,False
+ai_mllm_fair,D:\!Forensics agent\data\processed\image\mllm_fair\test\FLUX.2\Hybrid_Images_0094.jpg,1,synthetic,ai_generated,0.013,0.0,False
+ai_mllm_fair,D:\!Forensics agent\data\processed\image\mllm_fair\test\Nano_Banana_2\Hybrid_Images_1448.jpg,1,synthetic,ai_generated,0.116,0.0001,False
+ai_mllm_fair,D:\!Forensics agent\data\processed\image\mllm_fair\test\GPT_Image_2\Texture_Images_2481.jpg,1,authentic,no_traces,0.037,0.0,False
+ai_mllm_fair,D:\!Forensics agent\data\processed\image\mllm_fair\test\FLUX.2\Hybrid_Images_0514.jpg,1,synthetic,ai_generated,0.005,0.0,False
+ai_mllm_fair,D:\!Forensics agent\data\processed\image\mllm_fair\test\FLUX.2\Hybrid_Images_0520.jpg,1,uncertain,inconclusive,0.014,0.0,True
+ai_mllm_fair,D:\!Forensics agent\data\processed\image\mllm_fair\test\Nano_Banana_2\Texture_Images_1155.jpg,1,uncertain,inconclusive,0.008,0.0,True
+ai_mllm_fair,D:\!Forensics agent\data\processed\image\mllm_fair\test\Nano_Banana_2\Hybrid_Images_0948.jpg,1,uncertain,inconclusive,0.306,0.1342,False
+ai_mllm_fair,D:\!Forensics agent\data\processed\image\mllm_fair\test\GPT_Image_2\Hybrid_Images_1216.jpg,1,synthetic,ai_generated,0.036,0.0,False
+ai_mllm_fair,D:\!Forensics agent\data\processed\image\mllm_fair\test\Nano_Banana_2\Structure_Images_2104.jpg,1,uncertain,inconclusive,0.065,0.022,False
+ai_mllm_fair,D:\!Forensics agent\data\processed\image\mllm_fair\test\FLUX.2\Hybrid_Images_0889.jpg,1,synthetic,ai_generated,0.224,0.0069,False
+ai_mllm_fair,D:\!Forensics agent\data\processed\image\mllm_fair\test\GPT_Image_2\Texture_Images_2296.jpg,1,synthetic,ai_generated,0.231,0.0031,False
+ai_mllm_fair,D:\!Forensics agent\data\processed\image\mllm_fair\test\GPT_Image_2\Structure_Images_2340.jpg,1,synthetic,ai_generated,0.005,0.0,False
+ai_mllm_fair,D:\!Forensics agent\data\processed\image\mllm_fair\test\Nano_Banana_2\Texture_Images_0588.jpg,1,uncertain,inconclusive,0.059,0.0,True
+ai_mllm_fair,D:\!Forensics agent\data\processed\image\mllm_fair\test\FLUX.2\Hybrid_Images_0950.jpg,1,synthetic,ai_generated,0.009,0.0,False
+ai_mllm_fair,D:\!Forensics agent\data\processed\image\mllm_fair\test\GPT_Image_2\Structure_Images_0919.jpg,1,synthetic,ai_generated,0.005,0.0,False
+ai_mllm_fair,D:\!Forensics agent\data\processed\image\mllm_fair\test\FLUX.2\Hybrid_Images_0022.jpg,1,synthetic,ai_generated,0.001,0.0,False
+ai_mllm_fair,D:\!Forensics agent\data\processed\image\mllm_fair\test\GPT_Image_2\Hybrid_Images_0070.jpg,1,synthetic,ai_generated,0.004,0.0,False
+ai_mllm_fair,D:\!Forensics agent\data\processed\image\mllm_fair\test\Nano_Banana_2\Structure_Images_0892.jpg,1,synthetic,ai_generated,0.01,0.0,False
+ai_mllm_fair,D:\!Forensics agent\data\processed\image\mllm_fair\test\FLUX.2\Hybrid_Images_0784.jpg,1,synthetic,ai_generated,0.279,0.0072,False
+ai_mllm_fair,D:\!Forensics agent\data\processed\image\mllm_fair\test\Nano_Banana_2\Texture_Images_2872.jpg,1,uncertain,inconclusive,0.022,0.0,True
+ai_mllm_fair,D:\!Forensics agent\data\processed\image\mllm_fair\test\Nano_Banana_2\Structure_Images_0304.jpg,1,authentic,no_traces,0.021,0.0,False
+ai_mllm_fair,D:\!Forensics agent\data\processed\image\mllm_fair\test\Nano_Banana_2\Structure_Images_1075.jpg,1,uncertain,inconclusive,0.011,0.0,False
+ai_mllm_fair,D:\!Forensics agent\data\processed\image\mllm_fair\test\Nano_Banana_2\Texture_Images_0850.jpg,1,uncertain,inconclusive,0.071,0.0,False
+ai_mllm_fair,D:\!Forensics agent\data\processed\image\mllm_fair\test\GPT_Image_2\Texture_Images_0729.jpg,1,authentic,no_traces,0.007,0.0,False
+ai_mllm_fair,D:\!Forensics agent\data\processed\image\mllm_fair\test\Nano_Banana_2\Hybrid_Images_1255.jpg,1,uncertain,inconclusive,0.401,0.058,False
+ai_mllm_fair,D:\!Forensics agent\data\processed\image\mllm_fair\test\Nano_Banana_2\Structure_Images_1944.jpg,1,synthetic,ai_generated,0.009,0.0,False
+ai_mllm_fair,D:\!Forensics agent\data\processed\image\mllm_fair\test\GPT_Image_2\Hybrid_Images_0200.jpg,1,synthetic,ai_generated,0.001,0.0,False
+ai_mllm_fair,D:\!Forensics agent\data\processed\image\mllm_fair\test\Nano_Banana_2\Texture_Images_1826.jpg,1,uncertain,inconclusive,0.077,0.0,False
+ai_mllm_fair,D:\!Forensics agent\data\processed\image\mllm_fair\test\Nano_Banana_2\Hybrid_Images_0282.jpg,1,synthetic,ai_generated,0.033,0.0,False
+ai_mllm_fair,D:\!Forensics agent\data\processed\image\mllm_fair\test\GPT_Image_2\Hybrid_Images_2140.jpg,1,synthetic,ai_generated,0.007,0.0,False
+ai_mllm_fair,D:\!Forensics agent\data\processed\image\mllm_fair\test\Nano_Banana_2\Hybrid_Images_0556.jpg,1,synthetic,ai_generated,0.001,0.0,False
+ai_mllm_fair,D:\!Forensics agent\data\processed\image\mllm_fair\test\Nano_Banana_2\Hybrid_Images_2146.jpg,1,uncertain,inconclusive,0.247,0.0,False
+ai_mllm_fair,D:\!Forensics agent\data\processed\image\mllm_fair\test\Nano_Banana_2\Structure_Images_0133.jpg,1,uncertain,inconclusive,0.006,0.0,False
+ai_mllm_fair,D:\!Forensics agent\data\processed\image\mllm_fair\test\GPT_Image_2\Texture_Images_2098.jpg,1,uncertain,inconclusive,0.029,0.0,True
+ai_mllm_fair,D:\!Forensics agent\data\processed\image\mllm_fair\test\GPT_Image_2\Structure_Images_2596.jpg,1,synthetic,ai_generated,0.003,0.0,False
+ai_mllm_fair,D:\!Forensics agent\data\processed\image\mllm_fair\test\GPT_Image_2\Hybrid_Images_2736.jpg,1,synthetic,ai_generated,0.018,0.0,False
+ai_mllm_fair,D:\!Forensics agent\data\processed\image\mllm_fair\test\GPT_Image_2\Hybrid_Images_1576.jpg,1,synthetic,ai_generated,0.001,0.0,False
+ai_mllm_fair,D:\!Forensics agent\data\processed\image\mllm_fair\test\GPT_Image_2\Texture_Images_0429.jpg,1,synthetic,ai_generated,0.026,0.0,False
+ai_mllm_fair,D:\!Forensics agent\data\processed\image\mllm_fair\test\GPT_Image_2\Texture_Images_2258.jpg,1,synthetic,ai_generated,0.098,0.0,False
+ai_mllm_fair,D:\!Forensics agent\data\processed\image\mllm_fair\test\Nano_Banana_2\Structure_Images_1268.jpg,1,synthetic,ai_generated,0.019,0.0,False
+ai_mllm_fair,D:\!Forensics agent\data\processed\image\mllm_fair\test\FLUX.2\Hybrid_Images_0779.jpg,1,synthetic,ai_generated,0.004,0.0,False
+ai_mllm_fair,D:\!Forensics agent\data\processed\image\mllm_fair\test\Nano_Banana_2\Texture_Images_2895.jpg,1,authentic,no_traces,0.124,0.0021,False
+ai_mllm_fair,D:\!Forensics agent\data\processed\image\mllm_fair\test\GPT_Image_2\Texture_Images_1795.jpg,1,synthetic,ai_generated,0.017,0.0,False
+ai_mllm_fair,D:\!Forensics agent\data\processed\image\mllm_fair\test\GPT_Image_2\Texture_Images_2380.jpg,1,synthetic,ai_generated,0.428,0.0054,False
+ai_mllm_fair,D:\!Forensics agent\data\processed\image\mllm_fair\test\Nano_Banana_2\Texture_Images_0026.jpg,1,authentic,no_traces,0.275,0.0724,False
+ai_mllm_fair,D:\!Forensics agent\data\processed\image\mllm_fair\test\Nano_Banana_2\Structure_Images_1201.jpg,1,synthetic,ai_generated,0.006,0.0,False
+ai_mllm_fair,D:\!Forensics agent\data\processed\image\mllm_fair\test\Nano_Banana_2\Texture_Images_2340.jpg,1,synthetic,ai_generated,0.006,0.0,False
+ai_mllm_fair,D:\!Forensics agent\data\processed\image\mllm_fair\test\GPT_Image_2\Texture_Images_1522.jpg,1,synthetic,ai_generated,0.132,0.0,False
+ai_mllm_fair,D:\!Forensics agent\data\processed\image\mllm_fair\test\GPT_Image_2\Hybrid_Images_1730.jpg,1,synthetic,ai_generated,0.025,0.0,False
+ai_mllm_fair,D:\!Forensics agent\data\processed\image\mllm_fair\test\Nano_Banana_2\Hybrid_Images_1624.jpg,1,uncertain,inconclusive,0.712,0.1683,False
+ai_mllm_fair,D:\!Forensics agent\data\processed\image\mllm_fair\test\GPT_Image_2\Structure_Images_1721.jpg,1,synthetic,ai_generated,0.003,0.0,False
+ai_mllm_fair,D:\!Forensics agent\data\processed\image\mllm_fair\test\FLUX.2\Hybrid_Images_0636.jpg,1,synthetic,ai_generated,0.007,0.0,False
+ai_mllm_fair,D:\!Forensics agent\data\processed\image\mllm_fair\test\GPT_Image_2\Hybrid_Images_1255.jpg,1,synthetic,ai_generated,0.008,0.0,False
+ai_mllm_fair,D:\!Forensics agent\data\processed\image\mllm_fair\test\GPT_Image_2\Hybrid_Images_0701.jpg,1,synthetic,ai_generated,0.003,0.0,False
+ai_mllm_fair,D:\!Forensics agent\data\processed\image\mllm_fair\test\Nano_Banana_2\Structure_Images_0647.jpg,1,synthetic,ai_generated,0.014,0.0,False
+ai_unseen_qwen,D:\!Forensics agent\data\processed\image\mllm_fair\unseen_gen\Qwen_Image_2.1\Structure_Images_1944.jpg,1,synthetic,ai_generated,0.005,0.0,False
+ai_unseen_qwen,D:\!Forensics agent\data\processed\image\mllm_fair\unseen_gen\Qwen_Image_2.1\Structure_Images_0741.jpg,1,synthetic,ai_generated,0.0,0.0,False
+ai_unseen_qwen,D:\!Forensics agent\data\processed\image\mllm_fair\unseen_gen\Qwen_Image_2.1\Structure_Images_1338.jpg,1,synthetic,ai_generated,0.003,0.0,False
+ai_unseen_qwen,D:\!Forensics agent\data\processed\image\mllm_fair\unseen_gen\Qwen_Image_2.1\Texture_Images_2094.jpg,1,synthetic,ai_generated,0.067,0.0,False
+ai_unseen_qwen,D:\!Forensics agent\data\processed\image\mllm_fair\unseen_gen\Qwen_Image_2.1\Texture_Images_2649.jpg,1,synthetic,ai_generated,0.007,0.0,False
+ai_unseen_qwen,D:\!Forensics agent\data\processed\image\mllm_fair\unseen_gen\Qwen_Image_2.1\Structure_Images_0972.jpg,1,synthetic,ai_generated,0.002,0.0,False
+ai_unseen_qwen,D:\!Forensics agent\data\processed\image\mllm_fair\unseen_gen\Qwen_Image_2.1\Hybrid_Images_1541.jpg,1,synthetic,ai_generated,0.004,0.0,False
+ai_unseen_qwen,D:\!Forensics agent\data\processed\image\mllm_fair\unseen_gen\Qwen_Image_2.1\Hybrid_Images_1576.jpg,1,synthetic,ai_generated,0.006,0.0,False
+ai_unseen_qwen,D:\!Forensics agent\data\processed\image\mllm_fair\unseen_gen\Qwen_Image_2.1\Texture_Images_1159.jpg,1,uncertain,inconclusive,0.102,0.0,False
+ai_unseen_qwen,D:\!Forensics agent\data\processed\image\mllm_fair\unseen_gen\Qwen_Image_2.1\Texture_Images_1565.jpg,1,uncertain,inconclusive,0.007,0.0,False
+ai_unseen_qwen,D:\!Forensics agent\data\processed\image\mllm_fair\unseen_gen\Qwen_Image_2.1\Texture_Images_0701.jpg,1,authentic,no_traces,0.19,0.0064,False
+ai_unseen_qwen,D:\!Forensics agent\data\processed\image\mllm_fair\unseen_gen\Qwen_Image_2.1\Hybrid_Images_1786.jpg,1,synthetic,ai_generated,0.012,0.0,False
+ai_unseen_qwen,D:\!Forensics agent\data\processed\image\mllm_fair\unseen_gen\Qwen_Image_2.1\Texture_Images_2010.jpg,1,authentic,no_traces,0.265,0.0004,False
+ai_unseen_qwen,D:\!Forensics agent\data\processed\image\mllm_fair\unseen_gen\Qwen_Image_2.1\Texture_Images_0818.jpg,1,uncertain,inconclusive,0.071,0.0,False
+ai_unseen_qwen,D:\!Forensics agent\data\processed\image\mllm_fair\unseen_gen\Qwen_Image_2.1\Hybrid_Images_1616.jpg,1,synthetic,ai_generated,0.007,0.0,False
+ai_unseen_qwen,D:\!Forensics agent\data\processed\image\mllm_fair\unseen_gen\Qwen_Image_2.1\Texture_Images_1321.jpg,1,uncertain,inconclusive,0.185,0.0,False
+ai_unseen_qwen,D:\!Forensics agent\data\processed\image\mllm_fair\unseen_gen\Qwen_Image_2.1\Hybrid_Images_2424.jpg,1,synthetic,ai_generated,0.002,0.0,False
+ai_unseen_qwen,D:\!Forensics agent\data\processed\image\mllm_fair\unseen_gen\Qwen_Image_2.1\Structure_Images_2599.jpg,1,synthetic,ai_generated,0.005,0.0,False
+ai_unseen_qwen,D:\!Forensics agent\data\processed\image\mllm_fair\unseen_gen\Qwen_Image_2.1\Texture_Images_0538.jpg,1,authentic,no_traces,0.11,0.0,False
+ai_unseen_qwen,D:\!Forensics agent\data\processed\image\mllm_fair\unseen_gen\Qwen_Image_2.1\Structure_Images_0859.jpg,1,synthetic,ai_generated,0.003,0.0,False
+ai_unseen_qwen,D:\!Forensics agent\data\processed\image\mllm_fair\unseen_gen\Qwen_Image_2.1\Hybrid_Images_2635.jpg,1,synthetic,ai_generated,0.418,0.0627,False
+ai_unseen_qwen,D:\!Forensics agent\data\processed\image\mllm_fair\unseen_gen\Qwen_Image_2.1\Structure_Images_0155.jpg,1,synthetic,ai_generated,0.002,0.0,False
+ai_unseen_qwen,D:\!Forensics agent\data\processed\image\mllm_fair\unseen_gen\Qwen_Image_2.1\Hybrid_Images_1020.jpg,1,synthetic,ai_generated,0.006,0.0,False
+ai_unseen_qwen,D:\!Forensics agent\data\processed\image\mllm_fair\unseen_gen\Qwen_Image_2.1\Structure_Images_0987.jpg,1,synthetic,ai_generated,0.004,0.0,False
+ai_unseen_qwen,D:\!Forensics agent\data\processed\image\mllm_fair\unseen_gen\Qwen_Image_2.1\Hybrid_Images_2038.jpg,1,synthetic,ai_generated,0.004,0.0,False
+ai_unseen_qwen,D:\!Forensics agent\data\processed\image\mllm_fair\unseen_gen\Qwen_Image_2.1\Texture_Images_2142.jpg,1,uncertain,inconclusive,0.24,0.0,False
+ai_unseen_qwen,D:\!Forensics agent\data\processed\image\mllm_fair\unseen_gen\Qwen_Image_2.1\Structure_Images_2289.jpg,1,synthetic,ai_generated,0.005,0.0,False
+ai_unseen_qwen,D:\!Forensics agent\data\processed\image\mllm_fair\unseen_gen\Qwen_Image_2.1\Structure_Images_2686.jpg,1,synthetic,ai_generated,0.004,0.0,False
+ai_unseen_qwen,D:\!Forensics agent\data\processed\image\mllm_fair\unseen_gen\Qwen_Image_2.1\Hybrid_Images_2146.jpg,1,synthetic,ai_generated,0.011,0.0,False
+ai_unseen_qwen,D:\!Forensics agent\data\processed\image\mllm_fair\unseen_gen\Qwen_Image_2.1\Texture_Images_2314.jpg,1,synthetic,ai_generated,0.032,0.0,False
+ai_unseen_qwen,D:\!Forensics agent\data\processed\image\mllm_fair\unseen_gen\Qwen_Image_2.1\Texture_Images_2079.jpg,1,synthetic,ai_generated,0.115,0.0,False
+ai_unseen_qwen,D:\!Forensics agent\data\processed\image\mllm_fair\unseen_gen\Qwen_Image_2.1\Structure_Images_2681.jpg,1,synthetic,ai_generated,0.005,0.0,False
+ai_unseen_qwen,D:\!Forensics agent\data\processed\image\mllm_fair\unseen_gen\Qwen_Image_2.1\Hybrid_Images_2384.jpg,1,synthetic,ai_generated,0.01,0.0,False
+ai_unseen_qwen,D:\!Forensics agent\data\processed\image\mllm_fair\unseen_gen\Qwen_Image_2.1\Structure_Images_1377.jpg,1,synthetic,ai_generated,0.005,0.0,False
+ai_unseen_qwen,D:\!Forensics agent\data\processed\image\mllm_fair\unseen_gen\Qwen_Image_2.1\Texture_Images_1819.jpg,1,uncertain,inconclusive,0.012,0.0,False
+ai_unseen_qwen,D:\!Forensics agent\data\processed\image\mllm_fair\unseen_gen\Qwen_Image_2.1\Texture_Images_0669.jpg,1,synthetic,ai_generated,0.259,0.0152,False
+ai_unseen_qwen,D:\!Forensics agent\data\processed\image\mllm_fair\unseen_gen\Qwen_Image_2.1\Hybrid_Images_1061.jpg,1,synthetic,ai_generated,0.006,0.0,False
+ai_unseen_qwen,D:\!Forensics agent\data\processed\image\mllm_fair\unseen_gen\Qwen_Image_2.1\Texture_Images_0787.jpg,1,uncertain,inconclusive,0.363,0.1474,False
+ai_unseen_qwen,D:\!Forensics agent\data\processed\image\mllm_fair\unseen_gen\Qwen_Image_2.1\Hybrid_Images_1075.jpg,1,synthetic,ai_generated,0.018,0.0,False
+ai_unseen_qwen,D:\!Forensics agent\data\processed\image\mllm_fair\unseen_gen\Qwen_Image_2.1\Texture_Images_1356.jpg,1,uncertain,inconclusive,0.005,0.0,False
+ai_unseen_qwen,D:\!Forensics agent\data\processed\image\mllm_fair\unseen_gen\Qwen_Image_2.1\Hybrid_Images_2500.jpg,1,synthetic,ai_generated,0.145,0.0018,False
+ai_unseen_qwen,D:\!Forensics agent\data\processed\image\mllm_fair\unseen_gen\Qwen_Image_2.1\Texture_Images_2895.jpg,1,uncertain,inconclusive,0.386,0.1411,False
+ai_unseen_qwen,D:\!Forensics agent\data\processed\image\mllm_fair\unseen_gen\Qwen_Image_2.1\Hybrid_Images_0593.jpg,1,synthetic,ai_generated,0.379,0.0879,False
+ai_unseen_qwen,D:\!Forensics agent\data\processed\image\mllm_fair\unseen_gen\Qwen_Image_2.1\Hybrid_Images_2737.jpg,1,synthetic,ai_generated,0.069,0.0,False
+ai_unseen_qwen,D:\!Forensics agent\data\processed\image\mllm_fair\unseen_gen\Qwen_Image_2.1\Structure_Images_1508.jpg,1,synthetic,ai_generated,0.005,0.0,False
+ai_unseen_qwen,D:\!Forensics agent\data\processed\image\mllm_fair\unseen_gen\Qwen_Image_2.1\Texture_Images_2919.jpg,1,synthetic,ai_generated,0.89,0.1535,False
+ai_unseen_qwen,D:\!Forensics agent\data\processed\image\mllm_fair\unseen_gen\Qwen_Image_2.1\Hybrid_Images_1841.jpg,1,synthetic,ai_generated,0.002,0.0,False
+ai_unseen_qwen,D:\!Forensics agent\data\processed\image\mllm_fair\unseen_gen\Qwen_Image_2.1\Texture_Images_0759.jpg,1,authentic,no_traces,0.006,0.0,False
+ai_unseen_qwen,D:\!Forensics agent\data\processed\image\mllm_fair\unseen_gen\Qwen_Image_2.1\Structure_Images_1998.jpg,1,synthetic,ai_generated,0.007,0.0,False
+ai_unseen_qwen,D:\!Forensics agent\data\processed\image\mllm_fair\unseen_gen\Qwen_Image_2.1\Hybrid_Images_2064.jpg,1,synthetic,ai_generated,0.006,0.0,False
+ai_unseen_qwen,D:\!Forensics agent\data\processed\image\mllm_fair\unseen_gen\Qwen_Image_2.1\Texture_Images_0335.jpg,1,authentic,no_traces,0.004,0.0,False
+ai_unseen_qwen,D:\!Forensics agent\data\processed\image\mllm_fair\unseen_gen\Qwen_Image_2.1\Hybrid_Images_0811.jpg,1,synthetic,ai_generated,0.023,0.0,False
+ai_unseen_qwen,D:\!Forensics agent\data\processed\image\mllm_fair\unseen_gen\Qwen_Image_2.1\Structure_Images_1188.jpg,1,synthetic,ai_generated,0.004,0.0,False
+ai_unseen_qwen,D:\!Forensics agent\data\processed\image\mllm_fair\unseen_gen\Qwen_Image_2.1\Texture_Images_0917.jpg,1,uncertain,inconclusive,0.028,0.0,False
+ai_unseen_qwen,D:\!Forensics agent\data\processed\image\mllm_fair\unseen_gen\Qwen_Image_2.1\Texture_Images_0135.jpg,1,uncertain,inconclusive,0.119,0.0,False
+ai_unseen_qwen,D:\!Forensics agent\data\processed\image\mllm_fair\unseen_gen\Qwen_Image_2.1\Hybrid_Images_2618.jpg,1,synthetic,ai_generated,0.008,0.0,False
+ai_unseen_qwen,D:\!Forensics agent\data\processed\image\mllm_fair\unseen_gen\Qwen_Image_2.1\Texture_Images_2181.jpg,1,uncertain,inconclusive,0.124,0.0187,False
+ai_unseen_qwen,D:\!Forensics agent\data\processed\image\mllm_fair\unseen_gen\Qwen_Image_2.1\Structure_Images_0895.jpg,1,synthetic,ai_generated,0.008,0.0,False
+ai_unseen_qwen,D:\!Forensics agent\data\processed\image\mllm_fair\unseen_gen\Qwen_Image_2.1\Texture_Images_1711.jpg,1,uncertain,inconclusive,0.066,0.0,True
+ai_unseen_qwen,D:\!Forensics agent\data\processed\image\mllm_fair\unseen_gen\Qwen_Image_2.1\Texture_Images_1875.jpg,1,authentic,no_traces,0.056,0.0,False
+ai_unseen_qwen,D:\!Forensics agent\data\processed\image\mllm_fair\unseen_gen\Qwen_Image_2.1\Hybrid_Images_2926.jpg,1,synthetic,ai_generated,0.01,0.0,False
+ai_unseen_qwen,D:\!Forensics agent\data\processed\image\mllm_fair\unseen_gen\Qwen_Image_2.1\Texture_Images_1891.jpg,1,synthetic,ai_generated,0.1,0.0,False
+ai_unseen_qwen,D:\!Forensics agent\data\processed\image\mllm_fair\unseen_gen\Qwen_Image_2.1\Texture_Images_1799.jpg,1,uncertain,inconclusive,0.097,0.0,False
+ai_unseen_qwen,D:\!Forensics agent\data\processed\image\mllm_fair\unseen_gen\Qwen_Image_2.1\Hybrid_Images_2457.jpg,1,synthetic,ai_generated,0.007,0.0,False
+ai_unseen_qwen,D:\!Forensics agent\data\processed\image\mllm_fair\unseen_gen\Qwen_Image_2.1\Texture_Images_2323.jpg,1,synthetic,ai_generated,0.218,0.0,False
+ai_unseen_qwen,D:\!Forensics agent\data\processed\image\mllm_fair\unseen_gen\Qwen_Image_2.1\Hybrid_Images_2933.jpg,1,uncertain,inconclusive,0.361,0.0496,False
+ai_unseen_qwen,D:\!Forensics agent\data\processed\image\mllm_fair\unseen_gen\Qwen_Image_2.1\Structure_Images_0556.jpg,1,synthetic,ai_generated,0.005,0.0,False
+ai_unseen_qwen,D:\!Forensics agent\data\processed\image\mllm_fair\unseen_gen\Qwen_Image_2.1\Texture_Images_1056.jpg,1,authentic,no_traces,0.05,0.0,False
+ai_unseen_qwen,D:\!Forensics agent\data\processed\image\mllm_fair\unseen_gen\Qwen_Image_2.1\Hybrid_Images_1722.jpg,1,synthetic,ai_edited,0.951,0.0401,False
+ai_unseen_qwen,D:\!Forensics agent\data\processed\image\mllm_fair\unseen_gen\Qwen_Image_2.1\Hybrid_Images_1546.jpg,1,synthetic,ai_generated,0.062,0.0015,False
+ai_unseen_qwen,D:\!Forensics agent\data\processed\image\mllm_fair\unseen_gen\Qwen_Image_2.1\Hybrid_Images_0556.jpg,1,synthetic,ai_generated,0.024,0.0,False
+ai_unseen_qwen,D:\!Forensics agent\data\processed\image\mllm_fair\unseen_gen\Qwen_Image_2.1\Hybrid_Images_1469.jpg,1,synthetic,ai_generated,0.009,0.0,False
+ai_unseen_qwen,D:\!Forensics agent\data\processed\image\mllm_fair\unseen_gen\Qwen_Image_2.1\Hybrid_Images_2170.jpg,1,synthetic,ai_generated,0.297,0.0871,False
+ai_unseen_qwen,D:\!Forensics agent\data\processed\image\mllm_fair\unseen_gen\Qwen_Image_2.1\Hybrid_Images_0938.jpg,1,synthetic,ai_generated,0.004,0.0,False
+ai_unseen_qwen,D:\!Forensics agent\data\processed\image\mllm_fair\unseen_gen\Qwen_Image_2.1\Hybrid_Images_1045.jpg,1,synthetic,ai_generated,0.011,0.0,False
+ai_unseen_qwen,D:\!Forensics agent\data\processed\image\mllm_fair\unseen_gen\Qwen_Image_2.1\Hybrid_Images_1065.jpg,1,synthetic,ai_generated,0.008,0.0,False
+ai_unseen_qwen,D:\!Forensics agent\data\processed\image\mllm_fair\unseen_gen\Qwen_Image_2.1\Texture_Images_1004.jpg,1,uncertain,inconclusive,0.007,0.0,False
+ai_unseen_qwen,D:\!Forensics agent\data\processed\image\mllm_fair\unseen_gen\Qwen_Image_2.1\Texture_Images_1436.jpg,1,uncertain,inconclusive,0.122,0.0,False
+ai_unseen_qwen,D:\!Forensics agent\data\processed\image\mllm_fair\unseen_gen\Qwen_Image_2.1\Hybrid_Images_1503.jpg,1,synthetic,ai_generated,0.006,0.0,False
+ai_unseen_qwen,D:\!Forensics agent\data\processed\image\mllm_fair\unseen_gen\Qwen_Image_2.1\Texture_Images_2598.jpg,1,uncertain,inconclusive,0.322,0.1609,False
+ai_unseen_qwen,D:\!Forensics agent\data\processed\image\mllm_fair\unseen_gen\Qwen_Image_2.1\Structure_Images_1927.jpg,1,synthetic,ai_generated,0.003,0.0,False
+ai_unseen_qwen,D:\!Forensics agent\data\processed\image\mllm_fair\unseen_gen\Qwen_Image_2.1\Structure_Images_2200.jpg,1,uncertain,inconclusive,0.001,0.0,False
+ai_unseen_qwen,D:\!Forensics agent\data\processed\image\mllm_fair\unseen_gen\Qwen_Image_2.1\Structure_Images_1461.jpg,1,synthetic,ai_generated,0.004,0.0,False
+ai_unseen_qwen,D:\!Forensics agent\data\processed\image\mllm_fair\unseen_gen\Qwen_Image_2.1\Structure_Images_1176.jpg,1,synthetic,ai_generated,0.005,0.0,False
+ai_unseen_qwen,D:\!Forensics agent\data\processed\image\mllm_fair\unseen_gen\Qwen_Image_2.1\Texture_Images_2385.jpg,1,uncertain,inconclusive,0.065,0.0,True
+ai_unseen_qwen,D:\!Forensics agent\data\processed\image\mllm_fair\unseen_gen\Qwen_Image_2.1\Texture_Images_2296.jpg,1,synthetic,ai_generated,0.396,0.0838,False
+ai_unseen_qwen,D:\!Forensics agent\data\processed\image\mllm_fair\unseen_gen\Qwen_Image_2.1\Structure_Images_1827.jpg,1,synthetic,ai_generated,0.004,0.0,False
+ai_unseen_qwen,D:\!Forensics agent\data\processed\image\mllm_fair\unseen_gen\Qwen_Image_2.1\Structure_Images_0025.jpg,1,synthetic,ai_generated,0.006,0.0,False
+ai_unseen_qwen,D:\!Forensics agent\data\processed\image\mllm_fair\unseen_gen\Qwen_Image_2.1\Hybrid_Images_0022.jpg,1,synthetic,ai_generated,0.006,0.0,False
+ai_unseen_qwen,D:\!Forensics agent\data\processed\image\mllm_fair\unseen_gen\Qwen_Image_2.1\Texture_Images_1837.jpg,1,uncertain,inconclusive,0.004,0.0,False
+ai_unseen_qwen,D:\!Forensics agent\data\processed\image\mllm_fair\unseen_gen\Qwen_Image_2.1\Hybrid_Images_2300.jpg,1,synthetic,ai_generated,0.006,0.0,False
+ai_unseen_qwen,D:\!Forensics agent\data\processed\image\mllm_fair\unseen_gen\Qwen_Image_2.1\Hybrid_Images_0282.jpg,1,synthetic,ai_generated,0.149,0.0003,False
+ai_unseen_qwen,D:\!Forensics agent\data\processed\image\mllm_fair\unseen_gen\Qwen_Image_2.1\Hybrid_Images_0274.jpg,1,synthetic,ai_generated,0.307,0.0558,False
+ai_unseen_qwen,D:\!Forensics agent\data\processed\image\mllm_fair\unseen_gen\Qwen_Image_2.1\Texture_Images_1135.jpg,1,authentic,no_traces,0.003,0.0,False
+ai_unseen_qwen,D:\!Forensics agent\data\processed\image\mllm_fair\unseen_gen\Qwen_Image_2.1\Hybrid_Images_2869.jpg,1,synthetic,ai_generated,0.006,0.0,False
+ai_unseen_qwen,D:\!Forensics agent\data\processed\image\mllm_fair\unseen_gen\Qwen_Image_2.1\Structure_Images_2108.jpg,1,synthetic,ai_generated,0.004,0.0,False
+ai_unseen_qwen,D:\!Forensics agent\data\processed\image\mllm_fair\unseen_gen\Qwen_Image_2.1\Structure_Images_1097.jpg,1,synthetic,ai_generated,0.005,0.0,False
+ai_unseen_qwen,D:\!Forensics agent\data\processed\image\mllm_fair\unseen_gen\Qwen_Image_2.1\Hybrid_Images_0385.jpg,1,synthetic,ai_generated,0.009,0.0,False
+ai_unseen_qwen,D:\!Forensics agent\data\processed\image\mllm_fair\unseen_gen\Qwen_Image_2.1\Structure_Images_1760.jpg,1,synthetic,ai_generated,0.008,0.0,False
+ai_unseen_qwen,D:\!Forensics agent\data\processed\image\mllm_fair\unseen_gen\Qwen_Image_2.1\Hybrid_Images_2719.jpg,1,synthetic,ai_generated,0.024,0.0,False
+ai_unseen_qwen,D:\!Forensics agent\data\processed\image\mllm_fair\unseen_gen\Qwen_Image_2.1\Texture_Images_1431.jpg,1,uncertain,inconclusive,0.128,0.0,False
+ai_unseen_qwen,D:\!Forensics agent\data\processed\image\mllm_fair\unseen_gen\Qwen_Image_2.1\Hybrid_Images_2025.jpg,1,synthetic,ai_generated,0.062,0.0042,False
+ai_unseen_qwen,D:\!Forensics agent\data\processed\image\mllm_fair\unseen_gen\Qwen_Image_2.1\Texture_Images_2231.jpg,1,uncertain,inconclusive,0.151,0.0,False
+ai_unseen_qwen,D:\!Forensics agent\data\processed\image\mllm_fair\unseen_gen\Qwen_Image_2.1\Structure_Images_1401.jpg,1,synthetic,ai_generated,0.007,0.0,False
+ai_unseen_qwen,D:\!Forensics agent\data\processed\image\mllm_fair\unseen_gen\Qwen_Image_2.1\Hybrid_Images_2442.jpg,1,synthetic,ai_generated,0.495,0.0945,False
+ai_unseen_qwen,D:\!Forensics agent\data\processed\image\mllm_fair\unseen_gen\Qwen_Image_2.1\Texture_Images_1553.jpg,1,synthetic,ai_generated,0.124,0.0,False
+ai_unseen_qwen,D:\!Forensics agent\data\processed\image\mllm_fair\unseen_gen\Qwen_Image_2.1\Texture_Images_2196.jpg,1,authentic,no_traces,0.013,0.0,False
+ai_unseen_qwen,D:\!Forensics agent\data\processed\image\mllm_fair\unseen_gen\Qwen_Image_2.1\Structure_Images_2960.jpg,1,synthetic,ai_generated,0.002,0.0,False
+ai_unseen_qwen,D:\!Forensics agent\data\processed\image\mllm_fair\unseen_gen\Qwen_Image_2.1\Structure_Images_2526.jpg,1,synthetic,ai_generated,0.004,0.0,False
+ai_unseen_qwen,D:\!Forensics agent\data\processed\image\mllm_fair\unseen_gen\Qwen_Image_2.1\Texture_Images_1410.jpg,1,authentic,no_traces,0.128,0.0,False
+ai_unseen_qwen,D:\!Forensics agent\data\processed\image\mllm_fair\unseen_gen\Qwen_Image_2.1\Structure_Images_0787.jpg,1,uncertain,inconclusive,0.001,0.0,False
+ai_unseen_qwen,D:\!Forensics agent\data\processed\image\mllm_fair\unseen_gen\Qwen_Image_2.1\Texture_Images_2726.jpg,1,uncertain,inconclusive,0.538,0.1721,False
+ai_unseen_qwen,D:\!Forensics agent\data\processed\image\mllm_fair\unseen_gen\Qwen_Image_2.1\Hybrid_Images_0466.jpg,1,synthetic,ai_generated,0.01,0.0,False
+ai_unseen_qwen,D:\!Forensics agent\data\processed\image\mllm_fair\unseen_gen\Qwen_Image_2.1\Hybrid_Images_1305.jpg,1,synthetic,ai_generated,0.028,0.0,False
+ai_unseen_qwen,D:\!Forensics agent\data\processed\image\mllm_fair\unseen_gen\Qwen_Image_2.1\Structure_Images_1272.jpg,1,synthetic,ai_generated,0.003,0.0,False
+ai_unseen_qwen,D:\!Forensics agent\data\processed\image\mllm_fair\unseen_gen\Qwen_Image_2.1\Texture_Images_1195.jpg,1,authentic,no_traces,0.011,0.0,False
+ai_unseen_qwen,D:\!Forensics agent\data\processed\image\mllm_fair\unseen_gen\Qwen_Image_2.1\Structure_Images_0489.jpg,1,synthetic,ai_generated,0.007,0.0,False
+ai_unseen_qwen,D:\!Forensics agent\data\processed\image\mllm_fair\unseen_gen\Qwen_Image_2.1\Hybrid_Images_2430.jpg,1,synthetic,ai_generated,0.251,0.0107,False
+ai_unseen_qwen,D:\!Forensics agent\data\processed\image\mllm_fair\unseen_gen\Qwen_Image_2.1\Texture_Images_1295.jpg,1,uncertain,inconclusive,0.13,0.0,False
+ai_unseen_qwen,D:\!Forensics agent\data\processed\image\mllm_fair\unseen_gen\Qwen_Image_2.1\Texture_Images_1327.jpg,1,uncertain,inconclusive,0.03,0.0,False
+ai_unseen_qwen,D:\!Forensics agent\data\processed\image\mllm_fair\unseen_gen\Qwen_Image_2.1\Texture_Images_0273.jpg,1,authentic,no_traces,0.006,0.0,False
+ai_unseen_qwen,D:\!Forensics agent\data\processed\image\mllm_fair\unseen_gen\Qwen_Image_2.1\Texture_Images_1567.jpg,1,authentic,no_traces,0.145,0.0,False
+ai_unseen_qwen,D:\!Forensics agent\data\processed\image\mllm_fair\unseen_gen\Qwen_Image_2.1\Structure_Images_2342.jpg,1,synthetic,ai_generated,0.007,0.0,False
+ai_unseen_qwen,D:\!Forensics agent\data\processed\image\mllm_fair\unseen_gen\Qwen_Image_2.1\Structure_Images_0892.jpg,1,synthetic,ai_generated,0.006,0.0,False
+ai_unseen_qwen,D:\!Forensics agent\data\processed\image\mllm_fair\unseen_gen\Qwen_Image_2.1\Structure_Images_0091.jpg,1,synthetic,ai_generated,0.006,0.0,False
+ai_unseen_qwen,D:\!Forensics agent\data\processed\image\mllm_fair\unseen_gen\Qwen_Image_2.1\Texture_Images_0719.jpg,1,authentic,no_traces,0.004,0.0,False
+ai_unseen_qwen,D:\!Forensics agent\data\processed\image\mllm_fair\unseen_gen\Qwen_Image_2.1\Texture_Images_1067.jpg,1,synthetic,ai_generated,0.08,0.0,False
+ai_unseen_qwen,D:\!Forensics agent\data\processed\image\mllm_fair\unseen_gen\Qwen_Image_2.1\Structure_Images_2302.jpg,1,synthetic,ai_generated,0.005,0.0,False
+ai_unseen_qwen,D:\!Forensics agent\data\processed\image\mllm_fair\unseen_gen\Qwen_Image_2.1\Structure_Images_1464.jpg,1,synthetic,ai_generated,0.003,0.0,False
+ai_unseen_qwen,D:\!Forensics agent\data\processed\image\mllm_fair\unseen_gen\Qwen_Image_2.1\Hybrid_Images_1345.jpg,1,synthetic,ai_generated,0.383,0.1076,False
+ai_unseen_qwen,D:\!Forensics agent\data\processed\image\mllm_fair\unseen_gen\Qwen_Image_2.1\Texture_Images_2626.jpg,1,uncertain,inconclusive,0.007,0.0,False
+ai_unseen_qwen,D:\!Forensics agent\data\processed\image\mllm_fair\unseen_gen\Qwen_Image_2.1\Structure_Images_0647.jpg,1,synthetic,ai_generated,0.004,0.0,False
+ai_unseen_qwen,D:\!Forensics agent\data\processed\image\mllm_fair\unseen_gen\Qwen_Image_2.1\Hybrid_Images_1344.jpg,1,synthetic,ai_generated,0.249,0.0581,False
+ai_unseen_qwen,D:\!Forensics agent\data\processed\image\mllm_fair\unseen_gen\Qwen_Image_2.1\Hybrid_Images_2503.jpg,1,synthetic,ai_generated,0.226,0.0565,False
+ai_unseen_qwen,D:\!Forensics agent\data\processed\image\mllm_fair\unseen_gen\Qwen_Image_2.1\Texture_Images_0797.jpg,1,synthetic,ai_generated,0.15,0.0,False
+ai_unseen_qwen,D:\!Forensics agent\data\processed\image\mllm_fair\unseen_gen\Qwen_Image_2.1\Structure_Images_0535.jpg,1,synthetic,ai_generated,0.004,0.0,False
+ai_unseen_qwen,D:\!Forensics agent\data\processed\image\mllm_fair\unseen_gen\Qwen_Image_2.1\Structure_Images_1856.jpg,1,synthetic,ai_generated,0.002,0.0,False
+ai_unseen_qwen,D:\!Forensics agent\data\processed\image\mllm_fair\unseen_gen\Qwen_Image_2.1\Hybrid_Images_0807.jpg,1,synthetic,ai_generated,0.081,0.0,False
+ai_unseen_qwen,D:\!Forensics agent\data\processed\image\mllm_fair\unseen_gen\Qwen_Image_2.1\Texture_Images_0037.jpg,1,authentic,no_traces,0.007,0.0,False
+ai_unseen_qwen,D:\!Forensics agent\data\processed\image\mllm_fair\unseen_gen\Qwen_Image_2.1\Texture_Images_0112.jpg,1,authentic,no_traces,0.195,0.0063,False
+ai_unseen_qwen,D:\!Forensics agent\data\processed\image\mllm_fair\unseen_gen\Qwen_Image_2.1\Structure_Images_2109.jpg,1,synthetic,ai_generated,0.0,0.0,False
+ai_unseen_qwen,D:\!Forensics agent\data\processed\image\mllm_fair\unseen_gen\Qwen_Image_2.1\Structure_Images_2184.jpg,1,synthetic,ai_generated,0.0,0.0,False
+ai_unseen_qwen,D:\!Forensics agent\data\processed\image\mllm_fair\unseen_gen\Qwen_Image_2.1\Texture_Images_0881.jpg,1,synthetic,ai_generated,0.156,0.0,False
+ai_unseen_qwen,D:\!Forensics agent\data\processed\image\mllm_fair\unseen_gen\Qwen_Image_2.1\Texture_Images_2387.jpg,1,synthetic,ai_generated,0.926,0.0826,False
+ai_unseen_qwen,D:\!Forensics agent\data\processed\image\mllm_fair\unseen_gen\Qwen_Image_2.1\Hybrid_Images_0723.jpg,1,synthetic,ai_generated,0.024,0.0,False
+ai_unseen_qwen,D:\!Forensics agent\data\processed\image\mllm_fair\unseen_gen\Qwen_Image_2.1\Texture_Images_1814.jpg,1,synthetic,ai_generated,0.118,0.0,False
+ai_unseen_qwen,D:\!Forensics agent\data\processed\image\mllm_fair\unseen_gen\Qwen_Image_2.1\Hybrid_Images_0844.jpg,1,synthetic,ai_generated,0.045,0.0,False
+ai_unseen_qwen,D:\!Forensics agent\data\processed\image\mllm_fair\unseen_gen\Qwen_Image_2.1\Hybrid_Images_0701.jpg,1,synthetic,ai_generated,0.032,0.0,False
+ai_unseen_qwen,D:\!Forensics agent\data\processed\image\mllm_fair\unseen_gen\Qwen_Image_2.1\Structure_Images_0014.jpg,1,synthetic,ai_generated,0.005,0.0,False
+ai_unseen_qwen,D:\!Forensics agent\data\processed\image\mllm_fair\unseen_gen\Qwen_Image_2.1\Structure_Images_2436.jpg,1,synthetic,ai_generated,0.0,0.0,False
+edit_sd_faces,D:\!Forensics agent\data\processed\image\local_edits\test\edited\test_0378.png,2,synthetic,ai_edited,1.0,0.0153,False
+edit_sd_faces,D:\!Forensics agent\data\processed\image\local_edits\test\edited\test_0165.png,2,synthetic,ai_generated,1.0,0.1849,False
+edit_sd_faces,D:\!Forensics agent\data\processed\image\local_edits\test\edited\test_0017.png,2,synthetic,ai_edited,1.0,0.2361,False
+edit_sd_faces,D:\!Forensics agent\data\processed\image\local_edits\test\edited\test_0179.png,2,synthetic,ai_generated,1.0,0.3597,False
+edit_sd_faces,D:\!Forensics agent\data\processed\image\local_edits\test\edited\test_0004.png,2,synthetic,ai_edited,1.0,0.2868,False
+edit_sd_faces,D:\!Forensics agent\data\processed\image\local_edits\test\edited\test_0249.png,2,synthetic,ai_edited,1.0,0.1985,False
+edit_sd_faces,D:\!Forensics agent\data\processed\image\local_edits\test\edited\test_0213.png,2,synthetic,ai_edited,1.0,0.0984,False
+edit_sd_faces,D:\!Forensics agent\data\processed\image\local_edits\test\edited\test_0361.png,2,synthetic,ai_edited,1.0,0.0199,False
+edit_sd_faces,D:\!Forensics agent\data\processed\image\local_edits\test\edited\test_0334.png,2,synthetic,ai_generated,1.0,0.2732,False
+edit_sd_faces,D:\!Forensics agent\data\processed\image\local_edits\test\edited\test_0005.png,2,synthetic,ai_generated,1.0,0.3105,False
+edit_sd_faces,D:\!Forensics agent\data\processed\image\local_edits\test\edited\test_0117.png,2,synthetic,ai_edited,1.0,0.1363,False
+edit_sd_faces,D:\!Forensics agent\data\processed\image\local_edits\test\edited\test_0246.png,2,synthetic,ai_edited,1.0,0.0115,False
+edit_sd_faces,D:\!Forensics agent\data\processed\image\local_edits\test\edited\test_0267.png,2,synthetic,ai_edited,1.0,0.103,False
+edit_sd_faces,D:\!Forensics agent\data\processed\image\local_edits\test\edited\test_0371.png,2,synthetic,ai_generated,1.0,0.2258,False
+edit_sd_faces,D:\!Forensics agent\data\processed\image\local_edits\test\edited\test_0127.png,2,synthetic,ai_edited,1.0,0.027,False
+edit_sd_faces,D:\!Forensics agent\data\processed\image\local_edits\test\edited\test_0201.png,2,synthetic,ai_generated,1.0,0.1579,False
+edit_sd_faces,D:\!Forensics agent\data\processed\image\local_edits\test\edited\test_0232.png,2,synthetic,ai_edited,1.0,0.1734,False
+edit_sd_faces,D:\!Forensics agent\data\processed\image\local_edits\test\edited\test_0314.png,2,synthetic,ai_edited,1.0,0.0708,False
+edit_sd_faces,D:\!Forensics agent\data\processed\image\local_edits\test\edited\test_0067.png,2,synthetic,ai_edited,1.0,0.0289,False
+edit_sd_faces,D:\!Forensics agent\data\processed\image\local_edits\test\edited\test_0191.png,2,synthetic,ai_generated,1.0,0.2636,False
+edit_sd_faces,D:\!Forensics agent\data\processed\image\local_edits\test\edited\test_0320.png,2,synthetic,ai_edited,1.0,0.069,False
+edit_sd_faces,D:\!Forensics agent\data\processed\image\local_edits\test\edited\test_0367.png,2,synthetic,ai_edited,1.0,0.0334,False
+edit_sd_faces,D:\!Forensics agent\data\processed\image\local_edits\test\edited\test_0224.png,2,synthetic,ai_edited,1.0,0.0685,False
+edit_sd_faces,D:\!Forensics agent\data\processed\image\local_edits\test\edited\test_0029.png,2,synthetic,ai_generated,1.0,0.1482,False
+edit_sd_faces,D:\!Forensics agent\data\processed\image\local_edits\test\edited\test_0256.png,2,synthetic,ai_generated,1.0,0.214,False
+edit_sd_faces,D:\!Forensics agent\data\processed\image\local_edits\test\edited\test_0277.png,2,synthetic,ai_generated,1.0,0.0192,False
+edit_sd_faces,D:\!Forensics agent\data\processed\image\local_edits\test\edited\test_0411.png,2,synthetic,ai_generated,1.0,0.1115,False
+edit_sd_faces,D:\!Forensics agent\data\processed\image\local_edits\test\edited\test_0403.png,2,synthetic,ai_edited,1.0,0.0511,False
+edit_sd_faces,D:\!Forensics agent\data\processed\image\local_edits\test\edited\test_0406.png,2,synthetic,ai_generated,1.0,0.1585,False
+edit_sd_faces,D:\!Forensics agent\data\processed\image\local_edits\test\edited\test_0227.png,2,synthetic,ai_generated,1.0,0.2935,False
+edit_sd_faces,D:\!Forensics agent\data\processed\image\local_edits\test\edited\test_0180.png,2,synthetic,ai_edited,1.0,0.0248,False
+edit_sd_faces,D:\!Forensics agent\data\processed\image\local_edits\test\edited\test_0273.png,2,synthetic,ai_generated,1.0,0.0932,False
+edit_sd_faces,D:\!Forensics agent\data\processed\image\local_edits\test\edited\test_0381.png,2,synthetic,ai_edited,1.0,0.0968,False
+edit_sd_faces,D:\!Forensics agent\data\processed\image\local_edits\test\edited\test_0299.png,2,synthetic,ai_generated,1.0,0.287,False
+edit_sd_faces,D:\!Forensics agent\data\processed\image\local_edits\test\edited\test_0359.png,2,synthetic,ai_generated,1.0,0.4568,False
+edit_sd_faces,D:\!Forensics agent\data\processed\image\local_edits\test\edited\test_0290.png,2,synthetic,ai_edited,1.0,0.0382,False
+edit_sd_faces,D:\!Forensics agent\data\processed\image\local_edits\test\edited\test_0047.png,2,synthetic,ai_generated,1.0,0.3128,False
+edit_sd_faces,D:\!Forensics agent\data\processed\image\local_edits\test\edited\test_0338.png,2,synthetic,ai_generated,1.0,0.0594,False
+edit_sd_faces,D:\!Forensics agent\data\processed\image\local_edits\test\edited\test_0242.png,2,synthetic,ai_generated,1.0,0.0426,False
+edit_sd_faces,D:\!Forensics agent\data\processed\image\local_edits\test\edited\test_0162.png,2,synthetic,ai_edited,1.0,0.0077,False
+edit_sd_faces,D:\!Forensics agent\data\processed\image\local_edits\test\edited\test_0168.png,2,synthetic,ai_edited,1.0,0.0081,False
+edit_sd_faces,D:\!Forensics agent\data\processed\image\local_edits\test\edited\test_0107.png,2,synthetic,ai_generated,1.0,0.3433,False
+edit_sd_faces,D:\!Forensics agent\data\processed\image\local_edits\test\edited\test_0366.png,2,synthetic,ai_edited,1.0,0.0136,False
+edit_sd_faces,D:\!Forensics agent\data\processed\image\local_edits\test\edited\test_0374.png,2,synthetic,ai_edited,1.0,0.0742,False
+edit_sd_faces,D:\!Forensics agent\data\processed\image\local_edits\test\edited\test_0085.png,2,synthetic,ai_edited,1.0,0.0567,False
+edit_sd_faces,D:\!Forensics agent\data\processed\image\local_edits\test\edited\test_0329.png,2,synthetic,ai_generated,1.0,0.4245,False
+edit_sd_faces,D:\!Forensics agent\data\processed\image\local_edits\test\edited\test_0356.png,2,synthetic,ai_edited,1.0,0.0678,False
+edit_sd_faces,D:\!Forensics agent\data\processed\image\local_edits\test\edited\test_0132.png,2,synthetic,ai_edited,1.0,0.0129,False
+edit_sd_faces,D:\!Forensics agent\data\processed\image\local_edits\test\edited\test_0324.png,2,authentic,no_traces,0.339,0.1521,False
+edit_sd_faces,D:\!Forensics agent\data\processed\image\local_edits\test\edited\test_0292.png,2,synthetic,ai_generated,1.0,0.2039,False
+edit_sd_faces,D:\!Forensics agent\data\processed\image\local_edits\test\edited\test_0006.png,2,synthetic,ai_edited,1.0,0.025,False
+edit_sd_faces,D:\!Forensics agent\data\processed\image\local_edits\test\edited\test_0272.png,2,synthetic,ai_edited,1.0,0.076,False
+edit_sd_faces,D:\!Forensics agent\data\processed\image\local_edits\test\edited\test_0230.png,2,synthetic,ai_edited,1.0,0.0987,False
+edit_sd_faces,D:\!Forensics agent\data\processed\image\local_edits\test\edited\test_0119.png,2,synthetic,ai_generated,1.0,0.3277,False
+edit_sd_faces,D:\!Forensics agent\data\processed\image\local_edits\test\edited\test_0062.png,2,synthetic,ai_edited,1.0,0.0518,False
+edit_sd_faces,D:\!Forensics agent\data\processed\image\local_edits\test\edited\test_0415.png,2,synthetic,ai_edited,1.0,0.0241,False
+edit_sd_faces,D:\!Forensics agent\data\processed\image\local_edits\test\edited\test_0229.png,2,synthetic,ai_generated,1.0,0.0461,False
+edit_sd_faces,D:\!Forensics agent\data\processed\image\local_edits\test\edited\test_0257.png,2,synthetic,ai_edited,1.0,0.347,False
+edit_sd_faces,D:\!Forensics agent\data\processed\image\local_edits\test\edited\test_0161.png,2,synthetic,ai_generated,1.0,0.1615,False
+edit_sd_faces,D:\!Forensics agent\data\processed\image\local_edits\test\edited\test_0394.png,2,synthetic,ai_edited,1.0,0.1831,False
+edit_sd_faces,D:\!Forensics agent\data\processed\image\local_edits\test\edited\test_0065.png,2,synthetic,ai_generated,1.0,0.2769,False
+edit_sd_faces,D:\!Forensics agent\data\processed\image\local_edits\test\edited\test_0350.png,2,synthetic,ai_edited,1.0,0.0705,False
+edit_sd_faces,D:\!Forensics agent\data\processed\image\local_edits\test\edited\test_0078.png,2,uncertain,inconclusive,0.002,0.0,False
+edit_sd_faces,D:\!Forensics agent\data\processed\image\local_edits\test\edited\test_0159.png,2,synthetic,ai_edited,1.0,0.1081,False
+edit_sd_faces,D:\!Forensics agent\data\processed\image\local_edits\test\edited\test_0185.png,2,synthetic,ai_generated,1.0,0.2532,False
+edit_sd_faces,D:\!Forensics agent\data\processed\image\local_edits\test\edited\test_0058.png,2,synthetic,ai_edited,1.0,0.2394,False
+edit_sd_faces,D:\!Forensics agent\data\processed\image\local_edits\test\edited\test_0261.png,2,synthetic,ai_generated,1.0,0.1444,False
+edit_sd_faces,D:\!Forensics agent\data\processed\image\local_edits\test\edited\test_0139.png,2,synthetic,ai_edited,1.0,0.0542,False
+edit_sd_faces,D:\!Forensics agent\data\processed\image\local_edits\test\edited\test_0080.png,2,synthetic,ai_edited,1.0,0.0476,False
+edit_sd_faces,D:\!Forensics agent\data\processed\image\local_edits\test\edited\test_0189.png,2,synthetic,ai_generated,1.0,0.1059,False
+edit_sd_faces,D:\!Forensics agent\data\processed\image\local_edits\test\edited\test_0228.png,2,synthetic,ai_edited,1.0,0.0094,False
+edit_sd_faces,D:\!Forensics agent\data\processed\image\local_edits\test\edited\test_0018.png,2,synthetic,ai_edited,1.0,0.0121,False
+edit_sd_faces,D:\!Forensics agent\data\processed\image\local_edits\test\edited\test_0040.png,2,synthetic,ai_edited,1.0,0.2407,False
+edit_sd_faces,D:\!Forensics agent\data\processed\image\local_edits\test\edited\test_0304.png,2,synthetic,ai_generated,1.0,0.2526,False
+edit_sd_faces,D:\!Forensics agent\data\processed\image\local_edits\test\edited\test_0187.png,2,synthetic,ai_edited,1.0,0.0232,False
+edit_sd_faces,D:\!Forensics agent\data\processed\image\local_edits\test\edited\test_0106.png,2,synthetic,ai_generated,1.0,0.157,False
+edit_sd_faces,D:\!Forensics agent\data\processed\image\local_edits\test\edited\test_0101.png,2,synthetic,ai_generated,1.0,0.3886,False
+edit_sd_faces,D:\!Forensics agent\data\processed\image\local_edits\test\edited\test_0275.png,2,synthetic,ai_generated,1.0,0.3323,False
+edit_sd_faces,D:\!Forensics agent\data\processed\image\local_edits\test\edited\test_0416.png,2,synthetic,ai_edited,1.0,0.069,False
+edit_sd_faces,D:\!Forensics agent\data\processed\image\local_edits\test\edited\test_0409.png,2,synthetic,ai_edited,1.0,0.0275,False
+edit_sd_faces,D:\!Forensics agent\data\processed\image\local_edits\test\edited\test_0250.png,2,synthetic,ai_edited,1.0,0.1772,False
+edit_sd_faces,D:\!Forensics agent\data\processed\image\local_edits\test\edited\test_0090.png,2,synthetic,ai_edited,1.0,0.0158,False
+edit_sd_faces,D:\!Forensics agent\data\processed\image\local_edits\test\edited\test_0326.png,2,synthetic,ai_edited,1.0,0.0531,False
+edit_sd_faces,D:\!Forensics agent\data\processed\image\local_edits\test\edited\test_0081.png,2,synthetic,ai_generated,1.0,0.1514,False
+edit_sd_faces,D:\!Forensics agent\data\processed\image\local_edits\test\edited\test_0358.png,2,synthetic,ai_generated,1.0,0.223,False
+edit_sd_faces,D:\!Forensics agent\data\processed\image\local_edits\test\edited\test_0245.png,2,synthetic,ai_generated,1.0,0.3028,False
+edit_sd_faces,D:\!Forensics agent\data\processed\image\local_edits\test\edited\test_0207.png,2,synthetic,ai_edited,1.0,0.0936,False
+edit_sd_faces,D:\!Forensics agent\data\processed\image\local_edits\test\edited\test_0122.png,2,synthetic,ai_edited,1.0,0.077,False
+edit_sd_faces,D:\!Forensics agent\data\processed\image\local_edits\test\edited\test_0377.png,2,synthetic,ai_generated,1.0,0.288,False
+edit_sd_faces,D:\!Forensics agent\data\processed\image\local_edits\test\edited\test_0349.png,2,synthetic,ai_edited,1.0,0.0487,False
+edit_sd_faces,D:\!Forensics agent\data\processed\image\local_edits\test\edited\test_0174.png,2,synthetic,ai_edited,1.0,0.0124,False
+edit_sd_faces,D:\!Forensics agent\data\processed\image\local_edits\test\edited\test_0011.png,2,synthetic,ai_edited,1.0,0.1814,False
+edit_sd_faces,D:\!Forensics agent\data\processed\image\local_edits\test\edited\test_0414.png,2,synthetic,ai_edited,1.0,0.0122,False
+edit_sd_faces,D:\!Forensics agent\data\processed\image\local_edits\test\edited\test_0303.png,2,synthetic,ai_edited,0.998,0.0394,False
+edit_sd_faces,D:\!Forensics agent\data\processed\image\local_edits\test\edited\test_0093.png,2,synthetic,ai_edited,1.0,0.1462,False
+edit_sd_faces,D:\!Forensics agent\data\processed\image\local_edits\test\edited\test_0298.png,2,synthetic,ai_generated,1.0,0.1853,False
+edit_sd_faces,D:\!Forensics agent\data\processed\image\local_edits\test\edited\test_0312.png,2,synthetic,ai_edited,1.0,0.0127,False
+edit_sd_faces,D:\!Forensics agent\data\processed\image\local_edits\test\edited\test_0041.png,2,synthetic,ai_edited,1.0,0.238,False
+edit_sd_faces,D:\!Forensics agent\data\processed\image\local_edits\test\edited\test_0164.png,2,synthetic,ai_edited,1.0,0.0663,False
+edit_sd_faces,D:\!Forensics agent\data\processed\image\local_edits\test\edited\test_0197.png,2,synthetic,ai_generated,1.0,0.33,False
+edit_sd_faces,D:\!Forensics agent\data\processed\image\local_edits\test\edited\test_0095.png,2,synthetic,ai_generated,1.0,0.1572,False
+edit_sd_faces,D:\!Forensics agent\data\processed\image\local_edits\test\edited\test_0092.png,2,synthetic,ai_generated,1.0,0.0503,False
+edit_sd_faces,D:\!Forensics agent\data\processed\image\local_edits\test\edited\test_0399.png,2,synthetic,ai_edited,1.0,0.1071,False
+edit_sd_faces,D:\!Forensics agent\data\processed\image\local_edits\test\edited\test_0285.png,2,synthetic,ai_edited,1.0,0.1052,False
+edit_sd_faces,D:\!Forensics agent\data\processed\image\local_edits\test\edited\test_0023.png,2,synthetic,ai_edited,1.0,0.2061,False
+edit_sd_faces,D:\!Forensics agent\data\processed\image\local_edits\test\edited\test_0315.png,2,synthetic,ai_generated,1.0,0.121,False
+edit_sd_faces,D:\!Forensics agent\data\processed\image\local_edits\test\edited\test_0013.png,2,synthetic,ai_generated,1.0,0.0412,False
+edit_sd_faces,D:\!Forensics agent\data\processed\image\local_edits\test\edited\test_0354.png,2,synthetic,ai_edited,1.0,0.0215,False
+edit_sd_faces,D:\!Forensics agent\data\processed\image\local_edits\test\edited\test_0061.png,2,synthetic,ai_edited,1.0,0.0312,False
+edit_sd_faces,D:\!Forensics agent\data\processed\image\local_edits\test\edited\test_0171.png,2,synthetic,ai_edited,1.0,0.0864,False
+edit_sd_faces,D:\!Forensics agent\data\processed\image\local_edits\test\edited\test_0341.png,2,synthetic,ai_generated,1.0,0.2595,False
+edit_sd_faces,D:\!Forensics agent\data\processed\image\local_edits\test\edited\test_0102.png,2,synthetic,ai_edited,1.0,0.0114,False
+edit_sd_faces,D:\!Forensics agent\data\processed\image\local_edits\test\edited\test_0039.png,2,synthetic,ai_generated,1.0,0.1612,False
+edit_sd_faces,D:\!Forensics agent\data\processed\image\local_edits\test\edited\test_0382.png,2,synthetic,ai_edited,1.0,0.1354,False
+edit_sd_faces,D:\!Forensics agent\data\processed\image\local_edits\test\edited\test_0173.png,2,synthetic,ai_generated,1.0,0.2626,False
+edit_sd_faces,D:\!Forensics agent\data\processed\image\local_edits\test\edited\test_0372.png,2,synthetic,ai_edited,1.0,0.0159,False
+edit_sd_faces,D:\!Forensics agent\data\processed\image\local_edits\test\edited\test_0172.png,2,synthetic,ai_edited,1.0,0.2434,False
+edit_sd_faces,D:\!Forensics agent\data\processed\image\local_edits\test\edited\test_0098.png,2,synthetic,ai_generated,1.0,0.0631,False
+edit_sd_faces,D:\!Forensics agent\data\processed\image\local_edits\test\edited\test_0355.png,2,uncertain,inconclusive,1.0,0.0214,False
+edit_sd_faces,D:\!Forensics agent\data\processed\image\local_edits\test\edited\test_0244.png,2,synthetic,ai_generated,1.0,0.3013,False
+edit_sd_faces,D:\!Forensics agent\data\processed\image\local_edits\test\edited\test_0295.png,2,synthetic,ai_edited,1.0,0.0437,False
+edit_sd_faces,D:\!Forensics agent\data\processed\image\local_edits\test\edited\test_0383.png,2,synthetic,ai_edited,1.0,0.4038,False
+edit_sd_faces,D:\!Forensics agent\data\processed\image\local_edits\test\edited\test_0223.png,2,synthetic,ai_generated,1.0,0.0342,False
+edit_sd_faces,D:\!Forensics agent\data\processed\image\local_edits\test\edited\test_0368.png,2,synthetic,ai_generated,1.0,0.0628,False
+edit_sd_faces,D:\!Forensics agent\data\processed\image\local_edits\test\edited\test_0274.png,2,synthetic,ai_generated,1.0,0.2316,False
+edit_sd_faces,D:\!Forensics agent\data\processed\image\local_edits\test\edited\test_0291.png,2,synthetic,ai_edited,1.0,0.1076,False
+edit_sd_faces,D:\!Forensics agent\data\processed\image\local_edits\test\edited\test_0082.png,2,synthetic,ai_edited,1.0,0.1956,False
+edit_sd_faces,D:\!Forensics agent\data\processed\image\local_edits\test\edited\test_0385.png,2,synthetic,ai_edited,1.0,0.0266,False
+edit_sd_faces,D:\!Forensics agent\data\processed\image\local_edits\test\edited\test_0186.png,2,synthetic,ai_edited,1.0,0.0137,False
+edit_sd_faces,D:\!Forensics agent\data\processed\image\local_edits\test\edited\test_0027.png,2,synthetic,ai_edited,1.0,0.16,False
+edit_sd_faces,D:\!Forensics agent\data\processed\image\local_edits\test\edited\test_0089.png,2,synthetic,ai_generated,1.0,0.0711,False
+edit_sd_faces,D:\!Forensics agent\data\processed\image\local_edits\test\edited\test_0327.png,2,synthetic,ai_edited,1.0,0.1075,False
+edit_sd_faces,D:\!Forensics agent\data\processed\image\local_edits\test\edited\test_0073.png,2,synthetic,ai_edited,1.0,0.0174,False
+edit_sd_faces,D:\!Forensics agent\data\processed\image\local_edits\test\edited\test_0069.png,2,synthetic,ai_generated,1.0,0.1589,False
+edit_sd_faces,D:\!Forensics agent\data\processed\image\local_edits\test\edited\test_0404.png,2,synthetic,ai_edited,1.0,0.0538,False
+edit_sd_faces,D:\!Forensics agent\data\processed\image\local_edits\test\edited\test_0091.png,2,synthetic,ai_generated,1.0,0.0452,False
+edit_sd_faces,D:\!Forensics agent\data\processed\image\local_edits\test\edited\test_0192.png,2,synthetic,ai_edited,1.0,0.0146,False
+edit_sd_faces,D:\!Forensics agent\data\processed\image\local_edits\test\edited\test_0146.png,2,synthetic,ai_edited,1.0,0.0436,False
+edit_sd_faces,D:\!Forensics agent\data\processed\image\local_edits\test\edited\test_0318.png,2,synthetic,ai_edited,1.0,0.0064,False
+edit_sd_faces,D:\!Forensics agent\data\processed\image\local_edits\test\edited\test_0125.png,2,synthetic,ai_generated,1.0,0.2748,False
+edit_sd_faces,D:\!Forensics agent\data\processed\image\local_edits\test\edited\test_0059.png,2,synthetic,ai_generated,1.0,0.2216,False
+edit_sd_faces,D:\!Forensics agent\data\processed\image\local_edits\test\edited\test_0120.png,2,synthetic,ai_edited,1.0,0.0129,False
+edit_sd_faces,D:\!Forensics agent\data\processed\image\local_edits\test\edited\test_0012.png,2,synthetic,ai_edited,1.0,0.014,False
+edit_sd_faces,D:\!Forensics agent\data\processed\image\local_edits\test\edited\test_0325.png,2,synthetic,ai_generated,1.0,0.0289,False
+edit_sd_faces,D:\!Forensics agent\data\processed\image\local_edits\test\edited\test_0419.png,2,synthetic,ai_edited,1.0,0.2504,False
+edit_sd_faces,D:\!Forensics agent\data\processed\image\local_edits\test\edited\test_0287.png,2,synthetic,ai_generated,1.0,0.2187,False
+edit_sd_faces,D:\!Forensics agent\data\processed\image\local_edits\test\edited\test_0283.png,2,synthetic,ai_edited,1.0,0.0193,False
+edit_sd_faces,D:\!Forensics agent\data\processed\image\local_edits\test\edited\test_0204.png,2,synthetic,ai_edited,1.0,0.0194,False
+edit_sd_faces,D:\!Forensics agent\data\processed\image\local_edits\test\edited\test_0342.png,2,synthetic,ai_edited,1.0,0.0133,False
+edit_sd_faces,D:\!Forensics agent\data\processed\image\local_edits\test\edited\test_0330.png,2,synthetic,ai_edited,1.0,0.0097,False
+edit_unseen_editor,D:\!Forensics agent\data\raw\diffseg30k\extracted\validation_copy\00003029.image.png,2,synthetic,ai_edited,1.0,0.2981,False
+edit_unseen_editor,D:\!Forensics agent\data\raw\diffseg30k\extracted\validation_copy\00008187.image.png,2,synthetic,ai_edited,1.0,0.064,False
+edit_unseen_editor,D:\!Forensics agent\data\raw\diffseg30k\extracted\validation_copy\00003024.image.png,2,synthetic,ai_edited,1.0,0.414,False
+edit_unseen_editor,D:\!Forensics agent\data\raw\diffseg30k\extracted\validation_copy\00013931.image.png,2,synthetic,ai_generated,1.0,0.3243,False
+edit_unseen_editor,D:\!Forensics agent\data\raw\diffseg30k\extracted\validation_copy\00003270.image.png,2,synthetic,ai_edited,1.0,0.3764,False
+edit_unseen_editor,D:\!Forensics agent\data\raw\diffseg30k\extracted\validation_copy\00008153.image.png,2,synthetic,ai_edited,1.0,0.0692,False
+edit_unseen_editor,D:\!Forensics agent\data\raw\diffseg30k\extracted\validation_copy\00011861.image.png,2,synthetic,ai_edited,1.0,0.2156,False
+edit_unseen_editor,D:\!Forensics agent\data\raw\diffseg30k\extracted\validation_copy\00012098.image.png,2,synthetic,ai_edited,1.0,0.0869,False
+edit_unseen_editor,D:\!Forensics agent\data\raw\diffseg30k\extracted\validation_copy\00013930.image.png,2,synthetic,ai_edited,1.0,0.4777,False
+edit_unseen_editor,D:\!Forensics agent\data\raw\diffseg30k\extracted\validation_copy\00008210.image.png,2,synthetic,ai_generated,1.0,0.3182,False
+edit_unseen_editor,D:\!Forensics agent\data\raw\diffseg30k\extracted\validation_copy\00012059.image.png,2,synthetic,ai_edited,1.0,0.1268,False
+edit_unseen_editor,D:\!Forensics agent\data\raw\diffseg30k\extracted\validation_copy\00011863.image.png,2,synthetic,ai_generated,1.0,0.2297,False
+edit_unseen_editor,D:\!Forensics agent\data\raw\diffseg30k\extracted\validation_copy\00012044.image.png,2,authentic,no_traces,0.013,0.0016,False
+edit_unseen_editor,D:\!Forensics agent\data\raw\diffseg30k\extracted\validation_copy\00003288.image.png,2,synthetic,ai_edited,1.0,0.2679,False
+edit_unseen_editor,D:\!Forensics agent\data\raw\diffseg30k\extracted\validation_copy\00012037.image.png,2,synthetic,ai_edited,1.0,0.0694,False
+edit_unseen_editor,D:\!Forensics agent\data\raw\diffseg30k\extracted\validation_copy\00002979.image.png,2,synthetic,ai_generated,1.0,0.7267,False
+edit_unseen_editor,D:\!Forensics agent\data\raw\diffseg30k\extracted\validation_copy\00011924.image.png,2,synthetic,ai_generated,1.0,0.2774,False
+edit_unseen_editor,D:\!Forensics agent\data\raw\diffseg30k\extracted\validation_copy\00003131.image.png,2,synthetic,ai_edited,1.0,0.0277,False
+edit_unseen_editor,D:\!Forensics agent\data\raw\diffseg30k\extracted\validation_copy\00001709.image.png,2,synthetic,ai_generated,0.589,0.4161,False
+edit_unseen_editor,D:\!Forensics agent\data\raw\diffseg30k\extracted\validation_copy\00001663.image.png,2,synthetic,ai_edited,1.0,0.3961,False
+edit_unseen_editor,D:\!Forensics agent\data\raw\diffseg30k\extracted\validation_copy\00003115.image.png,2,synthetic,ai_edited,1.0,0.3526,False
+edit_unseen_editor,D:\!Forensics agent\data\raw\diffseg30k\extracted\validation_copy\00003005.image.png,2,synthetic,ai_generated,1.0,0.2821,False
+edit_unseen_editor,D:\!Forensics agent\data\raw\diffseg30k\extracted\validation_copy\00008110.image.png,2,synthetic,ai_edited,1.0,0.08,False
+edit_unseen_editor,D:\!Forensics agent\data\raw\diffseg30k\extracted\validation_copy\00001776.image.png,2,synthetic,ai_generated,1.0,0.2509,False
+edit_unseen_editor,D:\!Forensics agent\data\raw\diffseg30k\extracted\validation_copy\00013942.image.png,2,synthetic,ai_edited,1.0,0.2313,False
+edit_unseen_editor,D:\!Forensics agent\data\raw\diffseg30k\extracted\validation_copy\00003062.image.png,2,synthetic,ai_edited,1.0,0.1838,False
+edit_unseen_editor,D:\!Forensics agent\data\raw\diffseg30k\extracted\validation_copy\00003048.image.png,2,synthetic,ai_generated,0.494,0.2723,False
+edit_unseen_editor,D:\!Forensics agent\data\raw\diffseg30k\extracted\validation_copy\00003052.image.png,2,synthetic,ai_edited,1.0,0.2229,False
+edit_unseen_editor,D:\!Forensics agent\data\raw\diffseg30k\extracted\validation_copy\00013962.image.png,2,synthetic,ai_edited,1.0,0.183,False
+edit_unseen_editor,D:\!Forensics agent\data\raw\diffseg30k\extracted\validation_copy\00014315.image.png,2,synthetic,ai_generated,1.0,0.4484,False
+edit_unseen_editor,D:\!Forensics agent\data\raw\diffseg30k\extracted\validation_copy\00011986.image.png,2,synthetic,ai_edited,1.0,0.1979,False
+edit_unseen_editor,D:\!Forensics agent\data\raw\diffseg30k\extracted\validation_copy\00008165.image.png,2,synthetic,ai_edited,1.0,0.2886,False
+edit_unseen_editor,D:\!Forensics agent\data\raw\diffseg30k\extracted\validation_copy\00014322.image.png,2,synthetic,ai_edited,1.0,0.2404,False
+edit_unseen_editor,D:\!Forensics agent\data\raw\diffseg30k\extracted\validation_copy\00003225.image.png,2,synthetic,ai_edited,1.0,0.1367,False
+edit_unseen_editor,D:\!Forensics agent\data\raw\diffseg30k\extracted\validation_copy\00008135.image.png,2,synthetic,ai_edited,1.0,0.099,False
+edit_unseen_editor,D:\!Forensics agent\data\raw\diffseg30k\extracted\validation_copy\00002958.image.png,2,synthetic,ai_generated,1.0,0.4064,False
+edit_unseen_editor,D:\!Forensics agent\data\raw\diffseg30k\extracted\validation_copy\00003039.image.png,2,synthetic,ai_edited,1.0,0.0823,False
+edit_unseen_editor,D:\!Forensics agent\data\raw\diffseg30k\extracted\validation_copy\00012077.image.png,2,synthetic,ai_edited,1.0,0.0736,False
+edit_unseen_editor,D:\!Forensics agent\data\raw\diffseg30k\extracted\validation_copy\00003310.image.png,2,synthetic,ai_edited,1.0,0.0034,False
+edit_unseen_editor,D:\!Forensics agent\data\raw\diffseg30k\extracted\validation_copy\00011857.image.png,2,synthetic,ai_edited,1.0,0.2292,False
+edit_unseen_editor,D:\!Forensics agent\data\raw\diffseg30k\extracted\validation_copy\00001754.image.png,2,synthetic,ai_edited,1.0,0.1602,False
+edit_unseen_editor,D:\!Forensics agent\data\raw\diffseg30k\extracted\validation_copy\00012053.image.png,2,synthetic,ai_generated,1.0,0.4985,False
+edit_unseen_editor,D:\!Forensics agent\data\raw\diffseg30k\extracted\validation_copy\00003142.image.png,2,synthetic,ai_edited,1.0,0.1358,False
+edit_unseen_editor,D:\!Forensics agent\data\raw\diffseg30k\extracted\validation_copy\00013910.image.png,2,synthetic,ai_edited,1.0,0.1565,False
+edit_unseen_editor,D:\!Forensics agent\data\raw\diffseg30k\extracted\validation_copy\00002978.image.png,2,synthetic,ai_generated,1.0,0.4775,False
+edit_unseen_editor,D:\!Forensics agent\data\raw\diffseg30k\extracted\validation_copy\00014318.image.png,2,synthetic,ai_edited,1.0,0.0925,False
+edit_unseen_editor,D:\!Forensics agent\data\raw\diffseg30k\extracted\validation_copy\00003200.image.png,2,synthetic,ai_edited,0.999,0.4422,False
+edit_unseen_editor,D:\!Forensics agent\data\raw\diffseg30k\extracted\validation_copy\00011906.image.png,2,synthetic,ai_edited,1.0,0.1139,False
+edit_unseen_editor,D:\!Forensics agent\data\raw\diffseg30k\extracted\validation_copy\00001676.image.png,2,synthetic,ai_edited,1.0,0.1593,False
+edit_unseen_editor,D:\!Forensics agent\data\raw\diffseg30k\extracted\validation_copy\00008123.image.png,2,synthetic,ai_edited,1.0,0.1607,False
+edit_unseen_editor,D:\!Forensics agent\data\raw\diffseg30k\extracted\validation_copy\00003319.image.png,2,synthetic,ai_generated,0.998,0.2277,False
+edit_unseen_editor,D:\!Forensics agent\data\raw\diffseg30k\extracted\validation_copy\00002953.image.png,2,synthetic,ai_edited,1.0,0.109,False
+edit_unseen_editor,D:\!Forensics agent\data\raw\diffseg30k\extracted\validation_copy\00012087.image.png,2,synthetic,ai_generated,1.0,0.4132,False
+edit_unseen_editor,D:\!Forensics agent\data\raw\diffseg30k\extracted\validation_copy\00001664.image.png,2,synthetic,ai_edited,1.0,0.1805,False
+edit_unseen_editor,D:\!Forensics agent\data\raw\diffseg30k\extracted\validation_copy\00012093.image.png,2,synthetic,ai_edited,1.0,0.0534,False
+edit_unseen_editor,D:\!Forensics agent\data\raw\diffseg30k\extracted\validation_copy\00002998.image.png,2,synthetic,ai_edited,1.0,0.0572,False
+edit_unseen_editor,D:\!Forensics agent\data\raw\diffseg30k\extracted\validation_copy\00008279.image.png,2,synthetic,ai_edited,1.0,0.2975,False
+edit_unseen_editor,D:\!Forensics agent\data\raw\diffseg30k\extracted\validation_copy\00003168.image.png,2,synthetic,ai_generated,0.997,0.5578,False
+edit_unseen_editor,D:\!Forensics agent\data\raw\diffseg30k\extracted\validation_copy\00003294.image.png,2,synthetic,ai_edited,1.0,0.3228,False
+edit_unseen_editor,D:\!Forensics agent\data\raw\diffseg30k\extracted\validation_copy\00008108.image.png,2,synthetic,ai_edited,1.0,0.2459,False
+edit_unseen_editor,D:\!Forensics agent\data\raw\diffseg30k\extracted\validation_copy\00011960.image.png,2,synthetic,ai_edited,1.0,0.2498,False
+edit_unseen_editor,D:\!Forensics agent\data\raw\diffseg30k\extracted\validation_copy\00002961.image.png,2,synthetic,ai_edited,1.0,0.0254,False
+edit_unseen_editor,D:\!Forensics agent\data\raw\diffseg30k\extracted\validation_copy\00001696.image.png,2,synthetic,ai_generated,1.0,0.2859,False
+edit_unseen_editor,D:\!Forensics agent\data\raw\diffseg30k\extracted\validation_copy\00001759.image.png,2,synthetic,ai_edited,1.0,0.0232,False
+edit_unseen_editor,D:\!Forensics agent\data\raw\diffseg30k\extracted\validation_copy\00008213.image.png,2,synthetic,ai_edited,1.0,0.3535,False
+edit_unseen_editor,D:\!Forensics agent\data\raw\diffseg30k\extracted\validation_copy\00001656.image.png,2,synthetic,ai_edited,1.0,0.3062,False
+edit_unseen_editor,D:\!Forensics agent\data\raw\diffseg30k\extracted\validation_copy\00012104.image.png,2,synthetic,ai_edited,1.0,0.1956,False
+edit_unseen_editor,D:\!Forensics agent\data\raw\diffseg30k\extracted\validation_copy\00008176.image.png,2,synthetic,ai_edited,1.0,0.1542,False
+edit_unseen_editor,D:\!Forensics agent\data\raw\diffseg30k\extracted\validation_copy\00002957.image.png,2,synthetic,ai_edited,1.0,0.0394,False
+edit_unseen_editor,D:\!Forensics agent\data\raw\diffseg30k\extracted\validation_copy\00008237.image.png,2,synthetic,ai_generated,1.0,0.3919,False
+edit_unseen_editor,D:\!Forensics agent\data\raw\diffseg30k\extracted\validation_copy\00008352.image.png,2,synthetic,ai_edited,0.999,0.1179,False
+edit_unseen_editor,D:\!Forensics agent\data\raw\diffseg30k\extracted\validation_copy\00001685.image.png,2,synthetic,ai_edited,1.0,0.0458,False
+edit_unseen_editor,D:\!Forensics agent\data\raw\diffseg30k\extracted\validation_copy\00014310.image.png,2,synthetic,ai_generated,1.0,0.7384,False
+edit_unseen_editor,D:\!Forensics agent\data\raw\diffseg30k\extracted\validation_copy\00001738.image.png,2,synthetic,ai_generated,1.0,0.2389,False
+edit_unseen_editor,D:\!Forensics agent\data\raw\diffseg30k\extracted\validation_copy\00011894.image.png,2,synthetic,ai_generated,1.0,0.6754,False
+edit_unseen_editor,D:\!Forensics agent\data\raw\diffseg30k\extracted\validation_copy\00012070.image.png,2,synthetic,ai_edited,1.0,0.0817,False
+edit_unseen_editor,D:\!Forensics agent\data\raw\diffseg30k\extracted\validation_copy\00001745.image.png,2,synthetic,ai_generated,1.0,0.3222,False
+edit_unseen_editor,D:\!Forensics agent\data\raw\diffseg30k\extracted\validation_copy\00002989.image.png,2,synthetic,ai_generated,0.013,0.0001,False
+edit_unseen_editor,D:\!Forensics agent\data\raw\diffseg30k\extracted\validation_copy\00002986.image.png,2,synthetic,ai_generated,0.304,0.1963,False
+edit_unseen_editor,D:\!Forensics agent\data\raw\diffseg30k\extracted\validation_copy\00001720.image.png,2,synthetic,ai_edited,1.0,0.3306,False
+edit_unseen_editor,D:\!Forensics agent\data\raw\diffseg30k\extracted\validation_copy\00001771.image.png,2,synthetic,ai_generated,1.0,0.3323,False
+edit_unseen_editor,D:\!Forensics agent\data\raw\diffseg30k\extracted\validation_copy\00002777.image.png,2,authentic,no_traces,0.061,0.004,False
+edit_unseen_editor,D:\!Forensics agent\data\raw\diffseg30k\extracted\validation_copy\00003334.image.png,2,synthetic,ai_edited,1.0,0.1668,False
+edit_unseen_editor,D:\!Forensics agent\data\raw\diffseg30k\extracted\validation_copy\00002962.image.png,2,synthetic,ai_generated,1.0,0.1043,False
+edit_unseen_editor,D:\!Forensics agent\data\raw\diffseg30k\extracted\validation_copy\00001683.image.png,2,synthetic,ai_generated,1.0,0.3343,False
+edit_unseen_editor,D:\!Forensics agent\data\raw\diffseg30k\extracted\validation_copy\00011926.image.png,2,synthetic,ai_edited,1.0,0.1324,False
+edit_unseen_editor,D:\!Forensics agent\data\raw\diffseg30k\extracted\validation_copy\00012036.image.png,2,synthetic,ai_generated,1.0,0.5385,False
+edit_unseen_editor,D:\!Forensics agent\data\raw\diffseg30k\extracted\validation_copy\00001658.image.png,2,synthetic,ai_edited,1.0,0.093,False
+edit_unseen_editor,D:\!Forensics agent\data\raw\diffseg30k\extracted\validation_copy\00001756.image.png,2,authentic,no_traces,0.002,0.0,False
+edit_unseen_editor,D:\!Forensics agent\data\raw\diffseg30k\extracted\validation_copy\00011087.image.png,2,synthetic,ai_edited,1.0,0.1482,False
+edit_unseen_editor,D:\!Forensics agent\data\raw\diffseg30k\extracted\validation_copy\00012048.image.png,2,synthetic,ai_edited,0.999,0.0514,False
+edit_unseen_editor,D:\!Forensics agent\data\raw\diffseg30k\extracted\validation_copy\00001682.image.png,2,synthetic,ai_edited,1.0,0.0778,False
+edit_unseen_editor,D:\!Forensics agent\data\raw\diffseg30k\extracted\validation_copy\00011988.image.png,2,synthetic,ai_edited,1.0,0.0593,False
+edit_unseen_editor,D:\!Forensics agent\data\raw\diffseg30k\extracted\validation_copy\00001706.image.png,2,synthetic,ai_generated,1.0,0.5588,False
+edit_unseen_editor,D:\!Forensics agent\data\raw\diffseg30k\extracted\validation_copy\00011948.image.png,2,synthetic,ai_generated,1.0,0.6486,False
+edit_unseen_editor,D:\!Forensics agent\data\raw\diffseg30k\extracted\validation_copy\00001725.image.png,2,authentic,no_traces,0.052,0.0,False
+edit_unseen_editor,D:\!Forensics agent\data\raw\diffseg30k\extracted\validation_copy\00003058.image.png,2,synthetic,ai_edited,1.0,0.3844,False
+ai_openfake_wa,D:\!Forensics agent\eval\cache\system_test_inputs\wa_test_0001_489.jpg,1,synthetic,ai_edited,0.844,0.206,False
+ai_openfake_wa,D:\!Forensics agent\eval\cache\system_test_inputs\wa_test_0001_512.jpg,1,synthetic,ai_generated,0.247,0.0296,False
+ai_openfake_wa,D:\!Forensics agent\eval\cache\system_test_inputs\wa_test_0001_1022.jpg,1,synthetic,ai_edited,0.831,0.1008,False
+ai_openfake_wa,D:\!Forensics agent\eval\cache\system_test_inputs\wa_test_0001_1223.jpg,1,synthetic,ai_generated,0.411,0.0634,False
+ai_openfake_wa,D:\!Forensics agent\eval\cache\system_test_inputs\wa_test_0001_414.jpg,1,synthetic,ai_generated,0.787,0.2285,False
+ai_openfake_wa,D:\!Forensics agent\eval\cache\system_test_inputs\wa_test_0001_1243.jpg,1,synthetic,ai_generated,0.922,0.1202,False
+ai_openfake_wa,D:\!Forensics agent\eval\cache\system_test_inputs\wa_test_0001_404.jpg,1,synthetic,ai_generated,0.024,0.0,False
+ai_openfake_wa,D:\!Forensics agent\eval\cache\system_test_inputs\wa_test_0001_984.jpg,1,uncertain,inconclusive,0.239,0.0346,False
+ai_openfake_wa,D:\!Forensics agent\eval\cache\system_test_inputs\wa_test_0001_500.jpg,1,synthetic,ai_generated,0.264,0.0202,False
+ai_openfake_wa,D:\!Forensics agent\eval\cache\system_test_inputs\wa_test_0001_979.jpg,1,synthetic,ai_generated,0.126,0.001,False
+ai_openfake_wa,D:\!Forensics agent\eval\cache\system_test_inputs\wa_test_0001_410.jpg,1,uncertain,inconclusive,0.211,0.0035,False
+ai_openfake_wa,D:\!Forensics agent\eval\cache\system_test_inputs\wa_test_0001_1.jpg,1,synthetic,ai_generated,0.056,0.0,False
+ai_openfake_wa,D:\!Forensics agent\eval\cache\system_test_inputs\wa_test_0001_864.jpg,1,synthetic,ai_generated,0.018,0.0,False
+ai_openfake_wa,D:\!Forensics agent\eval\cache\system_test_inputs\wa_test_0001_54.jpg,1,synthetic,ai_generated,0.903,0.1605,False
+ai_openfake_wa,D:\!Forensics agent\eval\cache\system_test_inputs\wa_test_0001_1033.jpg,1,synthetic,ai_generated,0.133,0.0,False
+ai_openfake_wa,D:\!Forensics agent\eval\cache\system_test_inputs\wa_test_0001_1069.jpg,1,synthetic,ai_edited,0.918,0.055,False
+ai_openfake_wa,D:\!Forensics agent\eval\cache\system_test_inputs\wa_test_0001_355.jpg,1,authentic,no_traces,0.663,0.0731,False
+ai_openfake_wa,D:\!Forensics agent\eval\cache\system_test_inputs\wa_test_0001_1090.jpg,1,authentic,no_traces,0.479,0.1276,False
+ai_openfake_wa,D:\!Forensics agent\eval\cache\system_test_inputs\wa_test_0001_247.jpg,1,synthetic,ai_generated,0.014,0.0,False
+ai_openfake_wa,D:\!Forensics agent\eval\cache\system_test_inputs\wa_test_0001_100.jpg,1,authentic,no_traces,0.387,0.0523,False
+ai_openfake_wa,D:\!Forensics agent\eval\cache\system_test_inputs\wa_test_0001_116.jpg,1,uncertain,inconclusive,0.314,0.1122,False
+ai_openfake_wa,D:\!Forensics agent\eval\cache\system_test_inputs\wa_test_0001_98.jpg,1,synthetic,ai_generated,0.731,0.1293,False
+ai_openfake_wa,D:\!Forensics agent\eval\cache\system_test_inputs\wa_test_0001_369.jpg,1,synthetic,ai_generated,0.228,0.0094,False
+ai_openfake_wa,D:\!Forensics agent\eval\cache\system_test_inputs\wa_test_0001_1126.jpg,1,synthetic,ai_generated,0.042,0.0,False
+ai_openfake_wa,D:\!Forensics agent\eval\cache\system_test_inputs\wa_test_0001_30.jpg,1,uncertain,inconclusive,0.388,0.0721,False
+ai_openfake_wa,D:\!Forensics agent\eval\cache\system_test_inputs\wa_test_0001_912.jpg,1,synthetic,ai_generated,0.119,0.0051,False
+ai_openfake_wa,D:\!Forensics agent\eval\cache\system_test_inputs\wa_test_0001_702.jpg,1,synthetic,ai_generated,0.318,0.0475,False
+ai_openfake_wa,D:\!Forensics agent\eval\cache\system_test_inputs\wa_test_0001_182.jpg,1,synthetic,ai_generated,0.704,0.1531,False
+ai_openfake_wa,D:\!Forensics agent\eval\cache\system_test_inputs\wa_test_0001_160.jpg,1,synthetic,ai_generated,0.388,0.1779,False
+ai_openfake_wa,D:\!Forensics agent\eval\cache\system_test_inputs\wa_test_0001_1149.jpg,1,uncertain,inconclusive,0.477,0.0445,False
+ai_openfake_wa,D:\!Forensics agent\eval\cache\system_test_inputs\wa_test_0001_1031.jpg,1,synthetic,ai_generated,0.759,0.1323,False
+ai_openfake_wa,D:\!Forensics agent\eval\cache\system_test_inputs\wa_test_0001_125.jpg,1,synthetic,ai_edited,0.946,0.0396,False
+ai_openfake_wa,D:\!Forensics agent\eval\cache\system_test_inputs\wa_test_0001_770.jpg,1,synthetic,ai_generated,0.169,0.0021,False
+ai_openfake_wa,D:\!Forensics agent\eval\cache\system_test_inputs\wa_test_0001_1225.jpg,1,synthetic,ai_generated,0.68,0.244,False
+ai_openfake_wa,D:\!Forensics agent\eval\cache\system_test_inputs\wa_test_0001_943.jpg,1,authentic,no_traces,0.635,0.045,False
+ai_openfake_wa,D:\!Forensics agent\eval\cache\system_test_inputs\wa_test_0001_1011.jpg,1,synthetic,ai_generated,0.486,0.0785,False
+ai_openfake_wa,D:\!Forensics agent\eval\cache\system_test_inputs\wa_test_0001_288.jpg,1,synthetic,ai_generated,0.873,0.1239,False
+ai_openfake_wa,D:\!Forensics agent\eval\cache\system_test_inputs\wa_test_0001_592.jpg,1,synthetic,ai_edited,0.91,0.1597,False
+ai_openfake_wa,D:\!Forensics agent\eval\cache\system_test_inputs\wa_test_0001_800.jpg,1,synthetic,ai_generated,0.224,0.1335,False
+ai_openfake_wa,D:\!Forensics agent\eval\cache\system_test_inputs\wa_test_0001_165.jpg,1,uncertain,inconclusive,0.038,0.0,False
+ai_openfake_wa,D:\!Forensics agent\eval\cache\system_test_inputs\wa_test_0001_1020.jpg,1,synthetic,ai_generated,0.015,0.0,False
+ai_openfake_wa,D:\!Forensics agent\eval\cache\system_test_inputs\wa_test_0001_624.jpg,1,synthetic,ai_generated,0.907,0.0261,False
+ai_openfake_wa,D:\!Forensics agent\eval\cache\system_test_inputs\wa_test_0001_1221.jpg,1,synthetic,ai_generated,0.153,0.0017,False
+ai_openfake_wa,D:\!Forensics agent\eval\cache\system_test_inputs\wa_test_0001_175.jpg,1,synthetic,ai_generated,0.263,0.028,False
+ai_openfake_wa,D:\!Forensics agent\eval\cache\system_test_inputs\wa_test_0001_572.jpg,1,synthetic,ai_generated,0.134,0.0,False
+ai_openfake_wa,D:\!Forensics agent\eval\cache\system_test_inputs\wa_test_0001_753.jpg,1,synthetic,ai_generated,0.753,0.0588,False
+ai_openfake_wa,D:\!Forensics agent\eval\cache\system_test_inputs\wa_test_0001_980.jpg,1,synthetic,ai_generated,0.744,0.2489,False
+ai_openfake_wa,D:\!Forensics agent\eval\cache\system_test_inputs\wa_test_0001_71.jpg,1,synthetic,ai_generated,0.272,0.0453,False
+ai_openfake_wa,D:\!Forensics agent\eval\cache\system_test_inputs\wa_test_0001_740.jpg,1,uncertain,inconclusive,0.667,0.2883,False
+ai_openfake_wa,D:\!Forensics agent\eval\cache\system_test_inputs\wa_test_0001_250.jpg,1,synthetic,ai_generated,0.61,0.2162,False
+ai_openfake_wa,D:\!Forensics agent\eval\cache\system_test_inputs\wa_test_0001_124.jpg,1,synthetic,ai_generated,0.055,0.0,False
+ai_openfake_wa,D:\!Forensics agent\eval\cache\system_test_inputs\wa_test_0001_216.jpg,1,synthetic,ai_generated,0.407,0.0701,False
+ai_openfake_wa,D:\!Forensics agent\eval\cache\system_test_inputs\wa_test_0001_849.jpg,1,authentic,no_traces,0.605,0.0812,False
+ai_openfake_wa,D:\!Forensics agent\eval\cache\system_test_inputs\wa_test_0001_1238.jpg,1,synthetic,ai_generated,0.077,0.0027,False
+ai_openfake_wa,D:\!Forensics agent\eval\cache\system_test_inputs\wa_test_0001_888.jpg,1,synthetic,ai_generated,0.241,0.0078,False
+ai_openfake_wa,D:\!Forensics agent\eval\cache\system_test_inputs\wa_test_0001_887.jpg,1,synthetic,ai_generated,0.61,0.1252,False
+ai_openfake_wa,D:\!Forensics agent\eval\cache\system_test_inputs\wa_test_0001_173.jpg,1,synthetic,ai_generated,0.575,0.1959,False
+ai_openfake_wa,D:\!Forensics agent\eval\cache\system_test_inputs\wa_test_0001_1173.jpg,1,authentic,no_traces,0.56,0.0914,False
+ai_openfake_wa,D:\!Forensics agent\eval\cache\system_test_inputs\wa_test_0001_833.jpg,1,synthetic,ai_generated,0.161,0.0284,False
+ai_openfake_wa,D:\!Forensics agent\eval\cache\system_test_inputs\wa_test_0001_80.jpg,1,synthetic,ai_generated,0.892,0.0842,False
+ai_openfake_wa,D:\!Forensics agent\eval\cache\system_test_inputs\wa_test_0001_318.jpg,1,synthetic,ai_generated,0.996,0.0379,False
+ai_openfake_wa,D:\!Forensics agent\eval\cache\system_test_inputs\wa_test_0001_1063.jpg,1,authentic,no_traces,0.703,0.1122,False
+ai_openfake_wa,D:\!Forensics agent\eval\cache\system_test_inputs\wa_test_0001_939.jpg,1,uncertain,inconclusive,0.618,0.0598,False
+ai_openfake_wa,D:\!Forensics agent\eval\cache\system_test_inputs\wa_test_0001_1124.jpg,1,synthetic,ai_generated,0.322,0.028,False
+ai_openfake_wa,D:\!Forensics agent\eval\cache\system_test_inputs\wa_test_0001_554.jpg,1,synthetic,ai_generated,0.53,0.0778,False
+ai_openfake_wa,D:\!Forensics agent\eval\cache\system_test_inputs\wa_test_0001_393.jpg,1,synthetic,ai_generated,0.582,0.1627,False
+ai_openfake_wa,D:\!Forensics agent\eval\cache\system_test_inputs\wa_test_0001_121.jpg,1,synthetic,ai_generated,0.409,0.0974,False
+ai_openfake_wa,D:\!Forensics agent\eval\cache\system_test_inputs\wa_test_0001_650.jpg,1,uncertain,inconclusive,0.752,0.2345,False
+ai_openfake_wa,D:\!Forensics agent\eval\cache\system_test_inputs\wa_test_0001_990.jpg,1,synthetic,ai_edited,0.826,0.108,False
+ai_openfake_wa,D:\!Forensics agent\eval\cache\system_test_inputs\wa_test_0001_763.jpg,1,synthetic,ai_generated,0.862,0.1355,False
+ai_openfake_wa,D:\!Forensics agent\eval\cache\system_test_inputs\wa_test_0001_556.jpg,1,synthetic,ai_generated,0.15,0.0034,False
+ai_openfake_wa,D:\!Forensics agent\eval\cache\system_test_inputs\wa_test_0001_1061.jpg,1,synthetic,ai_generated,0.175,0.0158,False
+ai_openfake_wa,D:\!Forensics agent\eval\cache\system_test_inputs\wa_test_0001_41.jpg,1,synthetic,ai_generated,0.868,0.0524,False
+ai_openfake_wa,D:\!Forensics agent\eval\cache\system_test_inputs\wa_test_0001_346.jpg,1,synthetic,ai_generated,0.615,0.1925,False
+ai_openfake_wa,D:\!Forensics agent\eval\cache\system_test_inputs\wa_test_0001_117.jpg,1,uncertain,inconclusive,0.159,0.0093,False
+ai_openfake_wa,D:\!Forensics agent\eval\cache\system_test_inputs\wa_test_0001_545.jpg,1,synthetic,ai_generated,0.162,0.0117,False
+ai_openfake_wa,D:\!Forensics agent\eval\cache\system_test_inputs\wa_test_0001_853.jpg,1,synthetic,ai_generated,0.893,0.0893,False
+ai_openfake_wa,D:\!Forensics agent\eval\cache\system_test_inputs\wa_test_0001_649.jpg,1,synthetic,ai_generated,0.22,0.0165,False
+ai_openfake_wa,D:\!Forensics agent\eval\cache\system_test_inputs\wa_test_0001_914.jpg,1,uncertain,inconclusive,0.106,0.0007,False
+ai_openfake_wa,D:\!Forensics agent\eval\cache\system_test_inputs\wa_test_0001_1232.jpg,1,authentic,no_traces,0.439,0.1348,False
+ai_openfake_wa,D:\!Forensics agent\eval\cache\system_test_inputs\wa_test_0001_296.jpg,1,synthetic,ai_generated,0.057,0.0,False
+ai_openfake_wa,D:\!Forensics agent\eval\cache\system_test_inputs\wa_test_0001_64.jpg,1,authentic,no_traces,0.614,0.1484,False
+ai_openfake_wa,D:\!Forensics agent\eval\cache\system_test_inputs\wa_test_0001_1200.jpg,1,synthetic,ai_generated,0.892,0.1717,False
+ai_openfake_wa,D:\!Forensics agent\eval\cache\system_test_inputs\wa_test_0001_380.jpg,1,synthetic,ai_generated,0.809,0.1305,False
+ai_openfake_wa,D:\!Forensics agent\eval\cache\system_test_inputs\wa_test_0001_803.jpg,1,synthetic,ai_generated,0.936,0.1593,False
+ai_openfake_wa,D:\!Forensics agent\eval\cache\system_test_inputs\wa_test_0001_1129.jpg,1,uncertain,inconclusive,0.138,0.0105,False
+ai_openfake_wa,D:\!Forensics agent\eval\cache\system_test_inputs\wa_test_0001_463.jpg,1,synthetic,ai_generated,0.99,0.0215,False
+ai_openfake_wa,D:\!Forensics agent\eval\cache\system_test_inputs\wa_test_0001_902.jpg,1,uncertain,inconclusive,0.118,0.0011,False
+ai_openfake_wa,D:\!Forensics agent\eval\cache\system_test_inputs\wa_test_0001_982.jpg,1,synthetic,ai_generated,0.322,0.0497,False
+ai_openfake_wa,D:\!Forensics agent\eval\cache\system_test_inputs\wa_test_0001_875.jpg,1,synthetic,ai_generated,0.43,0.0817,False
+ai_openfake_wa,D:\!Forensics agent\eval\cache\system_test_inputs\wa_test_0001_232.jpg,1,synthetic,ai_generated,0.09,0.0001,False
+ai_openfake_wa,D:\!Forensics agent\eval\cache\system_test_inputs\wa_test_0001_526.jpg,1,synthetic,ai_generated,0.393,0.046,False
+ai_openfake_wa,D:\!Forensics agent\eval\cache\system_test_inputs\wa_test_0001_909.jpg,1,authentic,no_traces,0.364,0.0616,False
+ai_openfake_wa,D:\!Forensics agent\eval\cache\system_test_inputs\wa_test_0001_741.jpg,1,uncertain,inconclusive,0.104,0.0,False
+ai_openfake_wa,D:\!Forensics agent\eval\cache\system_test_inputs\wa_test_0001_1154.jpg,1,uncertain,inconclusive,0.539,0.0709,False
+ai_openfake_wa,D:\!Forensics agent\eval\cache\system_test_inputs\wa_test_0001_964.jpg,1,uncertain,inconclusive,0.594,0.4656,False
+ai_openfake_wa,D:\!Forensics agent\eval\cache\system_test_inputs\wa_test_0001_157.jpg,1,synthetic,ai_edited,0.894,0.3104,False
+ai_openfake_wa,D:\!Forensics agent\eval\cache\system_test_inputs\wa_test_0001_1222.jpg,1,uncertain,inconclusive,0.537,0.0849,False
+ai_openfake_wa,D:\!Forensics agent\eval\cache\system_test_inputs\wa_test_0001_771.jpg,1,synthetic,ai_generated,0.455,0.0975,False
+ai_openfake_wa,D:\!Forensics agent\eval\cache\system_test_inputs\wa_test_0001_917.jpg,1,synthetic,ai_generated,0.298,0.0521,False
+ai_openfake_wa,D:\!Forensics agent\eval\cache\system_test_inputs\wa_test_0001_905.jpg,1,authentic,no_traces,0.17,0.002,False
+ai_openfake_wa,D:\!Forensics agent\eval\cache\system_test_inputs\wa_test_0001_5.jpg,1,synthetic,ai_generated,0.487,0.1043,False
+ai_openfake_wa,D:\!Forensics agent\eval\cache\system_test_inputs\wa_test_0001_321.jpg,1,synthetic,ai_generated,0.571,0.0908,False
+ai_openfake_wa,D:\!Forensics agent\eval\cache\system_test_inputs\wa_test_0001_15.jpg,1,synthetic,ai_generated,0.549,0.1249,False
+ai_openfake_wa,D:\!Forensics agent\eval\cache\system_test_inputs\wa_test_0001_424.jpg,1,uncertain,inconclusive,0.37,0.0511,False
+ai_openfake_wa,D:\!Forensics agent\eval\cache\system_test_inputs\wa_test_0001_935.jpg,1,synthetic,ai_generated,0.942,0.0505,False
+ai_openfake_wa,D:\!Forensics agent\eval\cache\system_test_inputs\wa_test_0001_1183.jpg,1,synthetic,ai_generated,0.824,0.2174,False
+ai_openfake_wa,D:\!Forensics agent\eval\cache\system_test_inputs\wa_test_0001_637.jpg,1,authentic,no_traces,0.219,0.0104,False
+ai_openfake_wa,D:\!Forensics agent\eval\cache\system_test_inputs\wa_test_0001_696.jpg,1,authentic,no_traces,0.634,0.1868,False
+ai_openfake_wa,D:\!Forensics agent\eval\cache\system_test_inputs\wa_test_0001_437.jpg,1,synthetic,ai_generated,0.666,0.2613,False
+ai_openfake_wa,D:\!Forensics agent\eval\cache\system_test_inputs\wa_test_0001_926.jpg,1,synthetic,ai_generated,0.967,0.0599,False
+ai_openfake_wa,D:\!Forensics agent\eval\cache\system_test_inputs\wa_test_0001_662.jpg,1,synthetic,ai_generated,0.83,0.1142,False
+ai_openfake_wa,D:\!Forensics agent\eval\cache\system_test_inputs\wa_test_0001_567.jpg,1,authentic,no_traces,0.308,0.0631,False
+ai_openfake_wa,D:\!Forensics agent\eval\cache\system_test_inputs\wa_test_0001_1117.jpg,1,synthetic,ai_generated,0.628,0.0688,False
+ai_openfake_wa,D:\!Forensics agent\eval\cache\system_test_inputs\wa_test_0001_347.jpg,1,synthetic,ai_generated,0.237,0.0539,False
+ai_openfake_wa,D:\!Forensics agent\eval\cache\system_test_inputs\wa_test_0001_422.jpg,1,synthetic,ai_generated,0.175,0.0255,False
+ai_openfake_wa,D:\!Forensics agent\eval\cache\system_test_inputs\wa_test_0001_1078.jpg,1,synthetic,ai_generated,0.148,0.0217,False
+ai_openfake_wa,D:\!Forensics agent\eval\cache\system_test_inputs\wa_test_0001_129.jpg,1,synthetic,ai_edited,0.838,0.0672,False
+ai_openfake_wa,D:\!Forensics agent\eval\cache\system_test_inputs\wa_test_0001_79.jpg,1,synthetic,ai_generated,0.087,0.015,False
+ai_openfake_wa,D:\!Forensics agent\eval\cache\system_test_inputs\wa_test_0001_834.jpg,1,synthetic,ai_generated,0.485,0.0713,False
+ai_openfake_wa,D:\!Forensics agent\eval\cache\system_test_inputs\wa_test_0001_364.jpg,1,synthetic,ai_generated,0.858,0.2603,False
+ai_openfake_wa,D:\!Forensics agent\eval\cache\system_test_inputs\wa_test_0001_787.jpg,1,authentic,no_traces,0.698,0.3019,False
+ai_openfake_wa,D:\!Forensics agent\eval\cache\system_test_inputs\wa_test_0001_1131.jpg,1,synthetic,ai_generated,0.994,0.0101,False
+ai_openfake_wa,D:\!Forensics agent\eval\cache\system_test_inputs\wa_test_0001_1121.jpg,1,synthetic,ai_generated,0.87,0.0432,False
+ai_openfake_wa,D:\!Forensics agent\eval\cache\system_test_inputs\wa_test_0001_7.jpg,1,synthetic,ai_generated,0.228,0.0342,False
+ai_openfake_wa,D:\!Forensics agent\eval\cache\system_test_inputs\wa_test_0001_970.jpg,1,authentic,no_traces,0.614,0.0602,False
+ai_openfake_wa,D:\!Forensics agent\eval\cache\system_test_inputs\wa_test_0001_1174.jpg,1,synthetic,ai_generated,0.472,0.074,False
+ai_openfake_wa,D:\!Forensics agent\eval\cache\system_test_inputs\wa_test_0001_963.jpg,1,synthetic,ai_generated,0.002,0.0,False
+ai_openfake_wa,D:\!Forensics agent\eval\cache\system_test_inputs\wa_test_0001_458.jpg,1,uncertain,inconclusive,0.081,0.0,False
+ai_openfake_wa,D:\!Forensics agent\eval\cache\system_test_inputs\wa_test_0001_76.jpg,1,authentic,no_traces,0.022,0.0,False
+ai_openfake_wa,D:\!Forensics agent\eval\cache\system_test_inputs\wa_test_0001_568.jpg,1,authentic,no_traces,0.643,0.1324,False
+ai_openfake_wa,D:\!Forensics agent\eval\cache\system_test_inputs\wa_test_0001_676.jpg,1,synthetic,ai_generated,0.775,0.1476,False
+ai_openfake_wa,D:\!Forensics agent\eval\cache\system_test_inputs\wa_test_0001_713.jpg,1,synthetic,ai_generated,0.173,0.0342,False
+ai_openfake_wa,D:\!Forensics agent\eval\cache\system_test_inputs\wa_test_0001_126.jpg,1,synthetic,ai_generated,0.081,0.0,False
+ai_openfake_wa,D:\!Forensics agent\eval\cache\system_test_inputs\wa_test_0001_262.jpg,1,synthetic,ai_generated,0.407,0.1553,False
+ai_openfake_wa,D:\!Forensics agent\eval\cache\system_test_inputs\wa_test_0001_78.jpg,1,uncertain,inconclusive,0.12,0.0031,False
+ai_openfake_wa,D:\!Forensics agent\eval\cache\system_test_inputs\wa_test_0001_1177.jpg,1,synthetic,ai_generated,0.149,0.0066,False
+ai_openfake_wa,D:\!Forensics agent\eval\cache\system_test_inputs\wa_test_0001_862.jpg,1,uncertain,inconclusive,0.539,0.0211,False
+ai_openfake_wa,D:\!Forensics agent\eval\cache\system_test_inputs\wa_test_0001_639.jpg,1,authentic,no_traces,0.52,0.1252,False
+ai_openfake_wa,D:\!Forensics agent\eval\cache\system_test_inputs\wa_test_0001_683.jpg,1,uncertain,inconclusive,0.78,0.1355,False
+ai_openfake_wa,D:\!Forensics agent\eval\cache\system_test_inputs\wa_test_0001_760.jpg,1,synthetic,ai_generated,0.007,0.0,False
+ai_openfake_wa,D:\!Forensics agent\eval\cache\system_test_inputs\wa_test_0001_928.jpg,1,synthetic,ai_edited,0.873,0.043,False
+ai_openfake_wa,D:\!Forensics agent\eval\cache\system_test_inputs\wa_test_0001_1180.jpg,1,synthetic,ai_generated,0.299,0.0351,False
+ai_openfake_wa,D:\!Forensics agent\eval\cache\system_test_inputs\wa_test_0001_838.jpg,1,synthetic,ai_generated,0.787,0.0556,False
+ai_openfake_wa,D:\!Forensics agent\eval\cache\system_test_inputs\wa_test_0001_67.jpg,1,authentic,no_traces,0.1,0.0015,False
+ai_openfake_wa,D:\!Forensics agent\eval\cache\system_test_inputs\wa_test_0001_352.jpg,1,uncertain,inconclusive,0.348,0.0153,False
+ai_openfake_wa,D:\!Forensics agent\eval\cache\system_test_inputs\wa_test_0001_189.jpg,1,synthetic,ai_generated,0.714,0.1415,False
+ai_openfake_wa,D:\!Forensics agent\eval\cache\system_test_inputs\wa_test_0001_496.jpg,1,uncertain,inconclusive,0.107,0.0003,False
+ai_openfake_wa,D:\!Forensics agent\eval\cache\system_test_inputs\wa_test_0001_382.jpg,1,authentic,no_traces,0.186,0.0014,False
+ai_openfake_wa,D:\!Forensics agent\eval\cache\system_test_inputs\wa_test_0001_720.jpg,1,uncertain,inconclusive,0.79,0.2445,False
+gemini_user,D:\!Forensics agent\eval\cache\system_test_inputs\gemini_original.png,1,synthetic,ai_generated,0.004,0.0,False
+gemini_user,D:\!Forensics agent\eval\cache\system_test_inputs\gemini_whatsapp.png,1,synthetic,ai_generated,0.575,0.0688,False
+gemini_user,D:\!Forensics agent\eval\cache\system_test_inputs\gemini_whatsapp_x2.png,1,synthetic,ai_generated,0.709,0.0473,False
+gemini_user,D:\!Forensics agent\eval\cache\system_test_inputs\gemini_half_size.png,1,synthetic,ai_generated,0.008,0.0007,False
+gemini_user,D:\!Forensics agent\eval\cache\system_test_inputs\gemini_crop_center.png,1,synthetic,ai_generated,0.005,0.0,False
+gemini_user,D:\!Forensics agent\eval\cache\system_test_inputs\gemini_jpeg50.png,1,synthetic,ai_generated,0.02,0.0011,False

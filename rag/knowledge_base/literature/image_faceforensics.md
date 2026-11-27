@@ -1,6 +1,8 @@
 ---
 modality: image
 ---
+> Legacy note: this describes the mid-semester face-swap system, which is no longer the default image pipeline. It is kept for the history of the project.
+
 # FaceForensics++ and manipulation types
 
 FaceForensics++ (Roessler et al., 2019, arXiv:1901.08971) provides real videos and fakes made with

@@ -1,0 +1,218 @@
+[
+ {
+  "case": "tiny_16px",
+  "kind": "image",
+  "status": 200,
+  "verdict": "inconclusive",
+  "detail": null,
+  "seconds": 1.6,
+  "failure": false
+ },
+ {
+  "case": "small_64px",
+  "kind": "image",
+  "status": 200,
+  "verdict": "inconclusive",
+  "detail": null,
+  "seconds": 4.3,
+  "failure": false
+ },
+ {
+  "case": "large_4000px",
+  "kind": "image",
+  "status": 200,
+  "verdict": "inconclusive",
+  "detail": null,
+  "seconds": 11.8,
+  "failure": false
+ },
+ {
+  "case": "panorama_3000x200",
+  "kind": "image",
+  "status": 200,
+  "verdict": "inconclusive",
+  "detail": null,
+  "seconds": 4.7,
+  "failure": false
+ },
+ {
+  "case": "tall_200x3000",
+  "kind": "image",
+  "status": 200,
+  "verdict": "inconclusive",
+  "detail": null,
+  "seconds": 4.8,
+  "failure": false
+ },
+ {
+  "case": "greyscale",
+  "kind": "image",
+  "status": 200,
+  "verdict": "inconclusive",
+  "detail": null,
+  "seconds": 4.4,
+  "failure": false
+ },
+ {
+  "case": "rgba_half_transparent",
+  "kind": "image",
+  "status": 200,
+  "verdict": "inconclusive",
+  "detail": null,
+  "seconds": 4.4,
+  "failure": false
+ },
+ {
+  "case": "palette_png",
+  "kind": "image",
+  "status": 200,
+  "verdict": "inconclusive",
+  "detail": null,
+  "seconds": 4.3,
+  "failure": false
+ },
+ {
+  "case": "cmyk_jpeg",
+  "kind": "image",
+  "status": 200,
+  "verdict": "inconclusive",
+  "detail": null,
+  "seconds": 4.4,
+  "failure": false
+ },
+ {
+  "case": "exif_rotated",
+  "kind": "image",
+  "status": 200,
+  "verdict": "no_traces",
+  "detail": null,
+  "seconds": 4.3,
+  "failure": false
+ },
+ {
+  "case": "png_16bit",
+  "kind": "image",
+  "status": 200,
+  "verdict": "inconclusive",
+  "detail": null,
+  "seconds": 4.2,
+  "failure": false
+ },
+ {
+  "case": "single_colour",
+  "kind": "image",
+  "status": 200,
+  "verdict": "inconclusive",
+  "detail": null,
+  "seconds": 4.4,
+  "failure": false
+ },
+ {
+  "case": "animated_gif",
+  "kind": "image",
+  "status": 415,
+  "verdict": null,
+  "detail": "Unsupported file type. Upload a JPEG, PNG or WebP image.",
+  "seconds": 0.0,
+  "failure": false
+ },
+ {
+  "case": "webp",
+  "kind": "image",
+  "status": 200,
+  "verdict": "inconclusive",
+  "detail": null,
+  "seconds": 4.3,
+  "failure": false
+ },
+ {
+  "case": "truncated_jpeg",
+  "kind": "image",
+  "status": 200,
+  "verdict": "uncertain",
+  "detail": null,
+  "seconds": 0.1,
+  "failure": false
+ },
+ {
+  "case": "random_bytes",
+  "kind": "image",
+  "status": 415,
+  "verdict": null,
+  "detail": "Unsupported file type. Upload a JPEG, PNG or WebP image.",
+  "seconds": 0.0,
+  "failure": false
+ },
+ {
+  "case": "empty_file",
+  "kind": "image",
+  "status": 400,
+  "verdict": null,
+  "detail": "Empty file.",
+  "seconds": 0.0,
+  "failure": false
+ },
+ {
+  "case": "text_renamed_png",
+  "kind": "image",
+  "status": 415,
+  "verdict": null,
+  "detail": "Unsupported file type. Upload a JPEG, PNG or WebP image.",
+  "seconds": 0.0,
+  "failure": false
+ },
+ {
+  "case": "too_short",
+  "kind": "text",
+  "status": 400,
+  "verdict": null,
+  "detail": "Text must contain at least 20 words (got 5).",
+  "seconds": 0.0,
+  "failure": false
+ },
+ {
+  "case": "exactly_20_words",
+  "kind": "text",
+  "status": 200,
+  "verdict": "uncertain",
+  "detail": null,
+  "seconds": 0.3,
+  "failure": false
+ },
+ {
+  "case": "hindi",
+  "kind": "text",
+  "status": 200,
+  "verdict": "uncertain",
+  "detail": null,
+  "seconds": 0.4,
+  "failure": false
+ },
+ {
+  "case": "repetitive",
+  "kind": "text",
+  "status": 200,
+  "verdict": "synthetic",
+  "detail": null,
+  "seconds": 0.4,
+  "failure": false
+ },
+ {
+  "case": "very_long",
+  "kind": "text",
+  "status": 200,
+  "verdict": "synthetic",
+  "detail": null,
+  "seconds": 0.5,
+  "failure": false
+ },
+ {
+  "case": "zero_width_and_emoji",
+  "kind": "text",
+  "status": 200,
+  "verdict": "synthetic",
+  "detail": null,
+  "seconds": 0.4,
+  "failure": false
+ }
+]

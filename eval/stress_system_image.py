@@ -23,7 +23,7 @@ from agents.calibration import load_calibration  # noqa: E402
 from agents.fusion import fuse  # noqa: E402
 from agents.image_agent.face_crop import crop_face_if_needed  # noqa: E402
 from agents.image_agent.tools import clip_probe, dl_classifier  # noqa: E402
-from eval.datasets import load_image_records  # noqa: E402
+from eval.eval_datasets import load_image_records  # noqa: E402
 from eval.stress_image import PERTURB, fgsm  # noqa: E402
 
 TMP = Path("eval/cache/_stress_sys_tmp")

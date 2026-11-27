@@ -1,0 +1,37 @@
+﻿python : 
+At line:1 char:302
++ ... tch {} } }; python eval/system_test.py --n 150 --tag ft2b *> eval\res ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Loading weights:   0%|          | 0/473 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 473/473 [00:00<00:00, 5400.18it/s]
+
+Loading weights:   0%|          | 0/473 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 473/473 [00:00<00:00, 5272.94it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits 
+and faster downloads.
+D:\SDKs\Python\Python314\Lib\site-packages\timm\models\layers\__init__.py:49: FutureWarning: Importing from 
+timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+done real_openfake (150)
+done real_mllm (150)
+done ai_openfake (150)
+done ai_mllm_fair (150)
+done ai_unseen_qwen (150)
+done edit_sd_faces (150)
+done edit_unseen_editor (97)
+done ai_openfake_wa (150)
+done gemini_user (6)
+detail              ai_edited  ai_generated  inconclusive  no_traces
+set                                                                 
+ai_mllm_fair            0.013         0.627         0.253      0.107
+ai_openfake             0.027         0.640         0.207      0.127
+ai_openfake_wa          0.060         0.633         0.167      0.140
+ai_unseen_qwen          0.007         0.700         0.187      0.107
+edit_sd_faces           0.593         0.387         0.013      0.007
+edit_unseen_editor      0.649         0.309         0.000      0.041
+gemini_user             0.000         1.000         0.000      0.000
+real_mllm               0.027         0.027         0.180      0.767
+real_openfake           0.033         0.013         0.220      0.733

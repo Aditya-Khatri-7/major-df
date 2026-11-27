@@ -34,7 +34,7 @@ from torch import nn  # noqa: E402
 from torch.utils.data import DataLoader, Dataset  # noqa: E402
 from tqdm import tqdm  # noqa: E402
 
-from eval.datasets import load_text_rows  # noqa: E402
+from eval.eval_datasets import load_text_rows  # noqa: E402
 from eval.metrics import best_threshold, binary_metrics, nan_to_none, train_metrics_row  # noqa: E402
 from eval.plots import generate_report_plots, plot_training_curves  # noqa: E402
 from training.common import (EarlyStopping, History, atomic_torch_save, format_row, resolve_precision,  # noqa: E402

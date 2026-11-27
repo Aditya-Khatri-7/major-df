@@ -1,6 +1,8 @@
 ---
 modality: image
 ---
+> Legacy note: this describes the mid-semester face-swap system, which is no longer the default image pipeline. It is kept for the history of the project.
+
 # WildDeepfake: deepfakes collected from the internet
 
 WildDeepfake (Zi et al., 2020) gathers real and fake face sequences from internet sources instead of

@@ -1,0 +1,3 @@
+{
+ "summary": "We also tested a fifth detector: frozen CLIP ViT-L/14 image features with a linear classifier trained on the same data (validation AUROC 0.849; alone on the unseen Qwen generator 0.890). Added to the four-detector average it raised the share of fully AI images flagged by 0 to 4 points in the end-to-end test, which is within the noise of 150-image sets, while real photos wrongly called AI-generated rose to 4.0% (above the 3% design limit) and the JPEG-50 copy of the team's Gemini image was cleared. It was therefore not adopted; the final system keeps four detectors. Result files: eval/results/system_test_ft3.csv (with CLIP) and system_test_ft2.csv (final)."
+}

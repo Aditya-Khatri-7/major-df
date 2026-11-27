@@ -16,17 +16,36 @@ def case_document(state: ForensicState) -> str:
     return " ".join(lines)
 
 
+def text_fingerprint(text: str) -> str:
+    """Exact-duplicate fingerprint of a text: NFKC, lower case, whitespace collapsed, SHA-256."""
+    import hashlib
+    import unicodedata
+    norm = " ".join(unicodedata.normalize("NFKC", text).lower().split())
+    return hashlib.sha256(norm.encode("utf-8")).hexdigest()
+
+
 def add_case(state: ForensicState) -> None:
     if not state.get("final_verdict"):
         return
-    get_cases().upsert(
-        ids=[state["job_id"]],
-        documents=[case_document(state)],
-        metadatas=[{
-            "job_id": state["job_id"], "modality": state["modality"], "label": state["final_verdict"],
-            "verified": False, "fused_score": float(state.get("fused_score") or 0.0),
-        }],
-    )
+    meta = {"job_id": state["job_id"], "modality": state["modality"], "label": state["final_verdict"],
+            "verified": False, "fused_score": float(state.get("fused_score") or 0.0)}
+    if state["modality"] == "text":
+        meta["text_hash"] = text_fingerprint(state["input_ref"])
+    if state["modality"] == "image":
+        # Fingerprint of the picture itself, so a later upload of the same picture (or a re-shared copy) is recognised
+        # (rag/image_hash.py, robustness in eval/phash_study.py). Also record which image system gave the verdict.
+        from config import settings
+        meta["image_pipeline"] = settings.image_pipeline
+        meta["verdict_detail"] = state.get("verdict_detail") or ""
+        try:
+            from PIL import Image
+
+            from rag.image_hash import phash
+            with Image.open(state["input_ref"]) as im:
+                meta["phash"] = phash(im)
+        except Exception:
+            pass
+    get_cases().upsert(ids=[state["job_id"]], documents=[case_document(state)], metadatas=[meta])
 
 
 def apply_correction(job_id: str, label: str) -> bool:

@@ -23,3 +23,8 @@ joblib>=1.3
 Pillow>=10.0
 numpy>=1.26
 matplotlib>=3.7
+# image pipeline v2 (agents/image_agent/v2.py, thirdparty.py): versions in use on 26 Nov 2026
+opencv-python-headless>=4.9  # evidence and detector maps
+timm>=1.0                    # B-Free and Community Forensics backbones
+yacs>=0.1.8                  # TruFor configuration
+c2pa-python>=0.30            # Content Credentials (provenance check)

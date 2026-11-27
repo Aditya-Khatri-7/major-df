@@ -77,15 +77,35 @@ def c2pa_manifest(path: str) -> Optional[dict]:
             doc = json.loads(r.json())
     except Exception:
         return None
-    m = doc.get("manifests", {}).get(doc.get("active_manifest"), {})
+    manifests = doc.get("manifests", {})
+    m = manifests.get(doc.get("active_manifest"), {})
+    # Walk the whole provenance chain (active manifest -> its ingredients' manifests -> ...). Re-exports often declare
+    # AI only in an earlier manifest: the team's Gemini image says "added visible watermark" on top, while the
+    # ingredient manifests record "created by ChatGPT" and "created/edited, trainedAlgorithmicMedia" (found 26 Nov).
+    chain, queue, seen = [], [doc.get("active_manifest")], set()
+    while queue:
+        key = queue.pop(0)
+        if not key or key in seen or key not in manifests:
+            continue
+        seen.add(key)
+        chain.append(manifests[key])
+        for ing in manifests[key].get("ingredients", []) or []:
+            queue.append(ing.get("active_manifest") or ing.get("manifest"))
     state = str(doc.get("validation_state", "Unknown"))
     status = doc.get("validation_status", []) or []
     codes = sorted({str(x.get("code")) for x in status})
     hash_mismatch = any("hash" in c.lower() and "mismatch" in c.lower() for c in codes)
-    actions = []
-    for a in m.get("assertions", []):
-        if str(a.get("label", "")).startswith("c2pa.actions"):
-            actions += a.get("data", {}).get("actions", [])
+    actions, history = [], []
+    for depth, man in enumerate(chain):
+        for a in man.get("assertions", []):
+            if str(a.get("label", "")).startswith("c2pa.actions"):
+                acts = a.get("data", {}).get("actions", [])
+                actions += acts
+                for x in acts:
+                    src = str(x.get("digitalSourceType", "")).rsplit("/", 1)[-1]
+                    agent = x.get("softwareAgent")
+                    agent = agent.get("name") if isinstance(agent, dict) else agent
+                    history.append((depth, str(x.get("action", "")).replace("c2pa.", ""), src, agent, x.get("description")))
     names = sorted({str(a.get("action")) for a in actions})
     agents = sorted({str((a.get("softwareAgent") or {}).get("name", a.get("softwareAgent", ""))) for a in actions if a.get("softwareAgent")})
     sources = [str(a.get("digitalSourceType", "")).rsplit("/", 1)[-1] for a in actions if a.get("digitalSourceType")]
@@ -98,10 +118,17 @@ def c2pa_manifest(path: str) -> Optional[dict]:
     tamper = (" The pixel hash does NOT match the signed manifest: the image was modified after signing." if hash_mismatch
               else " No pixel-hash mismatch was reported: the image data matches what was signed.")
     findings = []
+    steps = []
+    for depth, act, src, agent, desc in sorted(history, key=lambda h: -h[0]):           # oldest manifest first
+        bit = act + (f" by {agent}" if agent else "") + (" [AI-generated content]" if src.lower() in AI_SOURCE_TYPES else "")
+        bit += f" ({desc})" if desc else ""
+        if bit not in steps:
+            steps.append(bit)
     if declared_ai:
         findings.append({"id": "declared_ai_generated", "strength": "strong", "direction": "synthetic", "source": "c2pa",
-                         "text": f"Content Credentials declare this image AI-generated ({', '.join(sources)}); created with {', '.join(agents) or 'an AI tool'}"
-                                 f"{' on ' + str(when)[:10] if when else ''}, issuer {issuer}. {trust}{tamper}"})
+                         "text": f"Content Credentials declare this image AI-generated ({', '.join(sorted(set(sources)))}); created with {', '.join(agents) or 'an AI tool'}"
+                                 f"{' on ' + str(when)[:10] if when else ''}, issuer {issuer}. Recorded history ({len(chain)} linked manifest(s)): "
+                                 f"{'; '.join(steps)}. {trust}{tamper}"})
     else:
         findings.append({"id": "content_credentials", "strength": "moderate", "direction": "provenance", "source": "c2pa",
                          "text": f"Content Credentials present (issuer {issuer}; actions: {', '.join(names) or 'none listed'}). {trust}{tamper}"})

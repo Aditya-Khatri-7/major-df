@@ -1,6 +1,8 @@
 ---
 modality: image
 ---
+> Legacy note: this describes the mid-semester face-swap system, which is no longer the default image pipeline. It is kept for the history of the project.
+
 # Grad-CAM heatmaps as explanations
 
 Grad-CAM (Selvaraju et al., 2017) produces a heatmap by weighting the last convolutional feature

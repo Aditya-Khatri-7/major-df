@@ -42,3 +42,12 @@ docs/_work/
 # university-provided originals (not for the public repo)
 Agentic_RAG_Digital_Forensics_Synopsis_Report.docx
 Project Presentation Template.pptx
+
+ForensicsAgent_Portable/
+third_party/
+
+# downloads, Word lock files, local submission copies (not source)
+*.crdownload
+~$*
+major project docs submitted/
+.claude/settings.local.json

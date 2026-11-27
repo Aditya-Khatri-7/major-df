@@ -81,6 +81,60 @@ def _case_hits(query: str, modality: str, n: int, min_similarity: float) -> list
     return out
 
 
+SAME_IMAGE_MAX_DISTANCE = 6       # of 64 bits; eval/phash_study.py: 100% of re-shared, resized and screenshot copies
+                                  # found, 0.03% of different-image pairs matched; crops are NOT recognised
+
+
+def same_image_hits(path: str, job_id: str) -> list[RetrievedEvidence]:
+    """Earlier examinations of the same picture (or a re-shared / resized / screenshot copy), found by perceptual hash."""
+    from PIL import Image
+
+    from rag.image_hash import hamming, phash
+    with Image.open(path) as im:
+        h = phash(im)
+    col = get_cases()
+    if col.count() == 0:
+        return []
+    got = col.get(where={"modality": "image"}, include=["metadatas"])
+    out = []
+    for meta in got["metadatas"]:
+        if not meta.get("phash") or meta.get("job_id") == job_id:
+            continue
+        d = hamming(h, meta["phash"])
+        if d > SAME_IMAGE_MAX_DISTANCE:
+            continue
+        verified = bool(meta.get("verified", False))
+        system = "current image system" if meta.get("image_pipeline") == "v2" else "an earlier version of the system"
+        detail = meta.get("verdict_detail") or meta.get("label")
+        out.append(RetrievedEvidence(
+            source_id=f"case:{meta.get('job_id', 'unknown')}",
+            content_snippet=(f"Same picture examined before (fingerprint distance {d} of 64): earlier finding '{detail}' "
+                             f"by the {system}; {'confirmed by a person' if verified else 'not confirmed by a person'}."),
+            similarity_score=round(1 - d / 64, 4), evidence_type="case_study", verified=verified, label=meta.get("label")))
+    return sorted(out, key=lambda e: e.similarity_score, reverse=True)[:3]
+
+
+def same_text_hits(text: str, job_id: str) -> list[RetrievedEvidence]:
+    """Earlier examinations of exactly the same text (after normalisation)."""
+    from rag.case_memory import text_fingerprint
+    col = get_cases()
+    if col.count() == 0:
+        return []
+    h = text_fingerprint(text)
+    got = col.get(where={"modality": "text"}, include=["metadatas"])
+    out = []
+    for meta in got["metadatas"]:
+        if meta.get("text_hash") != h or meta.get("job_id") == job_id:
+            continue
+        verified = bool(meta.get("verified", False))
+        out.append(RetrievedEvidence(
+            source_id=f"case:{meta.get('job_id', 'unknown')}",
+            content_snippet=(f"Same text examined before: earlier finding '{meta.get('label')}'; "
+                             f"{'confirmed by a person' if verified else 'not confirmed by a person'}."),
+            similarity_score=1.0, evidence_type="case_study", verified=verified, label=meta.get("label")))
+    return out[:3]
+
+
 def retrieve_evidence(query: str, modality: str, kb_n: int = KB_RESULTS, case_n: int = CASE_RESULTS,
                       min_similarity: float = MIN_SIMILARITY) -> list[RetrievedEvidence]:
     hits = _kb_hits(query, modality, kb_n, min_similarity) + _case_hits(query, modality, case_n, min_similarity)
@@ -94,12 +148,23 @@ def run_rag_node(state: ForensicState) -> dict:
         return {"retrieved_evidence": []}
     modality = state["modality"]
     try:
-        evidence: Optional[list[RetrievedEvidence]] = retrieve_evidence(build_query(modality, verdicts), modality)
+        # Knowledge-base notes are retrieved by meaning. Earlier cases are matched by content only (picture fingerprint
+        # or exact text, below): matching them by the wording of detector readings returned the same template-like cases
+        # for every input (similarity about 0.93), which is not evidence (audit 26 Nov).
+        evidence: Optional[list[RetrievedEvidence]] = retrieve_evidence(build_query(modality, verdicts), modality, case_n=0)
         if not evidence:                                      # CRAG-lite: one rewritten retry
-            evidence = retrieve_evidence(rewrite_query(modality, verdicts), modality)
+            evidence = retrieve_evidence(rewrite_query(modality, verdicts), modality, case_n=0)
     except Exception as exc:
         log_event(log, "rag_failed", level=logging.WARNING, job_id=state["job_id"], error=str(exc))
         evidence = []
+    if modality in ("image", "text"):
+        try:
+            same = (same_image_hits if modality == "image" else same_text_hits)(state["input_ref"], state["job_id"])
+            if same:
+                seen = {e.source_id for e in same}
+                evidence = same + [e for e in (evidence or []) if e.source_id not in seen]
+        except Exception as exc:
+            log_event(log, "same_image_lookup_failed", level=logging.WARNING, job_id=state["job_id"], error=str(exc))
     log_event(log, "rag_done", job_id=state["job_id"], hits=len(evidence))
     out = {"retrieved_evidence": evidence}
     if state.get("forensics"):

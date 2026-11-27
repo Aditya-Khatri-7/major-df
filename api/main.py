@@ -24,6 +24,39 @@ from observability import log_event
 
 
 
+def _warm_up_image_models() -> None:
+    """Load every image model once on a small blank image so the first real request does not wait for loading.
+    Runs in a background thread; a failure only means the first request is slower."""
+    try:
+        from PIL import Image
+
+        from agents.calibration import load_calibration
+        from agents.image_agent import thirdparty, v2
+        cfg = load_calibration().get("image_v2")
+        if not cfg:
+            return
+        img = Image.new("RGB", (640, 480), (128, 128, 128))
+        v2.score_views(img)
+        thirdparty.trufor(img)
+        log_event(log, "image_models_warm")
+    except Exception as exc:
+        log_event(log, "image_warmup_failed", level=logging.WARNING, error=f"{type(exc).__name__}: {exc}")
+    # Local text models too (demo check: the first text request took 15.5 s while they loaded, later ones 2.4 s).
+    # The LLM judge is a remote API call, so it is not warmed (no request is sent without a user input).
+    try:
+        from agents.text_agent.tools import dl_classifier, slm_binoculars
+        # At least 50 words: Binoculars returns early (without loading its models) below MIN_WORDS = 50, which left
+        # the first real text 7 s slower (demo check, 26 Nov).
+        sample = " ".join(["This warm-up paragraph exists only to load the local text models before the first real request, "
+                           "so that the examiner does not wait while weights are moved to the graphics card."] * 4)
+        for key, fn in (("dl", dl_classifier.score_text), ("slm", slm_binoculars.score_text)):
+            if key in settings.text_tools:
+                fn(sample)
+        log_event(log, "text_models_warm")
+    except Exception as exc:
+        log_event(log, "text_warmup_failed", level=logging.WARNING, error=f"{type(exc).__name__}: {exc}")
+
+
 @asynccontextmanager
 async def lifespan(_app: FastAPI):
     """Start-up housekeeping. Never blocks the API from starting."""
@@ -31,6 +64,9 @@ async def lifespan(_app: FastAPI):
         purge_old_jobs()
     except Exception as exc:
         log_event(log, "startup_purge_failed", level=logging.WARNING, error=str(exc))
+    if settings.warmup_models and settings.image_pipeline == "v2":
+        import threading
+        threading.Thread(target=_warm_up_image_models, name="warmup", daemon=True).start()
     try:
         from rag.ingest import ensure_knowledge_base
         log_event(log, "knowledge_base_ready", chunks=ensure_knowledge_base())
@@ -80,6 +116,7 @@ def _to_response(result: dict) -> AnalyzeResponse:
         job_id=result["job_id"],
         modality=result["modality"],
         verdict=result.get("final_verdict"),
+        verdict_detail=result.get("verdict_detail"),
         confidence=result.get("final_confidence"),
         fused_score=result.get("fused_score"),
         escalate_to_human=result.get("escalate_to_human", False),
@@ -97,6 +134,8 @@ def _to_response(result: dict) -> AnalyzeResponse:
         findings=(report.get("forensics") or {}).get("findings") or [],
         regions=(report.get("forensics") or {}).get("regions") or [],
         evidence_map_url=(f"/jobs/{result['job_id']}/evidence-map" if (report.get("forensics") or {}).get("evidence_map_file") else None),
+        detector_map_url=(f"/jobs/{result['job_id']}/detector-map"
+                          if ((report.get("forensics") or {}).get("maps") or {}).get("detectors", {}).get("shaded", 0) > 0 else None),
     )
 
 
@@ -152,6 +191,14 @@ def get_evidence_map(job_id: str):
     return FileResponse(path, media_type="image/png")
 
 
+@app.get("/jobs/{job_id}/detector-map", dependencies=PROTECTED)
+def get_detector_map(job_id: str):
+    path = Path(settings.jobs_dir) / _job_id_or_404(job_id) / "detector_map.png"
+    if not path.exists():
+        raise HTTPException(404, "No detector map for this job.")
+    return FileResponse(path, media_type="image/png")
+
+
 @app.post("/jobs/{job_id}/correction", response_model=CorrectionResponse, dependencies=PROTECTED)
 def correct_job(job_id: str, body: CorrectionRequest):
     from evidence_store.models import set_correction
@@ -180,9 +227,16 @@ def home():
 def health():
     from agents.calibration import load_calibration
 
-    bands = load_calibration()["thresholds"]
+    import math
+    cal = load_calibration()
+    bands = cal["thresholds"]
+    th = {m: {"lo": bands[m]["t_lo"], "hi": bands[m]["t_hi"]} for m in bands}
+    v2 = cal.get("image_v2")
+    if v2 and settings.image_pipeline == "v2":          # v2 reading: 0.5 = AI threshold, lo = the "no AI traces" threshold
+        th["image"] = {"lo": 1.0 / (1.0 + math.exp(-1.5 * (v2["t_ok"] - v2["t_ai"]))), "hi": 0.5}
     return {
-        "thresholds": {m: {"lo": bands[m]["t_lo"], "hi": bands[m]["t_hi"]} for m in bands},
+        "thresholds": th,
+        "image_pipeline": settings.image_pipeline,
         "status": "ok",
         "llm_configured": settings.llm_configured,
         "text_dl_model": Path(settings.text_dl_model_path, "config.json").exists(),

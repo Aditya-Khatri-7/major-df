@@ -43,6 +43,23 @@ def _forensic_evidence(path: str):
 
 def run_image_agent(state: ForensicState) -> dict:
     path = state["input_ref"]
+    if settings.image_pipeline == "v2":
+        from agents.calibration import load_calibration
+        from agents.image_agent import v2
+        cfg = load_calibration()
+        if cfg.get("image_v2"):
+            try:
+                verdicts, evidence = v2.analyse(path, cfg["image_v2"], out_dir=str(Path(path).parent))
+                return {"tool_verdicts": verdicts, "forensics": evidence}
+            except Exception as exc:
+                # Never answer with the old face-swap tools instead: they failed on modern images (mid-semester demo).
+                # An error verdict makes the verifier return Inconclusive and refer the case to a person.
+                log_event(log, "image_v2_failed", error=f"{type(exc).__name__}: {exc}")
+                return {"tool_verdicts": [ToolVerdict.failure(
+                    "image_modern", "image", f"The image pipeline could not run ({type(exc).__name__}); no verdict is given.")],
+                    "forensics": None}
+        else:
+            log_event(log, "image_v2_not_calibrated", hint="run python training/calibrate_image_v2.py")
     runners = _runners()
     verdicts = []
     face_p = _face_probability(path)

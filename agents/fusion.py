@@ -7,6 +7,7 @@
 """
 from __future__ import annotations
 
+import math
 from dataclasses import dataclass, field
 from typing import Optional
 
@@ -37,11 +38,78 @@ class FusionResult:
     escalate: bool
     needs_reflexion: bool
     notes: list[str] = field(default_factory=list)
+    detail: Optional[str] = None
+
+
+V2_TOOLS = {"image_modern", "image_modern3", "image_bfree", "image_commfor", "image_clip2"}
+
+
+def fuse_image_v2(verdicts: list[ToolVerdict], cfg: dict) -> FusionResult:
+    """Image pipeline v2 decision (agents/image_agent/v2.py). Thresholds in calibration.json 'image_v2'.
+
+        per view: mean (or max) z over detectors;  S = median over the 3 views;  stability = every view agrees
+        AI-generated   S >= t_ai and no view below t_ok
+        AI-edited      TruFor flags a manipulated region (and the detectors do not say AI-generated)
+        No AI traces   S <= t_ok, no view >= t_ai, TruFor not flagged
+        Inconclusive   everything else, including answers that change between the original and a re-shared copy
+    """
+    from agents.image_agent.v2 import combined, view_text
+    c2 = cfg["image_v2"]
+    det = {v.tool_name: v for v in verdicts if v.tool_name in V2_TOOLS and not v.error and "logit_views" in v.raw_features}
+    tru = next((v for v in verdicts if v.tool_name == "image_trufor" and not v.error), None)
+    notes = [f"Excluded (error): {v.tool_name}." for v in verdicts if v.error]
+    if not det:
+        return FusionResult(None, 0.0, [], {}, "uncertain", 0.0, True, False, notes + ["No usable detector."], "inconclusive")
+    c = combined(c2, {k: v.raw_features["logit_views"] for k, v in det.items()})
+    s, lo, hi = c["median"], min(c["per_view"].values()), max(c["per_view"].values())
+    t_ai, t_ok = c2["t_ai"], c2["t_ok"]
+    edited = bool(tru and tru.raw_features.get("flagged"))
+    notes.append("Detector reading per version of the image (z vs real photos): "
+                 + view_text(c["per_view"]) + f"; AI threshold {t_ai:.2f}, clear threshold {t_ok:.2f}.")
+    if s >= t_ai and lo > t_ok:
+        verdict, detail = "synthetic", "ai_generated"
+        conf = min(0.95, 0.6 + 0.1 * (lo - t_ai))
+    elif edited and s < t_ai:
+        verdict, detail = "synthetic", "ai_edited"
+        conf = min(0.9, 0.5 + 0.4 * tru.score)
+        notes.append("A manipulated region was localised; see the evidence map.")
+    elif s <= t_ok and hi < t_ai and not edited:
+        verdict, detail = "authentic", "no_traces"
+        conf = min(0.9, 0.5 + 0.1 * (t_ok - hi))
+        notes.append("No AI traces found by these detectors. This is not proof of authenticity: unseen generators and tiny edits can be missed.")
+    else:
+        verdict, detail, conf = "uncertain", "inconclusive", 0.0
+        if hi >= t_ai and lo <= t_ok:
+            notes.append("UNSTABLE: the answer changes between the original and a re-shared / cropped copy, so no verdict is given.")
+        else:
+            notes.append("The reading lies between the clear and the AI thresholds.")
+    fused = 1.0 / (1.0 + math.exp(-1.5 * (s - t_ai)))
+    usable = list(det) + (["image_trufor"] if tru else [])
+    res = FusionResult(fused, c["spread"], usable, {k: 1.0 for k in usable}, verdict, round(conf, 4),
+                       verdict == "uncertain", False, notes, detail)
+    wm = next((v for v in verdicts if v.tool_name == "image_watermark" and not v.error and v.raw_features.get("found")), None)
+    if wm is not None and res.detail != "ai_generated":
+        # eval/results/watermark_detect_study.json: 0 matches on 2,852 real and 957 other-AI test images.
+        res.notes.append("Visible Gemini watermark found (sparkle, bottom-right): direct evidence of the generator, so the finding is "
+                         "AI-generated. A visible logo can be added or removed by anyone; it is evidence, not proof.")
+        res.fused, res.verdict, res.confidence, res.detail, res.escalate = max(res.fused or 0.0, 0.9), "synthetic", 0.85, "ai_generated", False
+    prov = next((v for v in verdicts if v.tool_name == "image_provenance" and not v.error and v.score >= 0.95), None)
+    if prov is not None:
+        res.notes.append("Provenance rule: embedded Content Credentials declare AI generation; this overrides the detectors.")
+        if prov.raw_features.get("hash_mismatch"):     # broken signature: the declaration cannot be trusted on its own
+            res.notes.append("Content Credentials declare AI, but the file no longer matches its signed hash: not relied on.")
+            res.verdict, res.confidence, res.detail, res.escalate = "uncertain", 0.0, "inconclusive", True
+        else:
+            res.fused, res.verdict, res.confidence, res.detail = max(res.fused, 0.97), "synthetic", 0.9, "declared_ai"
+            res.escalate = False
+    return res
 
 
 def fuse(verdicts: list[ToolVerdict], modality: str, n_words: int = 0, cfg: Optional[dict] = None,
          retries: int = 0) -> FusionResult:
     cfg = cfg or load_calibration()
+    if modality == "image" and cfg.get("image_v2") and any(v.tool_name in V2_TOOLS and "logit_views" in v.raw_features for v in verdicts):
+        return fuse_image_v2(verdicts, cfg)
     min_conf = float(cfg["min_tool_confidence"])
     spread_limit = float(cfg["spread_threshold"])
     th = cfg["thresholds"][modality]

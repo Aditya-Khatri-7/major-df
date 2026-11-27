@@ -25,7 +25,7 @@ from agents.common import JUDGE_TOOLS  # noqa: E402
 from agents.fusion import fuse  # noqa: E402
 from agents.reflexion import evidence_summary, peer_summary  # noqa: E402
 from eval.cache import REFLEX_SUFFIX, append_line, done_ids, load_cache, make_record  # noqa: E402
-from eval.datasets import load_image_records, load_text_rows  # noqa: E402
+from eval.eval_datasets import load_image_records, load_text_rows  # noqa: E402
 
 
 def main() -> None:

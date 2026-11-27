@@ -23,7 +23,7 @@ from agents.fusion import fuse  # noqa: E402
 from agents.schemas import ToolVerdict  # noqa: E402
 from config import settings  # noqa: E402
 from eval.cache import load_cache  # noqa: E402
-from eval.datasets import load_image_records, load_text_rows  # noqa: E402
+from eval.eval_datasets import load_image_records, load_text_rows  # noqa: E402
 
 TEXT_SET = ("mage_test", Path("data/processed/text/mage_test.csv"), Path("eval/cache/text_mage_test"))
 IMAGE_SET = ("ffpp_unseen", Path("data/processed/image/tests/ffpp_unseen"), Path("eval/cache/image_ffpp_unseen"))

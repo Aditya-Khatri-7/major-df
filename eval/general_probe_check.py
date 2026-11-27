@@ -19,7 +19,7 @@ from sklearn.metrics import roc_auc_score  # noqa: E402
 from agents.image_agent.face_crop import crop_face_if_needed  # noqa: E402
 from agents.image_agent.tools import clip_probe, dl_classifier, general_probe  # noqa: E402
 from eval.clip_face_v3 import TYPES, collect  # noqa: E402
-from eval.datasets import load_image_records  # noqa: E402
+from eval.eval_datasets import load_image_records  # noqa: E402
 
 ap = argparse.ArgumentParser()
 ap.add_argument("--n", type=int, default=150)

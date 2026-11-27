@@ -22,6 +22,7 @@ MAX_WORDS = 6000
 
 _lock = threading.Lock()
 _loaded: dict = {}
+_last_coverage: dict = {"share": 1.0}      # share of the text's tokens the windows covered (set by window_logits)
 
 
 def load_tokenizer(path_or_name):
@@ -81,6 +82,9 @@ def window_logits(text: str) -> list[float]:
     windows = _windows(tokenizer, text)
     if not windows:
         return []
+    total = len(tokenizer(" ".join(text.split()[:MAX_WORDS * 4]), add_special_tokens=False, truncation=False)["input_ids"])
+    covered = WINDOW_TOKENS + STRIDE_TOKENS * (len(windows) - 1)
+    _last_coverage["share"] = min(1.0, covered / max(total, 1))
     batch = tokenizer.pad(
         {"input_ids": [[tokenizer.cls_token_id] + w + [tokenizer.sep_token_id] for w in windows]}, return_tensors="pt"
     ).to(device)
@@ -105,12 +109,14 @@ def score_text(text: str) -> ToolVerdict:
     _, norm_stats = normalize_text(text)
     raw = {
         **norm_stats,
-        "raw_logit": raw_logit, "n_windows": len(diffs),
+        "raw_logit": raw_logit, "n_windows": len(diffs), "coverage": round(_last_coverage["share"], 3),
         "conf_factor": 1.0 - min(spread, 0.5), "window_std": spread,
     }
     p = tool_probability(TOOL_NAME, raw, cal)
     return ToolVerdict(
         tool_name=TOOL_NAME, modality="text", score=p, confidence=tool_confidence(p, raw),
-        explanation=f"DeBERTa classifier P(AI)={p:.3f} over {len(diffs)} window(s).",
+        explanation=f"DeBERTa classifier P(AI)={p:.3f} over {len(diffs)} window(s)"
+                    + (f"; only the first {raw['coverage']:.0%} of the text was read (limit {MAX_WINDOWS} windows)."
+                       if raw["coverage"] < 0.999 else "."),
         raw_features=raw,
     )

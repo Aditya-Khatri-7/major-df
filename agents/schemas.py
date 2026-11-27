@@ -55,6 +55,7 @@ class ForensicState(TypedDict):
     citations: list[str]                        # source ids actually retrieved and cited
     report: Optional[dict]
     forensics: Optional[dict]                   # image evidence package: findings (what), regions + evidence map (where)
+    verdict_detail: Optional[str]               # image v2: ai_generated | ai_edited | no_traces | inconclusive | declared_ai
 
 
 def initial_state(job_id: str, modality: Modality, input_ref: str) -> ForensicState:
@@ -65,4 +66,5 @@ def initial_state(job_id: str, modality: Modality, input_ref: str) -> ForensicSt
         "fused_score": None, "verifier_notes": None,
         "final_verdict": None, "final_confidence": None,
         "escalate_to_human": False, "citations": [], "report": None, "forensics": None,
+        "verdict_detail": None,
     }

@@ -1,0 +1,18 @@
+{
+ "GPT Image 2": {
+  "n": 248,
+  "mean_reading_as_is": 1.557,
+  "mean_reading_corner_hidden": 1.579,
+  "mean_drop": -0.022,
+  "above_t_ai_as_is": 0.798,
+  "above_t_ai_corner_hidden": 0.823
+ },
+ "Nano Banana 2": {
+  "n": 248,
+  "mean_reading_as_is": 0.974,
+  "mean_reading_corner_hidden": 1.089,
+  "mean_drop": -0.116,
+  "above_t_ai_as_is": 0.399,
+  "above_t_ai_corner_hidden": 0.46
+ }
+}

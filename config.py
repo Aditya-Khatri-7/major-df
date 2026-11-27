@@ -26,6 +26,7 @@ class Settings(BaseSettings):
     anthropic_api_key: str = ""
     llm_model_id: str = "claude-sonnet-5-5"
     llm_max_retries: int = 5
+    llm_deadline_s: float = 10.0                     # total time budget for one Gemini judge call, retries included
     llm_provider: str = "anthropic"                  # "anthropic" or "gemini": which API the judge tools call
     gemini_api_key: str = ""
     gemini_model_id: str = "gemini-2.5-flash"
@@ -41,8 +42,10 @@ class Settings(BaseSettings):
     # --- runtime switches (also used for ablations) ---
     enabled_text_tools: str = "dl,slm,llm"
     enabled_image_tools: str = "dl,clip,modern,edit,vlm"
+    image_pipeline: str = "v2"         # v2: modern detectors + multi-view check + TruFor map (agents/image_agent/v2.py); v1: legacy face tools
     enable_reflexion: bool = True
     image_tta: bool = False
+    warmup_models: bool = True         # load the image models in the background at start-up (first request 15 s -> about 3 s)
 
     # --- storage ---
     chroma_persist_dir: str = "./chroma_data"

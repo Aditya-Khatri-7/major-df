@@ -8,6 +8,13 @@ __pycache__/
 .pytest_cache/
 .ruff_cache/
 models/
+third_party/
+ForensicsAgent_Portable/
+docs/_work/
+major project docs submitted/
+*.docx
+*.pptx
+*.pdf
 data/
 chroma_data/
 jobs/

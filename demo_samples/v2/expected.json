@@ -1,0 +1,44 @@
+{
+ "real_photo.jpg": {
+  "finding": "no_traces",
+  "what": "OpenFake test real photo (never trained on)"
+ },
+ "ai_image_openfake.jpg": {
+  "finding": "ai_generated",
+  "what": "OpenFake test AI image"
+ },
+ "ai_image_qwen_unseen.jpg": {
+  "finding": "ai_generated",
+  "what": "Qwen Image 2.1, a generator never used in training"
+ },
+ "ai_image_gpt_or_gemini.jpg": {
+  "finding": "ai_generated",
+  "what": "MLLM fair test image (GPT Image 2 / Nano Banana 2 / FLUX.2)"
+ },
+ "ai_edit_face.png": {
+  "finding": "ai_edited",
+  "edit_map": true,
+  "what": "Stable Diffusion edit on a face (test split)"
+ },
+ "ai_edit_unseen_editor.png": {
+  "finding": "ai_edited",
+  "edit_map": true,
+  "what": "edit by HunyuanDiT, the editor held out of training"
+ },
+ "team_gemini_image.png": {
+  "finding": "declared_ai",
+  "what": "the team's own Gemini image (original file): its signed Content Credentials record creation by ChatGPT and Google Generative AI"
+ },
+ "text_ai_generated.txt": {
+  "finding": "synthetic",
+  "what": "AI-written text sample"
+ },
+ "text_human_written.txt": {
+  "finding": "authentic",
+  "what": "human-written text sample"
+ },
+ "team_gemini_whatsapp_copy.jpg": {
+  "finding": "ai_generated",
+  "what": "WhatsApp-like copy of the same image: Content Credentials are stripped, but the visible Gemini sparkle survives and is found"
+ }
+}

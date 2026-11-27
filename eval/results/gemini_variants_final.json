@@ -1,0 +1,26 @@
+{
+ "crop_center": {
+  "finding": "ai_generated",
+  "notes": "Detector reading per version of the image (z vs real photos): original 2.42, re-shared copy (WhatsApp-like: 1600 px, JPEG 75) 1.62, 85% centre crop 2.40; AI threshold 1.15, clear threshold 0.40."
+ },
+ "half_size": {
+  "finding": "ai_generated",
+  "notes": "Detector reading per version of the image (z vs real photos): original 1.85, re-shared copy (WhatsApp-like: 1600 px, JPEG 75) 0.99, 85% centre crop 1.99; AI threshold 1.15, clear threshold 0.40."
+ },
+ "jpeg50": {
+  "finding": "ai_generated",
+  "notes": "Detector reading per version of the image (z vs real photos): original 0.39, re-shared copy (WhatsApp-like: 1600 px, JPEG 75) 0.44, 85% centre crop 0.51; AI threshold 1.15, clear threshold 0.40. | The reading lies between the clear and the AI thresholds. | Visible Gemini watermark found (sparkle, bottom-right): direct evidence of the generator, so the finding is AI-generated. A visible logo can be added or removed by anyone; it is evidence, not proof."
+ },
+ "original": {
+  "finding": "declared_ai",
+  "notes": "Detector reading per version of the image (z vs real photos): original 1.61, re-shared copy (WhatsApp-like: 1600 px, JPEG 75) 0.74, 85% centre crop 1.70; AI threshold 1.15, clear threshold 0.40. | Provenance rule: embedded Content Credentials declare AI generation; this overrides the detectors."
+ },
+ "whatsapp": {
+  "finding": "ai_generated",
+  "notes": "Detector reading per version of the image (z vs real photos): original 0.74, re-shared copy (WhatsApp-like: 1600 px, JPEG 75) 0.74, 85% centre crop 1.03; AI threshold 1.15, clear threshold 0.40. | The reading lies between the clear and the AI thresholds. | Visible Gemini watermark found (sparkle, bottom-right): direct evidence of the generator, so the finding is AI-generated. A visible logo can be added or removed by anyone; it is evidence, not proof. | Earlier examination of the same content (case:45c848f1-5e09-4b9e-8249-6f0dbbe6e039) gave 'uncertain', now 'synthetic' (earlier result not confirmed by a person). | Earlier examination of the same content (case:e64ef37b-a222-40ed-a5bf-aca5681de000) gave 'uncertain', now 'synthetic' (earlier result not confirmed by a person)."
+ },
+ "whatsapp_x2": {
+  "finding": "ai_generated",
+  "notes": "Detector reading per version of the image (z vs real photos): original 0.89, re-shared copy (WhatsApp-like: 1600 px, JPEG 75) 1.04, 85% centre crop 1.43; AI threshold 1.15, clear threshold 0.40. | The reading lies between the clear and the AI thresholds. | Visible Gemini watermark found (sparkle, bottom-right): direct evidence of the generator, so the finding is AI-generated. A visible logo can be added or removed by anyone; it is evidence, not proof. | Earlier examination of the same content (case:45c848f1-5e09-4b9e-8249-6f0dbbe6e039) gave 'uncertain', now 'synthetic' (earlier result not confirmed by a person). | Earlier examination of the same content (case:e64ef37b-a222-40ed-a5bf-aca5681de000) gave 'uncertain', now 'synthetic' (earlier result not confirmed by a person)."
+ }
+}

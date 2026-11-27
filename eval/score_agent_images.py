@@ -23,7 +23,7 @@ import pandas as pd  # noqa: E402
 
 from eval.cache import append_line, done_ids, make_record  # noqa: E402
 from eval.clip_face_v3 import TYPES, collect  # noqa: E402
-from eval.datasets import load_image_records  # noqa: E402
+from eval.eval_datasets import load_image_records  # noqa: E402
 
 
 def score(samples: list[dict], out: Path) -> None:

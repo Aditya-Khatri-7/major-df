@@ -17,7 +17,25 @@
     image_clip: ["Foundation-model probe", "CLIP ViT-L/14 linear probe"],
     image_general: ["General synthetic-image probe", "For images without a face"],
     image_vlm: ["Vision-model reviewer", "Independent written assessment"],
+    image_modern: ["Modern-generator detector", "SwinV2 fine-tuned on current generators; 3 versions of the image"],
+    image_bfree: ["B-Free detector", "Fine-tuned on modern generators and edits (CVPR 2025 base); 3 versions"],
+    image_modern3: ["Modern-generator detector v3", "SwinV2 retrained on GPT Image 2 / Nano Banana 2 / FLUX.2 and edits; 3 versions"],
+    image_clip2: ["CLIP-feature detector", "Frozen CLIP ViT-L/14 with a linear probe trained on our data; 3 versions"],
+    image_commfor: ["Community Forensics", "Trained on thousands of generators (CVPR 2025); 3 versions"],
+    image_trufor: ["Manipulation localiser", "TruFor (CVPR 2023): where in the photo, with a reliability map"],
+    image_edit: ["Edit localiser (legacy)", "Trained on Stable Diffusion face inpainting"],
+    image_provenance: ["Content Credentials", "C2PA declaration embedded in the file"],
+    image_watermark: ["Visible watermark", "Gemini sparkle logo in the bottom-right corner"],
   };
+  const DETAIL_WORD = { ai_generated: "AI-generated", ai_edited: "AI-edited", no_traces: "No AI traces found", inconclusive: "Inconclusive", declared_ai: "AI-generated (declared)" };
+  const DETAIL_SUB = {
+    ai_generated: "AI-generation traces found in the image",
+    ai_edited: "A manipulated region was localised inside the image; see the evidence map",
+    no_traces: "None of the detectors found AI traces. This is not proof of authenticity: unseen generators and very small edits can be missed",
+    inconclusive: "The evidence does not support a firm conclusion, or the answer changes when the image is re-shared",
+    declared_ai: "The file's Content Credentials declare that an AI tool created it",
+  };
+  const DETAIL_CLASS = { ai_generated: "synthetic", ai_edited: "synthetic", no_traces: "authentic", inconclusive: "uncertain", declared_ai: "synthetic" };
   const VERDICT_WORD = { synthetic: "Synthetic", authentic: "Authentic", uncertain: "Inconclusive" };
   const VERDICT_SUB = {
     text: { synthetic: "Likely written or heavily rewritten by an AI language model", authentic: "No indication of AI authorship", uncertain: "The evidence does not support a firm conclusion" },
@@ -239,7 +257,8 @@
   function normaliseLive(b) {
     return { id: b.job_id, modality: b.modality, verdict: b.verdict, confidence: b.confidence, fused: b.fused_score, escalate: b.escalate_to_human,
       reflexion: b.reflexion_used, notes: b.verifier_notes, tools: b.tool_verdicts, evidence: b.evidence, summary: b.summary,
-      gradcam: b.gradcam_url, created: null, determination: null };
+      gradcam: b.gradcam_url, evidenceMap: b.evidence_map_url, detectorMap: b.detector_map_url || null, regions: b.regions || [],
+      detail: b.verdict_detail || null, created: null, determination: null };
   }
   function normaliseStored(rec) {
     const r = rec.report || {};
@@ -247,10 +266,24 @@
     const hasCam = tools.some((v) => v.features && v.features.gradcam_file);
     return { id: rec.job_id, modality: rec.modality, verdict: rec.final_verdict, confidence: rec.final_confidence, fused: rec.fused_score, escalate: rec.escalate,
       reflexion: !!r.reflexion_used, notes: rec.verifier_notes, tools, evidence: r.evidence || [], summary: r.summary,
-      gradcam: hasCam ? `/jobs/${rec.job_id}/gradcam` : null, created: rec.created_at, determination: rec.human_correction };
+      gradcam: hasCam ? `/jobs/${rec.job_id}/gradcam` : null, created: rec.created_at, determination: rec.human_correction,
+      evidenceMap: (r.forensics && r.forensics.evidence_map_file) ? `/jobs/${rec.job_id}/evidence-map` : null,
+      detectorMap: (r.forensics && r.forensics.detector_map_file && (((r.forensics.maps || {}).detectors || {}).shaded || 0) > 0)
+        ? `/jobs/${rec.job_id}/detector-map` : null,
+      regions: (r.forensics && r.forensics.regions) || [], detail: r.verdict_detail || null };
   }
 
   /* ---------- report ---------- */
+  // Which kind of evidence the image finding rests on: signed provenance, a visible logo, or the detectors.
+  function evidenceBasis(r) {
+    const t = (name) => (r.tools || []).find((v) => v.tool === name && !v.error);
+    if (r.detail === "declared_ai") return "signed Content Credentials in the file (a statement by the tool that made it)";
+    const wm = t("image_watermark");
+    if (r.detail === "ai_generated" && wm && wm.score >= 0.9) return "visible Gemini logo found (evidence, not proof: a logo can be added or removed)";
+    if (r.detail === "ai_edited") return "edit-localisation model (TruFor) marked a region";
+    if (r.detail === "ai_generated" || r.detail === "no_traces" || r.detail === "inconclusive") return "four whole-image AI detectors, scored on three versions of the image";
+    return null;
+  }
   function meter(fused, modality) {
     if (typeof fused !== "number") return null;
     const band = thresholds && thresholds[modality];
@@ -260,7 +293,7 @@
       h("div", { class: "meter-track", role: "img", "aria-label": `Combined reading ${num(fused)} on a scale from authentic (0) to synthetic (1)` },
         h("span", { class: "z-a", style: `width:${lo * 100}%` }), h("span", { class: "z-u", style: `width:${(hi - lo) * 100}%` }), h("span", { class: "z-s", style: `width:${(1 - hi) * 100}%` }),
         h("span", { class: "meter-mark", style: `left:${clamp01(fused) * 100}%` })),
-      h("div", { class: "meter-scale" }, h("span", { text: "Authentic" }), h("span", { text: "Inconclusive" }), h("span", { text: "Synthetic" })),
+      h("div", { class: "meter-scale" }, h("span", { text: modality === "image" ? "No AI traces" : "Authentic" }), h("span", { text: "Inconclusive" }), h("span", { text: "Synthetic" })),
       h("div", { class: "meter-caption", text: `Combined reading ${num(fused)}. The shaded bands show where the decision thresholds, set on separate calibration data, fall.` }));
   }
 
@@ -308,8 +341,10 @@
         h("button", { class: "btn secondary small no-print", type: "button", onclick: () => window.print() }, "Print record")),
       h("div", { class: "finding", style: "margin-top:18px" },
         h("div", { class: "label", text: "Finding" }),
-        h("div", { class: `word ${verdict}`, text: VERDICT_WORD[verdict] }),
-        h("div", { class: "sub" }, VERDICT_SUB[r.modality][verdict], typeof r.confidence === "number" ? h("span", { text: ` - confidence ${pct(r.confidence)}` }) : null)),
+        h("div", { class: `word ${r.detail ? DETAIL_CLASS[r.detail] : verdict}`, text: r.detail ? DETAIL_WORD[r.detail] : VERDICT_WORD[verdict] }),
+        h("div", { class: "sub" }, r.detail ? DETAIL_SUB[r.detail] : VERDICT_SUB[r.modality][verdict], typeof r.confidence === "number"
+          ? h("span", { text: r.modality === "image" ? ` - decision strength ${Math.round(r.confidence * 100)}/100 (not a probability)` : ` - confidence ${pct(r.confidence)}` }) : null),
+        r.modality === "image" && evidenceBasis(r) ? h("div", { class: "sub", text: `Based on: ${evidenceBasis(r)}` }) : null),
       meter(r.fused, r.modality),
       r.escalate
         ? h("div", { class: "referral" }, h("strong", { text: "Referred for review" }), h("div", {}, h("p", { text: "A person should confirm this finding before anyone relies on it." }), r.notes ? h("p", { class: "disclaimer", text: r.notes.split(" | ")[0] }) : null))
@@ -324,7 +359,27 @@
         h("tbody", {}, r.tools.map(instrumentRow))),
       r.reflexion ? h("p", { class: "disclaimer", style: "margin-top:10px", text: "The model reviewer re-examined the material once after the instruments disagreed." }) : null));
 
-    if (r.gradcam) {
+    if (r.evidenceMap || r.detectorMap) {
+      // Two different questions, two maps: "which part of a real photo was changed?" (edit map) and
+      // "which parts of the image look AI-made to the whole-image detectors?" (detector map).
+      let n = 1;
+      const figs = [];
+      if (opts.sourceUrl) figs.push(h("figure", {}, h("img", { src: opts.sourceUrl, alt: "Submitted image" }), h("figcaption", { text: `Fig. ${n++}  Submitted image.` })));
+      if (r.evidenceMap) {
+        const map = h("img", { alt: "Edit map: regions the localiser judges were changed" });
+        loadFigure(map, r.evidenceMap);
+        figs.push(h("figure", {}, map, h("figcaption", { text: `Fig. ${n++}  Edit map. Colour marks only pixels the TruFor localiser judges were edited inside the photo (probability 0.5 or more, fixed scale); numbered boxes are the largest regions. Grey: the localiser cannot judge that area. No colour: no edited region found.` })));
+      }
+      if (r.detectorMap) {
+        const dmap = h("img", { alt: "Detector map: where the AI-image detectors find the image most AI-like" });
+        loadFigure(dmap, r.detectorMap);
+        figs.push(h("figure", {}, dmap, h("figcaption", { text: `Fig. ${n++}  Detector map. The image is split into 9 tiles and each tile is scored by the four AI-image detectors. Shaded tiles (with their reading) are above a threshold set so that real photos normally show no shaded tile. Approximate: a tile shows less of the image than the whole-image verdict uses.` })));
+      }
+      const wholeAi = r.detail === "ai_generated" && !(r.regions || []).length;
+      sections.push(h("section", {}, h("h3", { text: "Evidence maps" }),
+        wholeAi ? h("div", { class: "cleared", style: "margin:0 0 14px", text: "Whole image AI-generated. The edit map outlines a changed region inside a real photo; this image was made by AI as a whole, so there is no single edited region to outline and the edit map stays empty. The verdict comes from the four AI-image detectors (see Instrument readings and Verifier notes)" + (r.detectorMap ? "; the detector map shows where they find it most AI-like." : "; no single part of the image stands out on its own, so no detector map is shown.") }) : null,
+        h("div", { class: "figure-pair" }, figs)));
+    } else if (r.gradcam) {
       const cam = h("img", { alt: "Regions that most influenced the manipulation network" });
       loadFigure(cam, r.gradcam);
       sections.push(h("section", {}, h("h3", { text: "Figure" }),

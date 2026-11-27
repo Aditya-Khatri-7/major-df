@@ -1,0 +1,15 @@
+{
+ "t_tile": 1.6,
+ "n_tested": 60,
+ "n_no_tile_shaded": 91,
+ "n_too_many_shaded_for_baseline": 142,
+ "mean_drop_hiding_map_tiles": 0.366,
+ "mean_drop_hiding_random_tiles": 0.092,
+ "gap_mean": 0.273,
+ "gap_ci95": [
+  0.17,
+  0.397
+ ],
+ "share_images_map_beats_random": 0.733,
+ "faithful": true
+}

@@ -23,7 +23,7 @@ from torch.utils.data import DataLoader, Dataset  # noqa: E402
 from tqdm import tqdm  # noqa: E402
 
 from agents.image_agent.tools.dl_classifier import IMG_SIZE, IMAGENET_MEAN, IMAGENET_STD, build_model  # noqa: E402
-from eval.datasets import IMAGE_EXTENSIONS, image_subset  # noqa: E402
+from eval.eval_datasets import IMAGE_EXTENSIONS, image_subset  # noqa: E402
 from eval.metrics import best_threshold, binary_metrics  # noqa: E402
 from torchvision import transforms  # noqa: E402
 

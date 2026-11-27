@@ -1,6 +1,8 @@
 ---
 modality: image
 ---
+> Legacy note: this describes the mid-semester face-swap system, which is no longer the default image pipeline. It is kept for the history of the project.
+
 # Celeb-DF: higher-quality deepfakes
 
 Celeb-DF (Li et al., 2020) contains celebrity face-swap videos produced with an improved synthesis

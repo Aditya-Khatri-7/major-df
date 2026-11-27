@@ -72,5 +72,92 @@
       "fitted_on": "agent_calib_v2",
       "n": 2498
     }
+  },
+  "image_v2": {
+    "stats": {
+      "image_modern": [
+        -2.950454352021088,
+        2.8355449225157434
+      ],
+      "image_modern3": [
+        -2.8050214556368407,
+        2.9454930102524193
+      ],
+      "image_bfree": [
+        -1.941003270734943,
+        3.5558737908886835
+      ],
+      "image_commfor": [
+        -8.422851012143974,
+        3.4417402461191027
+      ]
+    },
+    "combine": "mean",
+    "t_ai": 1.15,
+    "t_ok": 0.4,
+    "trufor": {
+      "t_edit": 0.81880246758461,
+      "min_area": 0.002,
+      "max_area": 0.7,
+      "min_conf": 0.5
+    },
+    "fitted_on": "openfake_tiny validation + local_edits/train[:300], tag=ft2",
+    "validation_rates": {
+      "real_val": {
+        "no_traces": 0.731,
+        "inconclusive": 0.205,
+        "ai_edited": 0.037,
+        "ai_generated": 0.026
+      },
+      "fake_val": {
+        "ai_generated": 0.901,
+        "inconclusive": 0.06,
+        "no_traces": 0.033,
+        "ai_edited": 0.006
+      },
+      "edits_real": {
+        "no_traces": 0.943,
+        "inconclusive": 0.037,
+        "ai_generated": 0.01,
+        "ai_edited": 0.01
+      },
+      "edits_edited": {
+        "ai_edited": 0.64,
+        "ai_generated": 0.347,
+        "inconclusive": 0.01,
+        "no_traces": 0.003
+      },
+      "mllm_val_real": {
+        "no_traces": 0.808,
+        "inconclusive": 0.148,
+        "ai_edited": 0.028,
+        "ai_generated": 0.016
+      },
+      "mllm_val_fake": {
+        "ai_generated": 0.652,
+        "inconclusive": 0.251,
+        "no_traces": 0.085,
+        "ai_edited": 0.012
+      }
+    },
+    "t_tile": 1.6,
+    "tile_map_validation": {
+      "mllm_val|real": {
+        "any_tile_shaded": 0.028,
+        "mean_tiles_shaded": 0.04
+      },
+      "mllm_val|fake": {
+        "any_tile_shaded": 0.467,
+        "mean_tiles_shaded": 1.93
+      },
+      "openfake_val|real": {
+        "any_tile_shaded": 0.049,
+        "mean_tiles_shaded": 0.09
+      },
+      "openfake_val|fake": {
+        "any_tile_shaded": 0.923,
+        "mean_tiles_shaded": 6.65
+      }
+    }
   }
 }

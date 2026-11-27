@@ -1,0 +1,27 @@
+{
+ "GPT Image 2": {
+  "n": 100,
+  "with_content_credentials": 91,
+  "declared_ai": 91
+ },
+ "Nano Banana 2": {
+  "n": 100,
+  "with_content_credentials": 100,
+  "declared_ai": 97
+ },
+ "FLUX.2": {
+  "n": 100,
+  "with_content_credentials": 0,
+  "declared_ai": 0
+ },
+ "Qwen Image 2.1": {
+  "n": 100,
+  "with_content_credentials": 0,
+  "declared_ai": 0
+ },
+ "Real": {
+  "n": 100,
+  "with_content_credentials": 0,
+  "declared_ai": 0
+ }
+}

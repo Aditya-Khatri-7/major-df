@@ -6,7 +6,7 @@ from pathlib import Path
 from PIL import Image
 
 from data import prepare_text
-from eval.datasets import CALIB_PERCENT, image_subset, load_image_records, load_text_rows
+from eval.eval_datasets import CALIB_PERCENT, image_subset, load_image_records, load_text_rows
 
 
 def make_hc3(path: Path, n_questions=200):

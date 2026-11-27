@@ -1,0 +1,64 @@
+{
+ "t": 0.72,
+ "rule": "score >= t, centre 0.11-0.16 from both bottom-right edges, size 0.045-0.066 of shorter side",
+ "val|FLUX.2": {
+  "n": 105,
+  "matched": 0,
+  "share": 0.0
+ },
+ "val|GPT Image 2": {
+  "n": 962,
+  "matched": 0,
+  "share": 0.0
+ },
+ "val|Nano Banana 2": {
+  "n": 962,
+  "matched": 34,
+  "share": 0.0353
+ },
+ "val|Real": {
+  "n": 955,
+  "matched": 0,
+  "share": 0.0
+ },
+ "val|Real (DiffSeg)": {
+  "n": 149,
+  "matched": 0,
+  "share": 0.0
+ },
+ "val|Real (OpenFake)": {
+  "n": 614,
+  "matched": 0,
+  "share": 0.0
+ },
+ "test|FLUX.2": {
+  "n": 95,
+  "matched": 0,
+  "share": 0.0
+ },
+ "test|GPT Image 2": {
+  "n": 862,
+  "matched": 0,
+  "share": 0.0
+ },
+ "test|Nano Banana 2": {
+  "n": 862,
+  "matched": 34,
+  "share": 0.0394
+ },
+ "test|Real": {
+  "n": 860,
+  "matched": 0,
+  "share": 0.0
+ },
+ "test|Real (DiffSeg)": {
+  "n": 1351,
+  "matched": 0,
+  "share": 0.0
+ },
+ "test|Real (OpenFake)": {
+  "n": 641,
+  "matched": 0,
+  "share": 0.0
+ }
+}

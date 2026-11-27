@@ -9,14 +9,16 @@ services:
       dockerfile: Dockerfile.api
     env_file: .env
     environment:
-      TEXT_DL_MODEL_PATH: /app/models/text_dl_v2
-      IMAGE_MODEL_PATH: /app/models/efficientnet_b4.pt
+      TEXT_DL_MODEL_PATH: /app/models/text_dl_v3
       CALIBRATION_PATH: /app/models/calibration.json
+      IMAGE_PIPELINE: v2
+      # third_party/ (TruFor, B-Free, Community Forensics code + weights): run `python scripts/setup_third_party.py` first
       # optional hardening: API_KEY, RATE_LIMIT_PER_MIN, JOB_RETENTION_DAYS (set them in .env)
     ports:
       - "8000:8000"
     volumes:
       - ./models:/app/models:ro
+      - ./third_party:/app/third_party:ro
       - app_state:/app/state
     restart: unless-stopped
 

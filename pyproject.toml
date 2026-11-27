@@ -7,6 +7,10 @@ extend-exclude = ["docs/_work", "venv", ".venv", "models", "data/raw", "data/pro
 select = ["E", "F", "W"]
 ignore = ["E701", "E702"]
 
+[tool.ruff.lint.per-file-ignores]
+# document builders hold report and slide prose as long string literals
+"docs/build_*.py" = ["E501"]
+
 [tool.pytest.ini_options]
 testpaths = ["tests"]
 pythonpath = ["."]

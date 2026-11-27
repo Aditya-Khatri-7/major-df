@@ -29,6 +29,7 @@ class AnalyzeResponse(BaseModel):
     job_id: str
     modality: Literal["text", "image"]
     verdict: Optional[Literal["authentic", "synthetic", "uncertain"]]
+    verdict_detail: Optional[str] = None                        # image v2: ai_generated | ai_edited | no_traces | inconclusive | declared_ai
     confidence: Optional[float]
     fused_score: Optional[float]
     escalate_to_human: bool
@@ -42,6 +43,7 @@ class AnalyzeResponse(BaseModel):
     findings: list[dict] = Field(default_factory=list)          # what is odd, with strength, direction and a methodology reference
     regions: list[dict] = Field(default_factory=list)           # where: boxes in relative image coordinates
     evidence_map_url: Optional[str] = None
+    detector_map_url: Optional[str] = None
 
 
 class CorrectionRequest(BaseModel):

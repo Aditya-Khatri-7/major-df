@@ -23,7 +23,7 @@ from tqdm import tqdm  # noqa: E402
 from agents.common import IMAGE_TOOL_NAMES, TEXT_TOOL_NAMES  # noqa: E402
 from agents.schemas import ToolVerdict  # noqa: E402
 from eval.cache import append_line, done_ids, make_record  # noqa: E402
-from eval.datasets import load_image_records, load_text_rows  # noqa: E402
+from eval.eval_datasets import load_image_records, load_text_rows  # noqa: E402
 
 ABORT_AFTER = 8          # abort if the first N verdicts of a tool are all errors (missing model / API key)
 PARALLEL_TOOLS = {"llm", "vlm"}

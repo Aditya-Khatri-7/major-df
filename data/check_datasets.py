@@ -18,7 +18,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 from PIL import Image  # noqa: E402
 
-from eval.datasets import CALIB_PERCENT, IMAGE_EXTENSIONS, image_subset  # noqa: E402
+from eval.eval_datasets import CALIB_PERCENT, IMAGE_EXTENSIONS, image_subset  # noqa: E402
 
 
 def check_image(args) -> int:

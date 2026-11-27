@@ -24,7 +24,7 @@ from PIL import Image  # noqa: E402
 
 from agents.calibration import load_calibration  # noqa: E402
 from agents.fusion import fuse  # noqa: E402
-from eval.datasets import load_image_records  # noqa: E402
+from eval.eval_datasets import load_image_records  # noqa: E402
 from eval.metrics import best_threshold  # noqa: E402
 from eval.robustness_image import DEGRADATIONS  # noqa: E402
 

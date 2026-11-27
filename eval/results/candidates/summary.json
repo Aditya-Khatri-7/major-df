@@ -1,0 +1,344 @@
+[
+ {
+  "detector": "modern_v2",
+  "set": "of_test",
+  "n": 1250,
+  "auc": 0.928,
+  "fakes_caught": 0.655,
+  "false_alarms": 0.012,
+  "threshold": 1.622
+ },
+ {
+  "detector": "modern_v2",
+  "set": "of_wa",
+  "n": 1250,
+  "auc": 0.917,
+  "fakes_caught": 0.593,
+  "false_alarms": 0.014,
+  "threshold": 1.622
+ },
+ {
+  "detector": "modern_v2",
+  "set": "sd_edits",
+  "n": 840,
+  "auc": 0.56,
+  "fakes_caught": 0.105,
+  "false_alarms": 0.067,
+  "threshold": 1.622
+ },
+ {
+  "detector": "modern_v2",
+  "set": "dff",
+  "n": 300,
+  "auc": 0.748,
+  "fakes_caught": 0.333,
+  "false_alarms": 0.06,
+  "threshold": 1.622
+ },
+ {
+  "detector": "modern_v2",
+  "set": "celebdf",
+  "n": 600,
+  "auc": 0.532,
+  "fakes_caught": 0.01,
+  "false_alarms": 0.01,
+  "threshold": 1.622
+ },
+ {
+  "detector": "modern_v2",
+  "set": "mllm_fair",
+  "n": 1293,
+  "auc": 0.643,
+  "fakes_caught": 0.206,
+  "false_alarms": 0.072,
+  "threshold": 1.622
+ },
+ {
+  "detector": "modern_v2",
+  "set": "mllm_unseen_fair",
+  "n": 800,
+  "auc": 0.693,
+  "fakes_caught": 0.302,
+  "false_alarms": 0.072,
+  "threshold": 1.622
+ },
+ {
+  "detector": "modern_v2",
+  "set": "of_test_shot",
+  "n": 1250,
+  "auc": 0.925,
+  "fakes_caught": 0.609,
+  "false_alarms": 0.014,
+  "threshold": 1.622
+ },
+ {
+  "detector": "modern_v2",
+  "set": "mllm_fair_shot",
+  "n": 1293,
+  "auc": 0.643,
+  "fakes_caught": 0.158,
+  "false_alarms": 0.068,
+  "threshold": 1.622
+ },
+ {
+  "detector": "modern_v2",
+  "set": "mllm_unseen_fair_shot",
+  "n": 800,
+  "auc": 0.692,
+  "fakes_caught": 0.255,
+  "false_alarms": 0.068,
+  "threshold": 1.622
+ },
+ {
+  "detector": "modern_v3",
+  "set": "of_test",
+  "n": 1250,
+  "auc": 0.853,
+  "fakes_caught": 0.64,
+  "false_alarms": 0.058,
+  "threshold": 1.343
+ },
+ {
+  "detector": "modern_v3",
+  "set": "of_wa",
+  "n": 1250,
+  "auc": 0.872,
+  "fakes_caught": 0.637,
+  "false_alarms": 0.056,
+  "threshold": 1.343
+ },
+ {
+  "detector": "modern_v3",
+  "set": "sd_edits",
+  "n": 840,
+  "auc": 0.669,
+  "fakes_caught": 0.098,
+  "false_alarms": 0.014,
+  "threshold": 1.343
+ },
+ {
+  "detector": "modern_v3",
+  "set": "dff",
+  "n": 300,
+  "auc": 0.77,
+  "fakes_caught": 0.327,
+  "false_alarms": 0.013,
+  "threshold": 1.343
+ },
+ {
+  "detector": "modern_v3",
+  "set": "mllm_fair",
+  "n": 1293,
+  "auc": 0.884,
+  "fakes_caught": 0.646,
+  "false_alarms": 0.068,
+  "threshold": 1.343
+ },
+ {
+  "detector": "modern_v3",
+  "set": "mllm_unseen_fair",
+  "n": 800,
+  "auc": 0.919,
+  "fakes_caught": 0.812,
+  "false_alarms": 0.068,
+  "threshold": 1.343
+ },
+ {
+  "detector": "modern_v3",
+  "set": "of_test_shot",
+  "n": 1250,
+  "auc": 0.855,
+  "fakes_caught": 0.626,
+  "false_alarms": 0.067,
+  "threshold": 1.343
+ },
+ {
+  "detector": "modern_v3",
+  "set": "mllm_fair_shot",
+  "n": 1293,
+  "auc": 0.873,
+  "fakes_caught": 0.633,
+  "false_alarms": 0.082,
+  "threshold": 1.343
+ },
+ {
+  "detector": "modern_v3",
+  "set": "mllm_unseen_fair_shot",
+  "n": 800,
+  "auc": 0.912,
+  "fakes_caught": 0.78,
+  "false_alarms": 0.082,
+  "threshold": 1.343
+ },
+ {
+  "detector": "bfree_ft",
+  "set": "of_test",
+  "n": 1250,
+  "auc": 0.843,
+  "fakes_caught": 0.236,
+  "false_alarms": 0.011,
+  "threshold": 5.859
+ },
+ {
+  "detector": "bfree_ft",
+  "set": "of_wa",
+  "n": 1250,
+  "auc": 0.789,
+  "fakes_caught": 0.246,
+  "false_alarms": 0.012,
+  "threshold": 5.859
+ },
+ {
+  "detector": "bfree_ft",
+  "set": "sd_edits",
+  "n": 840,
+  "auc": 0.962,
+  "fakes_caught": 0.71,
+  "false_alarms": 0.0,
+  "threshold": 5.859
+ },
+ {
+  "detector": "bfree_ft",
+  "set": "dff",
+  "n": 300,
+  "auc": 0.829,
+  "fakes_caught": 0.393,
+  "false_alarms": 0.027,
+  "threshold": 5.859
+ },
+ {
+  "detector": "bfree_ft",
+  "set": "mllm_fair",
+  "n": 1293,
+  "auc": 0.954,
+  "fakes_caught": 0.596,
+  "false_alarms": 0.008,
+  "threshold": 5.859
+ },
+ {
+  "detector": "bfree_ft",
+  "set": "mllm_unseen_fair",
+  "n": 800,
+  "auc": 0.906,
+  "fakes_caught": 0.602,
+  "false_alarms": 0.008,
+  "threshold": 5.859
+ },
+ {
+  "detector": "bfree_ft",
+  "set": "of_test_shot",
+  "n": 1250,
+  "auc": 0.8,
+  "fakes_caught": 0.328,
+  "false_alarms": 0.016,
+  "threshold": 5.859
+ },
+ {
+  "detector": "bfree_ft",
+  "set": "mllm_fair_shot",
+  "n": 1293,
+  "auc": 0.946,
+  "fakes_caught": 0.442,
+  "false_alarms": 0.0,
+  "threshold": 5.859
+ },
+ {
+  "detector": "bfree_ft",
+  "set": "mllm_unseen_fair_shot",
+  "n": 800,
+  "auc": 0.903,
+  "fakes_caught": 0.602,
+  "false_alarms": 0.0,
+  "threshold": 5.859
+ },
+ {
+  "detector": "commfor",
+  "set": "of_test",
+  "n": 1250,
+  "auc": 0.887,
+  "fakes_caught": 0.422,
+  "false_alarms": 0.019,
+  "threshold": -2.149
+ },
+ {
+  "detector": "commfor",
+  "set": "of_wa",
+  "n": 1250,
+  "auc": 0.857,
+  "fakes_caught": 0.358,
+  "false_alarms": 0.019,
+  "threshold": -2.149
+ },
+ {
+  "detector": "commfor",
+  "set": "sd_edits",
+  "n": 840,
+  "auc": 0.704,
+  "fakes_caught": 0.164,
+  "false_alarms": 0.005,
+  "threshold": -2.149
+ },
+ {
+  "detector": "commfor",
+  "set": "dff",
+  "n": 300,
+  "auc": 0.894,
+  "fakes_caught": 0.687,
+  "false_alarms": 0.0,
+  "threshold": -2.149
+ },
+ {
+  "detector": "commfor",
+  "set": "celebdf",
+  "n": 600,
+  "auc": 0.516,
+  "fakes_caught": 0.03,
+  "false_alarms": 0.01,
+  "threshold": -2.149
+ },
+ {
+  "detector": "commfor",
+  "set": "mllm_fair",
+  "n": 1293,
+  "auc": 0.746,
+  "fakes_caught": 0.108,
+  "false_alarms": 0.005,
+  "threshold": -2.149
+ },
+ {
+  "detector": "commfor",
+  "set": "mllm_unseen_fair",
+  "n": 800,
+  "auc": 0.92,
+  "fakes_caught": 0.358,
+  "false_alarms": 0.005,
+  "threshold": -2.149
+ },
+ {
+  "detector": "commfor",
+  "set": "of_test_shot",
+  "n": 1250,
+  "auc": 0.822,
+  "fakes_caught": 0.371,
+  "false_alarms": 0.031,
+  "threshold": -2.149
+ },
+ {
+  "detector": "commfor",
+  "set": "mllm_fair_shot",
+  "n": 1293,
+  "auc": 0.681,
+  "fakes_caught": 0.095,
+  "false_alarms": 0.008,
+  "threshold": -2.149
+ },
+ {
+  "detector": "commfor",
+  "set": "mllm_unseen_fair_shot",
+  "n": 800,
+  "auc": 0.881,
+  "fakes_caught": 0.292,
+  "false_alarms": 0.008,
+  "threshold": -2.149
+ }
+]
