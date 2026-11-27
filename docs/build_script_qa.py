@@ -67,16 +67,16 @@ DEMO = [
 ]
 
 NUMBERS = [  # (item, value, source)
-    ("Small AI edits flagged (incl. unseen editor)", "95.8% - 98.0%", "system_test_summary_ft2b.csv"),
-    ("Fully AI images flagged (incl. unseen Qwen)", "64.0% - 70.7%", "system_test_summary_ft2b.csv"),
-    ("Fully AI images NOT flagged", "29.3% - 36.0%", "system_test_summary_ft2b.csv"),
-    ("Fully AI images wrongly cleared (\"no AI traces\")", "10.7% - 14.0%", "system_test_summary_ft2b.csv"),
-    ("Real photos called AI-generated", "at most 2.7%", "system_test_summary_ft2b.csv"),
-    ("Real photos given ANY AI label (edited or generated)", "at most 5.4%", "system_test_summary_ft2b.csv"),
+    ("Small AI edits flagged (incl. unseen editor)", "95.9% - 98.0%", "system_test_summary_ft2c.csv"),
+    ("Fully AI images flagged (incl. unseen Qwen)", "64.7% - 71.3%", "system_test_summary_ft2c.csv"),
+    ("Fully AI images NOT flagged", "28.7% - 35.3%", "system_test_summary_ft2c.csv"),
+    ("Fully AI images wrongly cleared (\"no AI traces\")", "10.7% - 14.0%", "system_test_summary_ft2c.csv"),
+    ("Real photos called AI-generated", "at most 2.7%", "system_test_summary_ft2c.csv"),
+    ("Real photos given ANY AI label (edited or generated)", "at most 5.3%", "system_test_summary_ft2c.csv"),
     ("Edits labelled AI-edited vs AI-generated", "SD faces 59.3% / 38.7%; unseen editor 64.9% / 30.9%",
-     "system_test_summary_ft2b.csv"),
-    ("95% margin on a 150-image share", "about 6 - 8 points (e.g. 64.0% = 56.1% - 71.2%)", "Wilson interval"),
-    ("Real photos Inconclusive", "up to 22.0%", "system_test_summary_ft2b.csv"),
+     "system_test_summary_ft2c.csv"),
+    ("95% margin on a 150-image share", "about 6 - 8 points (e.g. 64.7% = 56.8% - 71.9%)", "Wilson interval"),
+    ("Real photos Inconclusive", "up to 22.0%", "system_test_summary_ft2c.csv"),
     ("Team Gemini image, 6 versions", "6 of 6 identified as AI (mid-sem: 0 of 6)", "gemini_variants_final.json"),
     ("Edit map pixel F1, unseen editor (published -> ours)", "0.74 -> 0.88", "trufor_bench.csv"),
     ("Website screenshots, newest generators", "67% -> 57% flagged (validation)", "degradation_study.csv"),
@@ -100,7 +100,7 @@ QA = [
      "benchmark (GPT Image 2, Nano Banana 2, FLUX.2), DiffSeg30k and SD face edits."),
     ("How do you know these numbers are not bloated like before?",
      "Three things. First, one generator (Qwen Image 2.1) and one editor (HunyuanDiT) were never used in training; Qwen is "
-     "70.7% flagged. Second, we tested for shortcuts: one detector scored 0.995 just by telling PNG from JPEG, and after "
+     "71.3% flagged. Second, we tested for shortcuts: one detector scored 0.995 just by telling PNG from JPEG, and after "
      "matching size and format the fair score is 0.87. Third, a real photo and all its AI versions always stay in the "
      "same split. One honest caveat: the four-detector combination was chosen after seeing test results, so the clean "
      "check is a team-made test set, which we have not built yet."),
@@ -173,7 +173,7 @@ QA = [
     ("We only changed the hairstyle with Gemini. Why does it say AI-generated and not AI-edited?",
      "Gemini and ChatGPT do not paste a new hairstyle in; they redraw the whole photo. The detector map then finds AI "
      "traces spread across the picture (on our test even the sofa and legs), and the edit map finds no pasted patch. A "
-     "rule added on 28 Nov, checked on validation data, turns an Inconclusive reading with at least 4 of 9 AI-like "
+     "rule added on 28 Nov, chosen on validation data and confirmed on the test sets (11 more AI images flagged, 0 more real photos), turns an Inconclusive reading with at least 4 of 9 AI-like "
      "tiles into AI-generated, and the page explains that AI-edited photos can appear under AI-generated."),
     ("Does it detect face-swap deepfake videos?",
      "No. Classic face swaps are not covered by the final image system, and video is future work. We list this as a "

@@ -1,0 +1,10 @@
+set,ai_edited,ai_generated,inconclusive,no_traces
+ai_mllm_fair,0.0133,0.6333,0.2467,0.1067
+ai_openfake,0.0267,0.68,0.1667,0.1267
+ai_openfake_wa,0.06,0.6533,0.1467,0.14
+ai_unseen_qwen,0.0067,0.7067,0.18,0.1067
+edit_sd_faces,0.5933,0.3867,0.0133,0.0067
+edit_unseen_editor,0.6495,0.3093,0.0,0.0412
+gemini_user,0.0,1.0,0.0,0.0
+real_mllm,0.0267,0.0267,0.18,0.7667
+real_openfake,0.0333,0.0133,0.22,0.7333

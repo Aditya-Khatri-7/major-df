@@ -917,3 +917,10 @@ System test with 5 detectors (`system_test_ft3.csv`) vs 4 detectors (`system_tes
 - Gemini judge budget 10 -> 6 s (`config.llm_deadline_s`): the free tier was timing out, and the judge is not benchmarked.
 - Re-checked: user's images: hairstyle -> ai_generated, hair edit 2 ai_generated, hair colour / girl added / slimmed Inconclusive (with indicative map), real heavy photo no_traces, redhead ai_generated. Edge cases: 0 failures. **Demo self-check from a cold start: ALL CHECKS PASSED** (first time; on mains). 116 tests pass, ruff clean.
 - `DOCUMENTS_INDEX.md` lists these 28 Nov changes and says the end-to-end numbers predate the tile rule.
+
+## Prompt 48 (28 Nov, ~02:00): "run the full test; it should improve, not degrade"
+- `eval/system_test.py --n 150 --tag ft2c` (final system incl. tile rule; on mains, app stopped, 1,153 images). The run now also records `shaded` and `tile_rule`.
+- `eval/compare_tile_rule.py` (same run, with vs without the rule; `eval/results/tile_rule_test_comparison.csv`): **11 AI images moved Inconclusive -> AI-generated, 0 real photos**; real-photo AI-generated unchanged (1.3% / 2.7%). Without the rule the run reproduces ft2b exactly. Decision: **KEEP**.
+- Test numbers now (ft2c): fully AI flagged **64.7-71.3%** (was 64.0-70.7), OpenFake 66.7 -> 70.7, WhatsApp copies 69.3 -> 71.3, MLLM 64.0 -> 64.7, Qwen 70.7 -> 71.3; "no AI traces" on AI images unchanged at 10.7-14.0%; edits and real photos unchanged.
+- Rounding slip found and fixed: the summary CSV rounded each share to 3 places before the builders added them (e.g. 64.6 instead of 64.7). It now uses 4 places. This also corrects two published figures: edits flagged start at **95.9%** (93/97, was printed 95.8%) and real photos with any AI label are **5.3%** (8/150, was 5.4%).
+- Report (24 pp, new paragraph on the tile rule with its validation and test evidence; TOC updated), slides (slide 15 checked), notes, script, DOCUMENTS_INDEX rebuilt from ft2c. 116 tests pass, ruff clean, **demo self-check ALL CHECKS PASSED**.

@@ -34,11 +34,11 @@ ARCHITECTURE, ARCHITECTURE_v1_original_plan, DECISIONS, DEMO_CHECKLIST, FINAL_PR
 
 | Claim | Value | Result file |
 |---|---|---|
-| Small AI edits flagged (any AI label) | 95.8% - 98.0% | `eval/results/system_test_summary_ft2b.csv` |
+| Small AI edits flagged (any AI label) | 95.9% - 98.0% | `eval/results/system_test_summary_ft2c.csv` |
 | ... of which labelled AI-edited (vs AI-generated) | SD faces 59.3% (38.7%); unseen editor 64.9% (30.9%) | same |
-| Fully AI images flagged | 64.0% - 70.7% (95% intervals 56.1% - 77.4%) | same; intervals in report Table 5.5a |
+| Fully AI images flagged | 64.7% - 71.3% (95% intervals 56.8% - 77.9%) | same; intervals in report Table 5.5a |
 | Fully AI images reported "no AI traces" | 10.7% - 14.0% (95% intervals 6.7% - 20.5%) | same |
-| Real photos called AI-generated / any AI label | at most 2.7% / at most 5.4% | same |
+| Real photos called AI-generated / any AI label | at most 2.7% / at most 5.3% | same |
 | Real photos Inconclusive | up to 22.0% | same |
 | Team Gemini image, 6 versions | 6 of 6 identified as AI | `eval/results/gemini_variants_final.json` |
 | Edit map pixel F1, unseen editor | 0.74 (published) -> 0.88 (ours) | `eval/results/trufor_bench.csv` |
@@ -53,8 +53,8 @@ ARCHITECTURE, ARCHITECTURE_v1_original_plan, DECISIONS, DEMO_CHECKLIST, FINAL_PR
 
 - Detector-map rule: Inconclusive + at least 4 of 9 tiles above the tile threshold -> AI-generated. Validation only
   (`eval/results/tile_rule_check.csv`): AI caught 86.8% -> 89.6% (OpenFake), 71.3% -> 71.3% (MLLM); real photos called
-  AI-generated 2.6% -> 2.8% and 1.6% -> 1.6%. The end-to-end test numbers in section 4 were measured before this rule
-  and were not re-run.
+  AI-generated 2.6% -> 2.8% and 1.6% -> 1.6%. Re-run on the TEST sets (`eval/results/tile_rule_test_comparison.csv`):
+  11 more AI images flagged, 0 more real photos; the numbers in section 4 include the rule (run ft2c).
 - Indicative edit map (below threshold) for Inconclusive images, and "Compare with the original". Display only; they
   never change a verdict. The comparison was checked on the team's own photos, not on a dataset.
 

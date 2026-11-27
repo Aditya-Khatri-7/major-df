@@ -106,12 +106,14 @@ def main():
                 r.verdict, r.detail = "uncertain", "inconclusive"
             tru = ev.get("maps", {}).get("trufor", {})
             rows.append({"set": name, "path": p, "truth": truth, "verdict": r.verdict, "detail": r.detail,
-                         "trufor_score": tru.get("score"), "edited_area": tru.get("edited_area"), "gated": bool(gate)})
+                         "trufor_score": tru.get("score"), "edited_area": tru.get("edited_area"), "gated": bool(gate),
+                         "shaded": ev.get("maps", {}).get("detectors", {}).get("shaded"),
+                         "tile_rule": any("redrew" in n for n in r.notes)})
         print(f"done {name} ({len(items)})", flush=True)
     df = pd.DataFrame(rows)
     OUT.mkdir(parents=True, exist_ok=True)
     df.to_csv(OUT / f"system_test{'_' + a.tag if a.tag else ''}.csv", index=False)
-    tab = pd.crosstab(df.set, df.detail, normalize="index").round(3)
+    tab = pd.crosstab(df.set, df.detail, normalize="index").round(4)   # 4 places: sums of shares must not pick up rounding
     with pd.option_context("display.width", 200):
         print(tab.to_string())
     tab.to_csv(OUT / f"system_test_summary{'_' + a.tag if a.tag else ''}.csv")
