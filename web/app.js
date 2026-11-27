@@ -319,6 +319,35 @@
     } catch (_) { imgEl.alt = "Heat map unavailable"; }
   }
 
+  // Optional check: the examiner has the original photo. Many AI editors redraw the whole picture, so no edited
+  // patch can be found inside it alone; against the original, the changed parts stand out.
+  function compareSection(id) {
+    const input = h("input", { type: "file", accept: "image/jpeg,image/png,image/webp" });
+    const out = h("div", {});
+    const btn = h("button", { class: "btn secondary small", type: "button", onclick: async () => {
+      if (!input.files || !input.files[0]) { out.textContent = "Choose the original image first."; return; }
+      out.textContent = "Comparing...";
+      const fd = new FormData();
+      fd.append("file", input.files[0]);
+      try {
+        const resp = await fetch(`/jobs/${encodeURIComponent(id)}/compare`, { method: "POST", headers: authHeaders(), body: fd });
+        const j = await resp.json();
+        if (!resp.ok) throw new Error(j.detail || String(resp.status));
+        const img = h("img", { alt: "Original and submitted image with the changed regions marked" });
+        loadFigure(img, j.map_url);
+        const share = Math.round(j.changed_share * 1000) / 10;
+        out.replaceChildren(
+          h("p", { class: "lede", text: j.regions.length
+            ? `${j.regions.length} changed region(s) found, covering ${share}% of the image. They are outlined in red on the right.`
+            : "No clear difference from the original was found (after allowing for compression, resizing and cropping)." }),
+          h("figure", {}, img, h("figcaption", { text: `Left: the original, aligned to the submitted image (${j.method}). Right: the submitted image, with the regions that differ from the original shaded and boxed. This shows WHERE the two pictures differ; it does not by itself prove an AI made the change. Approximate: lighting and small shifts can add small boxes.` })));
+      } catch (e) { out.textContent = `Comparison failed: ${e.message}`; }
+    } }, "Compare");
+    return h("section", {}, h("h3", { text: "Compare with the original (optional)" }),
+      h("p", { class: "disclaimer", text: "If you have the original photo this image may have been made from, upload it to see exactly which parts were changed. Useful for AI edits that redraw the whole picture (for example Gemini or ChatGPT edits), where the edit map finds no pasted region." }),
+      h("div", { style: "display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:10px 0" }, input, btn), out);
+  }
+
   async function sendDetermination(id, label, out) {
     out.textContent = "Recording...";
     try {
@@ -387,6 +416,8 @@
           opts.sourceUrl ? h("figure", {}, h("img", { src: opts.sourceUrl, alt: "Submitted image" }), h("figcaption", { text: "Fig. 1  Submitted image." })) : null,
           h("figure", {}, cam, h("figcaption", { text: `Fig. ${opts.sourceUrl ? 2 : 1}  Regions that most influenced the manipulation network (warmer is stronger). Indicative only.` })))));
     }
+
+    if (r.modality === "image") sections.push(compareSection(r.id));
 
     const notes = (r.notes || "").split(" | ").filter(Boolean);
     if (notes.length) sections.push(h("section", {}, h("h3", { text: "Verifier notes" }), h("ul", { class: "notes" }, notes.map((n) => h("li", { text: n })))));

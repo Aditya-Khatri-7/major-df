@@ -866,3 +866,34 @@ System test with 5 detectors (`system_test_ft3.csv`) vs 4 detectors (`system_tes
 - Live API on the committed code: 24 edge cases, 0 failures. A 4,000-word text gives the coverage warning ("first 21% read") and a human-review referral.
 - Noted, not changed: the text verdict still shows "confidence 95%" even when only 21% of a long text was read. Its referral flag is set.
 - Still open: laptop on battery; port 8765 held by another program; nothing pushed; Docker and CI not run.
+
+## Prompt 41 (27 Nov): "assure me it will detect any or every AI image"
+- Answered honestly: no. Measured: fully AI images 64.0-70.7% flagged (95% range about 56-77%), 10.7-14.0% wrongly cleared; small edits 95.8-98.0% flagged; screenshots of the newest tools about 10 points worse. Gave a safe sentence for the review. No code changed.
+
+## Prompt 42 (27 Nov): "will it work on new AI images tomorrow?"
+- Answered honestly: it will catch most, not all. Unseen Qwen generator 70.7% flagged; newest tools and screenshots weaker; the team Gemini image passes. Advised testing 5-10 fresh images tonight. No code changed.
+
+## Prompt 43 (27 Nov): "run the system so I can test; which folder?"
+- App started on port 8765 (now free) and opened in the browser pane at /ui/.
+- Created `team_test_27nov/` (sub-folders ai_original, ai_whatsapp, ai_screenshot, real_phone) and `scripts/run_folder.py`, which runs every image in the folder through the app, prints the finding and a link per image, and saves results.csv. Checked with one sample (Qwen: ai_generated; 17.1 s as the first request, on battery).
+
+## Prompt 44 (28 Nov): "how is the entire pipeline working, especially the orchestrator; which docs explain the system; which can I send to faculty; give me doc"
+- Read the orchestrator, image agent v2, fusion, verifier, reflexion, report, RAG retriever, `DOCUMENTS_INDEX.md`, the audit and this log.
+- Made a shareable doc for faculty, "AI Image Forensics Agent — How the Pipeline Works and What We Changed" (claude.ai doc): summary, pipeline table, orchestrator diagram and rules, root causes and change log, measured results (only numbers from `DOCUMENTS_INDEX.md` section 4 / result files), limitations, and a document map.
+- Advice: send faculty the final report, `FAILURE_ANALYSIS_AND_RECOVERY_PLAN.md`, `PROJECT_AUDIT_26NOV.md` (+ slides and `DOCUMENTS_INDEX.md`); never `docs/legacy/` or `ForensicsAgent_Portable/`.
+- No code changed.
+
+## Prompt 45 (28 Nov): "give me this doc as word file, and where is pipeline and diagrams"
+- Added a second diagram to the doc's pipeline section: the end-to-end path (web -> API -> orchestrator -> agents -> RAG -> verifier -> report) with the image agent v2 expanded (3 versions, 4 detectors, decision value, TruFor / detector map / credentials / logo). The orchestrator diagram was already in section 3.
+- Exported the doc to `Pipeline_and_Changes_for_Faculty.docx` (245 KB, both diagrams embedded as images, 7 tables). No code changed.
+
+## Prompt 44 (28 Nov, ~00:15): user's own test. A Gemini-style edit adding a girl, and a slimmed body: "why not detected, why not shown where"
+- Readings (jobs 55903bc8, f041d270): mean detector z about 0.7 (AI threshold 1.15, clear 0.40), so Inconclusive and referred. TruFor integrity 0.45 / 0.16 (edit threshold 0.82), so no edit region. The real heavier photo (f6fb752e) came out "No AI traces" (correct).
+- On the girl image the detector map DID shade the two left tiles, where the girl is (reading 1.7).
+- Cause: these editors redraw the whole photo while keeping the layout. There is no pasted boundary for TruFor, and the image reads as only partly AI-made. Thresholds were NOT lowered for this example (that would be tuning to one image and would raise false alarms).
+- **New: "Compare with the original"** (`agents/image_agent/compare.py`; API `POST /jobs/{id}/compare`, `GET /jobs/{id}/compare-map`; a web section under every image result). It aligns the original (ORB + RANSAC homography), takes the blurred Lab colour difference with a robust threshold (median + 4 x 1.4826 MAD, at least 18), and boxes the regions.
+  - Team images: added girl boxed (hair and body; 8 regions, 11.1% of the image, some small false boxes at the lights and wall edge); slimmed body outline boxed (2 regions, 4.3%).
+  - Real photo vs its own resized JPEG-60 copy and vs a crop: 0 regions.
+  - Not measured on a dataset; labelled "approximate, shows WHERE the pictures differ, not proof an AI did it".
+- Checked in the browser on the girl case. `index.html` now cache-busts app.js and styles.css (a stale cached app.js hid the new section).
+- 3 tests added (`tests/test_compare.py`). **113 pass**, ruff clean. Script and Q&A got a demo step and a question on this case.

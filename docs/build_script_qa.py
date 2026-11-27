@@ -58,6 +58,10 @@ DEMO = [
     "Generative AI). Then team_gemini_whatsapp_copy.jpg: the credentials are stripped, but the visible Gemini sparkle is "
     "found, so it is AI-generated.",
     "text_ai_generated.txt and text_human_written.txt: expect synthetic and authentic.",
+    "If they show a photo edited by Gemini or ChatGPT (person added, clothes or body changed) and have the original: run "
+    "the edited image, then use 'Compare with the original' below the result and upload the original. It boxes what changed "
+    "(on the team's own test it boxed the added girl and the changed body outline). Say: these editors redraw the whole "
+    "picture, so without the original the detectors may only say Inconclusive.",
     "If they hand you their own image: run it. If it says Inconclusive or misses, say so plainly: about a third of fully "
     "AI images from the newest tools are not flagged, and that is on our limitations slide.",
 ]
@@ -80,7 +84,7 @@ NUMBERS = [  # (item, value, source)
     ("Gemini sparkle finder false matches", "0 of 2,852 real test photos", "watermark_detect_study.json"),
     ("Content Credentials declare AI", "GPT Image 2 91/100, Nano Banana 2 97/100, FLUX.2 and Qwen 0/100",
      "c2pa_study.json"),
-    ("Automated tests", "110 pass", "pytest, 27 Nov"),
+    ("Automated tests", "113 pass", "pytest, 28 Nov"),
     ("Time per image after warm-up (mains power)", "about 2.3 - 2.7 s", "measured 26 Nov"),
 ]
 
@@ -160,6 +164,12 @@ QA = [
      "attacks. The hardest sets are 58-61% caught at 1% false positives. Input normalisation lifted the homoglyph attack "
      "from 0.72 to 0.99. Very long texts are read in up to 8 windows of 254 tokens, so the end of a very long text is not "
      "examined."),
+    ("Your system said Inconclusive on our photo where Gemini added a person. Why can't it show the edit?",
+     "Gemini and ChatGPT edits redraw the whole photo while keeping its layout, so there is no pasted patch with a "
+     "boundary for the edit map to find, and the whole-image detectors read it as only partly AI-like (on our own test "
+     "the reading was about 0.7, under the 1.15 AI threshold, so Inconclusive and referred to a person). The detector "
+     "map still shaded the tiles where the added person is. When the original is available, 'Compare with the original' "
+     "marks exactly what changed. Without the original, this kind of edit is one of our known weak cases."),
     ("Does it detect face-swap deepfake videos?",
      "No. Classic face swaps are not covered by the final image system, and video is future work. We list this as a "
      "limitation."),

@@ -199,6 +199,38 @@ def get_detector_map(job_id: str):
     return FileResponse(path, media_type="image/png")
 
 
+@app.post("/jobs/{job_id}/compare", dependencies=PROTECTED)
+def compare_with_original(job_id: str, file: UploadFile = File(...)):
+    """Compare the job's image with an original the examiner supplies; returns where they differ."""
+    from agents.image_agent.compare import compare_images
+
+    job_dir = Path(settings.jobs_dir) / _job_id_or_404(job_id)
+    inputs = sorted(job_dir.glob("input.*"))
+    if not inputs:
+        raise HTTPException(404, "No image for this job.")
+    data = file.file.read(settings.max_image_mb * 1024 * 1024 + 1)
+    try:
+        extension = validate_image_bytes(data)
+    except InputRejected as exc:
+        raise HTTPException(exc.status, str(exc)) from exc
+    ref = job_dir / f"reference{extension}"
+    ref.write_bytes(data)
+    try:
+        res = compare_images(inputs[0], ref, job_dir / "compare_map.png")
+    except Exception as exc:
+        log_event(log, "compare_failed", level=logging.WARNING, job_id=job_id, error=str(exc))
+        raise HTTPException(422, "The two images could not be compared.") from exc
+    return {**res, "map_url": f"/jobs/{job_id}/compare-map"}
+
+
+@app.get("/jobs/{job_id}/compare-map", dependencies=PROTECTED)
+def get_compare_map(job_id: str):
+    path = Path(settings.jobs_dir) / _job_id_or_404(job_id) / "compare_map.png"
+    if not path.is_file():
+        raise HTTPException(404, "No comparison for this job.")
+    return FileResponse(path, media_type="image/png")
+
+
 @app.post("/jobs/{job_id}/correction", response_model=CorrectionResponse, dependencies=PROTECTED)
 def correct_job(job_id: str, body: CorrectionRequest):
     from evidence_store.models import set_correction
