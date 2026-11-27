@@ -897,3 +897,9 @@ System test with 5 detectors (`system_test_ft3.csv`) vs 4 detectors (`system_tes
   - Not measured on a dataset; labelled "approximate, shows WHERE the pictures differ, not proof an AI did it".
 - Checked in the browser on the girl case. `index.html` now cache-busts app.js and styles.css (a stale cached app.js hid the new section).
 - 3 tests added (`tests/test_compare.py`). **113 pass**, ruff clean. Script and Q&A got a demo step and a question on this case.
+
+## Prompt 45 (28 Nov): "what happened to the heat maps?" (edit map identical to the photo on the girl image)
+- Raw TruFor map checked: on the girl image it lights up the girl's face and hair strongly (peak 0.97; 7.4% of pixels at 0.5 or more), but the image-level integrity score is 0.45, under the 0.82 edit threshold, so the edit map drew nothing. Slimmed image: 1.3% marked. The real photo: 0% at 0.5 (peak 0.59).
+- Change: when TruFor is not over its threshold but at least 0.5% of reliable pixels reach 0.5, `v2.py` saves `hint_map.png`. The UI shows it ONLY for Inconclusive findings, captioned "Indicative edit map (below threshold) ... does NOT change the verdict", and cites the measured base rate (about 1 in 5 real photos show marks at this level, from trufor_bench.csv). An empty edit map is no longer shown as a copy of the photo; a one-line note says no region passed. API `/jobs/{id}/hint-map` and schema field `hint_map_url`.
+- Re-run: girl and slim stay Inconclusive, now with the hint map; the two real photos stay no_traces with no hint; the demo SD edit stays ai_edited with its edit map. Checked in the browser.
+- 114 tests pass, ruff clean, demo self-check findings correct.

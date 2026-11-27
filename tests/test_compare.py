@@ -49,3 +49,10 @@ def test_compare_route_404_for_unknown_job():
     from api.main import app
     c = TestClient(app)
     assert c.get(f"/jobs/{uuid.uuid4()}/compare-map").status_code == 404
+
+
+def test_hint_map_route_404_for_unknown_job():
+    from fastapi.testclient import TestClient
+
+    from api.main import app
+    assert TestClient(app).get(f"/jobs/{uuid.uuid4()}/hint-map").status_code == 404

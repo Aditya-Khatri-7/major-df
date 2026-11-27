@@ -44,6 +44,7 @@ class AnalyzeResponse(BaseModel):
     regions: list[dict] = Field(default_factory=list)           # where: boxes in relative image coordinates
     evidence_map_url: Optional[str] = None
     detector_map_url: Optional[str] = None
+    hint_map_url: Optional[str] = None
 
 
 class CorrectionRequest(BaseModel):

@@ -134,6 +134,7 @@ def _to_response(result: dict) -> AnalyzeResponse:
         findings=(report.get("forensics") or {}).get("findings") or [],
         regions=(report.get("forensics") or {}).get("regions") or [],
         evidence_map_url=(f"/jobs/{result['job_id']}/evidence-map" if (report.get("forensics") or {}).get("evidence_map_file") else None),
+        hint_map_url=(f"/jobs/{result['job_id']}/hint-map" if (report.get("forensics") or {}).get("hint_map_file") else None),
         detector_map_url=(f"/jobs/{result['job_id']}/detector-map"
                           if ((report.get("forensics") or {}).get("maps") or {}).get("detectors", {}).get("shaded", 0) > 0 else None),
     )
@@ -188,6 +189,14 @@ def get_evidence_map(job_id: str):
     path = Path(settings.jobs_dir) / _job_id_or_404(job_id) / "evidence_map.png"
     if not path.is_file():
         raise HTTPException(404, "No evidence map for this job.")
+    return FileResponse(path, media_type="image/png")
+
+
+@app.get("/jobs/{job_id}/hint-map", dependencies=PROTECTED)
+def get_hint_map(job_id: str):
+    path = Path(settings.jobs_dir) / _job_id_or_404(job_id) / "hint_map.png"
+    if not path.is_file():
+        raise HTTPException(404, "No indicative edit map for this job.")
     return FileResponse(path, media_type="image/png")
 
 

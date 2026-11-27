@@ -80,7 +80,7 @@ def build_report(state: ForensicState) -> dict:
         ],
         "evidence": [e.model_dump() for e in evidence],
         "forensics": {k: (state.get("forensics") or {}).get(k)
-                      for k in ("findings", "regions", "evidence_map_file", "detector_map_file", "maps", "c2pa")},
+                      for k in ("findings", "regions", "evidence_map_file", "detector_map_file", "hint_map_file", "maps", "c2pa")},
         "citations": citations,
         "summary": _summary(state, citations),
         "model_versions": model_versions(),

@@ -285,6 +285,14 @@ def analyse(path: str, cfg: dict, out_dir: Optional[str] = None) -> tuple[list[T
         else:
             ev["findings"].append({"id": "no_manipulated_region", "strength": "weak", "direction": "neutral",
                                    "text": f"TruFor found no manipulated region above its threshold (integrity score {t['score']:.2f})."})
+            # Below the image-level threshold TruFor can still mark a clear area (e.g. a person added by an editor that
+            # redraws the whole photo). Kept as a separate, indicative map; the UI shows it only for Inconclusive findings.
+            # trufor_bench.csv: 19.7-24.3% of real photos have >1% of pixels at this level, so it is a hint, never a verdict.
+            weak = float(((t["map"] >= 0.5) & (t["conf"] >= 0.5)).mean())
+            if weak >= 0.005:
+                hint_regions = render_evidence_map(img, t["map"], t["conf"], True, out_dir / "hint_map.png")
+                ev["hint_map_file"] = "hint_map.png"
+                ev["maps"]["trufor_hint"] = {"marked_area": round(weak, 4), "regions": len(hint_regions)}
     except Exception as exc:
         ev["findings"].append({"id": "localisation_failed", "strength": "weak", "direction": "neutral", "text": f"Localisation could not run: {type(exc).__name__}: {exc}"})
     try:

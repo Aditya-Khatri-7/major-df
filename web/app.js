@@ -257,7 +257,7 @@
   function normaliseLive(b) {
     return { id: b.job_id, modality: b.modality, verdict: b.verdict, confidence: b.confidence, fused: b.fused_score, escalate: b.escalate_to_human,
       reflexion: b.reflexion_used, notes: b.verifier_notes, tools: b.tool_verdicts, evidence: b.evidence, summary: b.summary,
-      gradcam: b.gradcam_url, evidenceMap: b.evidence_map_url, detectorMap: b.detector_map_url || null, regions: b.regions || [],
+      gradcam: b.gradcam_url, evidenceMap: b.evidence_map_url, detectorMap: b.detector_map_url || null, hintMap: b.hint_map_url || null, regions: b.regions || [],
       detail: b.verdict_detail || null, created: null, determination: null };
   }
   function normaliseStored(rec) {
@@ -270,6 +270,7 @@
       evidenceMap: (r.forensics && r.forensics.evidence_map_file) ? `/jobs/${rec.job_id}/evidence-map` : null,
       detectorMap: (r.forensics && r.forensics.detector_map_file && (((r.forensics.maps || {}).detectors || {}).shaded || 0) > 0)
         ? `/jobs/${rec.job_id}/detector-map` : null,
+      hintMap: (r.forensics && r.forensics.hint_map_file) ? `/jobs/${rec.job_id}/hint-map` : null,
       regions: (r.forensics && r.forensics.regions) || [], detail: r.verdict_detail || null };
   }
 
@@ -394,7 +395,13 @@
       let n = 1;
       const figs = [];
       if (opts.sourceUrl) figs.push(h("figure", {}, h("img", { src: opts.sourceUrl, alt: "Submitted image" }), h("figcaption", { text: `Fig. ${n++}  Submitted image.` })));
-      if (r.evidenceMap) {
+      const hint = r.detail === "inconclusive" && r.hintMap && !(r.regions || []).length;
+      if (hint) {
+        const hm = h("img", { alt: "Indicative edit map: area the localiser marks below its decision threshold" });
+        loadFigure(hm, r.hintMap);
+        figs.push(h("figure", {}, hm, h("figcaption", { text: `Fig. ${n++}  Indicative edit map (below threshold). The TruFor localiser marks this area, but its whole-image score is under the threshold for an AI-edited finding, so it does NOT change the verdict. It shows where a person should look first. About one real photo in five shows some marks at this level, so treat it as a hint only.` })));
+      }
+      if (r.evidenceMap && (r.regions || []).length) {
         const map = h("img", { alt: "Edit map: regions the localiser judges were changed" });
         loadFigure(map, r.evidenceMap);
         figs.push(h("figure", {}, map, h("figcaption", { text: `Fig. ${n++}  Edit map. Colour marks only pixels the TruFor localiser judges were edited inside the photo (probability 0.5 or more, fixed scale); numbered boxes are the largest regions. Grey: the localiser cannot judge that area. No colour: no edited region found.` })));
@@ -406,6 +413,7 @@
       }
       const wholeAi = r.detail === "ai_generated" && !(r.regions || []).length;
       sections.push(h("section", {}, h("h3", { text: "Evidence maps" }),
+        !(r.regions || []).length && !wholeAi ? h("p", { class: "disclaimer", text: "Edit map: no edited region passed the localiser's threshold, so no edit map is shown." + (hint ? " A below-threshold indication is shown instead." : "") }) : null,
         wholeAi ? h("div", { class: "cleared", style: "margin:0 0 14px", text: "Whole image AI-generated. The edit map outlines a changed region inside a real photo; this image was made by AI as a whole, so there is no single edited region to outline and the edit map stays empty. The verdict comes from the four AI-image detectors (see Instrument readings and Verifier notes)" + (r.detectorMap ? "; the detector map shows where they find it most AI-like." : "; no single part of the image stands out on its own, so no detector map is shown.") }) : null,
         h("div", { class: "figure-pair" }, figs)));
     } else if (r.gradcam) {
