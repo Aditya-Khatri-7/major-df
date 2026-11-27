@@ -44,6 +44,9 @@ class FusionResult:
 V2_TOOLS = {"image_modern", "image_modern3", "image_bfree", "image_commfor", "image_clip2"}
 
 
+TILE_RULE_MIN = 4      # shaded detector-map tiles that turn an Inconclusive image into AI-generated (eval/tile_rule_check.py)
+
+
 def fuse_image_v2(verdicts: list[ToolVerdict], cfg: dict) -> FusionResult:
     """Image pipeline v2 decision (agents/image_agent/v2.py). Thresholds in calibration.json 'image_v2'.
 
@@ -87,6 +90,15 @@ def fuse_image_v2(verdicts: list[ToolVerdict], cfg: dict) -> FusionResult:
     usable = list(det) + (["image_trufor"] if tru else [])
     res = FusionResult(fused, c["spread"], usable, {k: 1.0 for k in usable}, verdict, round(conf, 4),
                        verdict == "uncertain", False, notes, detail)
+    tiles = next((v for v in verdicts if v.tool_name == "image_tiles" and not v.error), None)
+    if tiles is not None and res.detail == "inconclusive" and int(tiles.raw_features.get("shaded", 0)) >= TILE_RULE_MIN:
+        # eval/tile_rule_check.py (validation only): Inconclusive + >= 4 of 9 tiles above t_tile -> AI-generated raises
+        # validation AI caught 86.8% -> 89.6% (OpenFake), 71.3% -> 71.3% (MLLM) while real photos called AI-generated stay
+        # 2.6% -> 2.8% and 1.6% -> 1.6% (worst-source limit 3%). Typical case: an AI editor that redrew the whole photo.
+        res.notes.append(f"AI traces spread across the picture: {tiles.raw_features['shaded']} of 9 detector-map tiles are above the "
+                         "tile threshold, although the whole-image average is not. This is typical of a photo that an AI tool redrew "
+                         "as a whole (for example a Gemini or ChatGPT edit), so the finding is AI-generated.")
+        res.fused, res.verdict, res.confidence, res.detail, res.escalate = max(res.fused or 0.0, 0.6), "synthetic", 0.5, "ai_generated", True
     wm = next((v for v in verdicts if v.tool_name == "image_watermark" and not v.error and v.raw_features.get("found")), None)
     if wm is not None and res.detail != "ai_generated":
         # eval/results/watermark_detect_study.json: 0 matches on 2,852 real and 957 other-AI test images.

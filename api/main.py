@@ -57,6 +57,15 @@ def _warm_up_image_models() -> None:
         log_event(log, "text_warmup_failed", level=logging.WARNING, error=f"{type(exc).__name__}: {exc}")
 
 
+def _warm_up_in_slot():
+    """Warm up while holding the pipeline slot. Loading TruFor briefly swaps the importable `config` module for TruFor's
+    own config.py (agents/image_agent/thirdparty._isolated); a request running at the same moment then failed with
+    "cannot import name 'settings' from 'config'" (seen 28 Nov on the first image after start). Holding the slot makes
+    the first request wait for the warm-up instead."""
+    with _pipeline_slot:
+        _warm_up_image_models()
+
+
 @asynccontextmanager
 async def lifespan(_app: FastAPI):
     """Start-up housekeeping. Never blocks the API from starting."""
@@ -66,7 +75,7 @@ async def lifespan(_app: FastAPI):
         log_event(log, "startup_purge_failed", level=logging.WARNING, error=str(exc))
     if settings.warmup_models and settings.image_pipeline == "v2":
         import threading
-        threading.Thread(target=_warm_up_image_models, name="warmup", daemon=True).start()
+        threading.Thread(target=_warm_up_in_slot, name="warmup", daemon=True).start()
     try:
         from rag.ingest import ensure_knowledge_base
         log_event(log, "knowledge_base_ready", chunks=ensure_knowledge_base())

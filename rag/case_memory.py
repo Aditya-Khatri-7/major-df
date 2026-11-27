@@ -5,6 +5,7 @@ Only tool explanations and the verdict are embedded, never the raw analysed cont
 from __future__ import annotations
 
 from agents.schemas import ForensicState
+from config import settings  # module level: a lazy import here could pick up TruFor's config.py while it loads
 from rag.store import get_cases
 
 
@@ -34,7 +35,6 @@ def add_case(state: ForensicState) -> None:
     if state["modality"] == "image":
         # Fingerprint of the picture itself, so a later upload of the same picture (or a re-shared copy) is recognised
         # (rag/image_hash.py, robustness in eval/phash_study.py). Also record which image system gave the verdict.
-        from config import settings
         meta["image_pipeline"] = settings.image_pipeline
         meta["verdict_detail"] = state.get("verdict_detail") or ""
         try:

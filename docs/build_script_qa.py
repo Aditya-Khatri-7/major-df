@@ -84,7 +84,7 @@ NUMBERS = [  # (item, value, source)
     ("Gemini sparkle finder false matches", "0 of 2,852 real test photos", "watermark_detect_study.json"),
     ("Content Credentials declare AI", "GPT Image 2 91/100, Nano Banana 2 97/100, FLUX.2 and Qwen 0/100",
      "c2pa_study.json"),
-    ("Automated tests", "113 pass", "pytest, 28 Nov"),
+    ("Automated tests", "116 pass", "pytest, 28 Nov"),
     ("Time per image after warm-up (mains power)", "about 2.3 - 2.7 s", "measured 26 Nov"),
 ]
 
@@ -170,6 +170,11 @@ QA = [
      "the reading was about 0.7, under the 1.15 AI threshold, so Inconclusive and referred to a person). The detector "
      "map still shaded the tiles where the added person is. When the original is available, 'Compare with the original' "
      "marks exactly what changed. Without the original, this kind of edit is one of our known weak cases."),
+    ("We only changed the hairstyle with Gemini. Why does it say AI-generated and not AI-edited?",
+     "Gemini and ChatGPT do not paste a new hairstyle in; they redraw the whole photo. The detector map then finds AI "
+     "traces spread across the picture (on our test even the sofa and legs), and the edit map finds no pasted patch. A "
+     "rule added on 28 Nov, checked on validation data, turns an Inconclusive reading with at least 4 of 9 AI-like "
+     "tiles into AI-generated, and the page explains that AI-edited photos can appear under AI-generated."),
     ("Does it detect face-swap deepfake videos?",
      "No. Classic face swaps are not covered by the final image system, and video is future work. We list this as a "
      "limitation."),

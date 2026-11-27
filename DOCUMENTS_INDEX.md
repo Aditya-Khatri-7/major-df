@@ -49,6 +49,15 @@ ARCHITECTURE, ARCHITECTURE_v1_original_plan, DECISIONS, DEMO_CHECKLIST, FINAL_PR
 | Gemini sparkle finder | 0 of 2,852 real test photos matched | `eval/results/watermark_detect_study.json` |
 | Text AUROC, five held-out sets | 0.957 - 0.998 | `eval/results/text_final/` |
 
+## 4b. Changes on 28 Nov (after the test numbers above were measured)
+
+- Detector-map rule: Inconclusive + at least 4 of 9 tiles above the tile threshold -> AI-generated. Validation only
+  (`eval/results/tile_rule_check.csv`): AI caught 86.8% -> 89.6% (OpenFake), 71.3% -> 71.3% (MLLM); real photos called
+  AI-generated 2.6% -> 2.8% and 1.6% -> 1.6%. The end-to-end test numbers in section 4 were measured before this rule
+  and were not re-run.
+- Indicative edit map (below threshold) for Inconclusive images, and "Compare with the original". Display only; they
+  never change a verdict. The comparison was checked on the team's own photos, not on a dataset.
+
 ## 5. Not measured (say so if asked)
 
 Language-model judges and Reflexion; whether RAG improves decisions; phone AI-mode photos; Photoshop or commercial-tool edits; a team-made locked test set; Docker build and CI on the final code; non-native English text.

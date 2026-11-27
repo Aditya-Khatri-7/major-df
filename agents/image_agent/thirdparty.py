@@ -159,14 +159,23 @@ def trufor(img_or_path) -> dict:
     if max(img.size) > MAX_TRUFOR_SIDE:
         img = img.copy()
         img.thumbnail((MAX_TRUFOR_SIDE, MAX_TRUFOR_SIDE))
+    if torch.cuda.is_available():
+        # TruFor needs about 7.5 GB at 2048 px. Memory cached by the detectors that ran just before is released first:
+        # otherwise a 16 GB laptop GPU overflows into shared RAM and one large image took 25 s instead of about 5 s
+        # (measured 28 Nov). Results are unchanged; only cached, unused blocks are freed.
+        torch.cuda.empty_cache()
     x = torch.tensor(np.asarray(img).transpose(2, 0, 1), dtype=torch.float32)[None].to(_device()) / 256.0
     with torch.no_grad():
         pred, conf, det, _ = model(x)
     logit = float(det.float().item())
-    return {"logit": logit, "score": float(torch.sigmoid(det.float()).item()),
-            "map": torch.softmax(pred[0].float(), 0)[1].cpu().numpy(),
-            "conf": torch.sigmoid(conf[0, 0].float()).cpu().numpy() if conf is not None else None,
-            "size": img.size}
+    out = {"logit": logit, "score": float(torch.sigmoid(det.float()).item()),
+           "map": torch.softmax(pred[0].float(), 0)[1].cpu().numpy(),
+           "conf": torch.sigmoid(conf[0, 0].float()).cpu().numpy() if conf is not None else None,
+           "size": img.size}
+    del x, pred, conf, det
+    if torch.cuda.is_available():
+        torch.cuda.empty_cache()          # give TruFor's working memory back before the next step
+    return out
 
 
 def trufor_logit(img_or_path) -> float:

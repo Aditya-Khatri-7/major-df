@@ -301,6 +301,9 @@ def analyse(path: str, cfg: dict, out_dir: Optional[str] = None) -> tuple[list[T
         shaded = render_detector_map(img, tiles, t_tile, out_dir / "detector_map.png")
         ev["detector_map_file"] = "detector_map.png"
         ev["maps"]["detectors"] = {"tiles": [[round(float(x), 2) for x in row] for row in tiles], "t_tile": t_tile, "shaded": shaded}
+        verdicts.append(ToolVerdict(tool_name="image_tiles", modality="image", score=min(1.0, shaded / 9), confidence=0.5,
+                                    explanation=f"Detector map: {shaded} of 9 tiles above the tile threshold ({t_tile}).",
+                                    raw_features={"shaded": int(shaded), "t_tile": t_tile}))
     except Exception as exc:
         ev["findings"].append({"id": "detector_map_failed", "strength": "weak", "direction": "neutral", "text": f"Detector map could not be drawn: {type(exc).__name__}."})
     try:

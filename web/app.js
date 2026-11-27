@@ -25,11 +25,12 @@
     image_trufor: ["Manipulation localiser", "TruFor (CVPR 2023): where in the photo, with a reliability map"],
     image_edit: ["Edit localiser (legacy)", "Trained on Stable Diffusion face inpainting"],
     image_provenance: ["Content Credentials", "C2PA declaration embedded in the file"],
+    image_tiles: ["Detector map", "how many of the 9 tiles the four detectors find AI-like"],
     image_watermark: ["Visible watermark", "Gemini sparkle logo in the bottom-right corner"],
   };
   const DETAIL_WORD = { ai_generated: "AI-generated", ai_edited: "AI-edited", no_traces: "No AI traces found", inconclusive: "Inconclusive", declared_ai: "AI-generated (declared)" };
   const DETAIL_SUB = {
-    ai_generated: "AI-generation traces found in the image",
+    ai_generated: "AI-generation traces found in the image. AI editors such as Gemini or ChatGPT redraw the whole picture, so an AI-edited photo can also appear here",
     ai_edited: "A manipulated region was localised inside the image; see the evidence map",
     no_traces: "None of the detectors found AI traces. This is not proof of authenticity: unseen generators and very small edits can be missed",
     inconclusive: "The evidence does not support a firm conclusion, or the answer changes when the image is re-shared",

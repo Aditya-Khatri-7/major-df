@@ -78,6 +78,23 @@ def test_provenance_with_hash_mismatch_is_inconclusive_and_referred():
     assert any("signed hash" in n for n in r.notes)
 
 
+def _tiles(n):
+    return ToolVerdict(tool_name="image_tiles", modality="image", score=n / 9, confidence=0.5, explanation="",
+                       raw_features={"shaded": n, "t_tile": 1.6})
+
+
+def test_many_shaded_tiles_turn_inconclusive_into_ai_generated():
+    r = run(det("image_modern", 1.0, 1.2, 1.1), det("image_bfree", 0, 0, 0), tru(0.1, False), _tiles(4))
+    assert (r.verdict, r.detail) == ("synthetic", "ai_generated")
+    assert r.escalate and any("redrew" in n for n in r.notes)
+
+
+def test_few_tiles_or_clear_images_are_unchanged():
+    assert run(det("image_modern", 1.0, 1.2, 1.1), det("image_bfree", 0, 0, 0), tru(0.1, False), _tiles(3)).detail == "inconclusive"
+    clean = run(det("image_modern", -1.0, -0.5, -0.8), det("image_bfree", 0.0, 0.1, -0.2), tru(0.1, False), _tiles(5))
+    assert clean.detail == "no_traces"                      # the rule only acts on Inconclusive readings
+
+
 def test_calibration_decide_matches_fusion():
     from training.calibrate_image_v2 import decide
     cases = [((3.0, 2.6, 3.1), (-1, -1, -1), 0.1, 0.0), ((3.0, 0.0, 2.5), (-1, -1, -1), 0.1, 0.0),
