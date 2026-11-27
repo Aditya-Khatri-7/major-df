@@ -903,3 +903,8 @@ System test with 5 detectors (`system_test_ft3.csv`) vs 4 detectors (`system_tes
 - Change: when TruFor is not over its threshold but at least 0.5% of reliable pixels reach 0.5, `v2.py` saves `hint_map.png`. The UI shows it ONLY for Inconclusive findings, captioned "Indicative edit map (below threshold) ... does NOT change the verdict", and cites the measured base rate (about 1 in 5 real photos show marks at this level, from trufor_bench.csv). An empty edit map is no longer shown as a copy of the photo; a one-line note says no region passed. API `/jobs/{id}/hint-map` and schema field `hint_map_url`.
 - Re-run: girl and slim stay Inconclusive, now with the hint map; the two real photos stay no_traces with no hint; the demo SD edit stays ai_edited with its edit map. Checked in the browser.
 - 114 tests pass, ruff clean, demo self-check findings correct.
+
+## Prompt 46 (28 Nov): "we changed hair colour, why didn't it check that?" (bearded man, case f57e08c5)
+- It did check. Inconclusive and referred (detectors: SwinV2 -0.18 / 0.35, B-Free 1.43, CommFor 1.39; mean under 1.15). TruFor integrity 0.52 (threshold 0.82). The new indicative edit map marks exactly the recoloured hair and beard (9.0% of the image). The verdict is unchanged (not tuned to this image).
+- Bug found in the user's screenshot: the "Recent cases" list showed "AUTHENTIC" for a no_traces image (it used the text verdict words). It now stores and shows the image finding ("No AI traces found", "Inconclusive", ...); old entries fall back to image-safe words. Cache-bust bumped. While testing I overwrote the browser-pane history list, then restored the user's 6 cases from the evidence store.
+- 114 tests pass.

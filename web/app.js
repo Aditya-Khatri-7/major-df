@@ -181,7 +181,10 @@
       ol.append(h("li", {}, h("button", { type: "button", onclick: () => openStored(c.id) },
         h("span", { class: "h-id", text: `Case ${c.id.slice(0, 8).toUpperCase()}` }),
         h("span", { class: "h-meta", text: `${c.modality === "text" ? "Text" : "Image"} - ${fmtDate(c.ts)}` }),
-        h("span", { class: `chip h-verdict ${c.verdict || "neutral"}`, text: VERDICT_WORD[c.verdict] || "Pending" }))));
+        // images never say "authentic": use the image finding words; older entries without a detail fall back safely
+        h("span", { class: `chip h-verdict ${c.detail ? DETAIL_CLASS[c.detail] : (c.verdict || "neutral")}`,
+          text: c.detail ? DETAIL_WORD[c.detail]
+            : (c.modality === "image" ? { synthetic: "AI traces", authentic: "No AI traces", uncertain: "Inconclusive" }[c.verdict] : VERDICT_WORD[c.verdict]) || "Pending" }))));
     }
   }
 
@@ -235,7 +238,7 @@
       let body = null;
       try { body = await resp.json(); } catch (_) { /* non-JSON error */ }
       if (!resp.ok) { const [t, d] = describeFailure(resp.status, body && typeof body.detail === "string" ? body.detail : ""); showError(t, d); return; }
-      pushHistory({ id: body.job_id, ts: new Date().toISOString(), modality: body.modality, verdict: body.verdict });
+      pushHistory({ id: body.job_id, ts: new Date().toISOString(), modality: body.modality, verdict: body.verdict, detail: body.verdict_detail || null });
       renderReport(normaliseLive(body), { sourceUrl: modality === "image" ? imageUrl : null });
     } catch (err) {
       showError("Cannot reach the service", "Check that the server is running and try again.");
