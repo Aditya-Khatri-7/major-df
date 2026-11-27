@@ -858,3 +858,11 @@ System test with 5 detectors (`system_test_ft3.csv`) vs 4 detectors (`system_tes
 - `.gitignore`: *.crdownload, Word lock files, `major project docs submitted/` (local copies, not source), `.claude/settings.local.json`.
 - Checks: **110 tests pass**, ruff clean, demo self-check 10 of 10 findings correct. Timing failed only on battery (Gemini PNG 15.2 s, first AI text 10.6 s). Port 8765 is still held by another program (`updater\server.py`).
 - Committed and tagged `final-v2` (local only, not pushed).
+
+## Prompt 40 (27 Nov): "are you sure everything is fine now?"
+- Re-checked the tagged release (`final-v2`, commit 21a88e1). The working tree is clean.
+- 110 tests pass, ruff clean, all 33 files in `MODEL_MANIFEST.sha256` verify.
+- Report: no broken fields; 5.4% and Table 5.5a present. Slides: "110 tests". Script: up to date. The remaining uses of "confidence" in the report and slides are generic design wording, not image percentages.
+- Live API on the committed code: 24 edge cases, 0 failures. A 4,000-word text gives the coverage warning ("first 21% read") and a human-review referral.
+- Noted, not changed: the text verdict still shows "confidence 95%" even when only 21% of a long text was read. Its referral flag is set.
+- Still open: laptop on battery; port 8765 held by another program; nothing pushed; Docker and CI not run.
