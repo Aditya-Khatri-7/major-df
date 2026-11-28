@@ -3,7 +3,7 @@
     python docs/build_final_report.py   -> Final_Report_Agentic_RAG_Digital_Forensics.docx (+ docs/figures/*.png)
 
 Rule: every number about the image system is read from a saved result file at build time, never typed by hand:
-    eval/results/system_test_summary_ft2c.csv, system_test_ft2c.csv  end-to-end test, final system incl. input checks
+    eval/results/system_test_summary_ft2d.csv, system_test_ft2d.csv  end-to-end test, final system incl. input checks
     eval/results/system_test_summary_ft1b.csv                      the same test with 3 detectors (for the comparison)
     eval/results/candidates/summary.csv                            per-detector benchmark (fixed thresholds)
     eval/results/trufor_bench.csv                                  heatmap / edit-localisation test
@@ -66,9 +66,9 @@ def wilson(p, n, z=1.96):
 
 
 def load():
-    s2 = pd.read_csv(RES / "system_test_summary_ft2c.csv", index_col=0)
+    s2 = pd.read_csv(RES / "system_test_summary_ft2d.csv", index_col=0)
     s1 = pd.read_csv(RES / "system_test_summary_ft1b.csv", index_col=0)
-    rows2 = pd.read_csv(RES / "system_test_ft2c.csv")
+    rows2 = pd.read_csv(RES / "system_test_ft2d.csv")
     bench = pd.read_csv(RES / "candidates" / "summary.csv")
     tru = pd.read_csv(RES / "trufor_bench.csv")
     clip = json.loads((RES / "clip_probe.json").read_text()) if (RES / "clip_probe.json").exists() else None
@@ -613,7 +613,7 @@ def build(D):
     n_fake = int(tr[~tr.set.str.startswith("real")].changed_by_rule.sum())
     n_real = int(tr[tr.set.str.startswith("real")].changed_by_rule.sum())
     w.p(f"The results above include one late rule for photos that an AI tool redrew as a whole (for example a Gemini or "
-        f"ChatGPT edit of a phone photo): when the reading is Inconclusive but at least 4 of the 9 detector-map tiles are above "
+        f"ChatGPT edit of a phone photo): when the reading is Inconclusive but at least 3 of the 9 detector-map tiles are above "
         f"the tile threshold, the finding becomes AI-generated and is still referred to a person. The rule was chosen on "
         f"validation data only (eval/results/tile_rule_check.csv) and then checked on these test sets in the same run with and "
         f"without it (eval/results/tile_rule_test_comparison.csv): it moved {n_fake} AI images from Inconclusive to "

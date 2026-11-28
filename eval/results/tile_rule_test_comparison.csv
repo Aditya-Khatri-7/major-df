@@ -1,8 +1,8 @@
 set,n,changed_by_rule,ai_label_without,ai_label_with,ai_generated_without,ai_generated_with,no_traces
-ai_mllm_fair,150,1,0.64,0.647,0.627,0.633,0.107
-ai_openfake,150,6,0.667,0.707,0.64,0.68,0.127
-ai_openfake_wa,150,3,0.693,0.713,0.633,0.653,0.14
-ai_unseen_qwen,150,1,0.707,0.713,0.7,0.707,0.107
+ai_mllm_fair,150,2,0.64,0.653,0.627,0.64,0.107
+ai_openfake,150,10,0.667,0.733,0.64,0.707,0.127
+ai_openfake_wa,150,4,0.693,0.72,0.633,0.66,0.14
+ai_unseen_qwen,150,2,0.707,0.72,0.7,0.713,0.107
 edit_sd_faces,150,0,0.98,0.98,0.387,0.387,0.007
 edit_unseen_editor,97,0,0.959,0.959,0.309,0.309,0.041
 gemini_user,6,0,1.0,1.0,1.0,1.0,0.0

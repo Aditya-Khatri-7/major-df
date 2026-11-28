@@ -84,13 +84,13 @@ def _tiles(n):
 
 
 def test_many_shaded_tiles_turn_inconclusive_into_ai_generated():
-    r = run(det("image_modern", 1.0, 1.2, 1.1), det("image_bfree", 0, 0, 0), tru(0.1, False), _tiles(4))
+    r = run(det("image_modern", 1.0, 1.2, 1.1), det("image_bfree", 0, 0, 0), tru(0.1, False), _tiles(3))
     assert (r.verdict, r.detail) == ("synthetic", "ai_generated")
     assert r.escalate and any("redrew" in n for n in r.notes)
 
 
 def test_few_tiles_or_clear_images_are_unchanged():
-    assert run(det("image_modern", 1.0, 1.2, 1.1), det("image_bfree", 0, 0, 0), tru(0.1, False), _tiles(3)).detail == "inconclusive"
+    assert run(det("image_modern", 1.0, 1.2, 1.1), det("image_bfree", 0, 0, 0), tru(0.1, False), _tiles(2)).detail == "inconclusive"
     clean = run(det("image_modern", -1.0, -0.5, -0.8), det("image_bfree", 0.0, 0.1, -0.2), tru(0.1, False), _tiles(5))
     assert clean.detail == "no_traces"                      # the rule only acts on Inconclusive readings
 

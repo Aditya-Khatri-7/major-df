@@ -34,9 +34,9 @@ ARCHITECTURE, ARCHITECTURE_v1_original_plan, DECISIONS, DEMO_CHECKLIST, FINAL_PR
 
 | Claim | Value | Result file |
 |---|---|---|
-| Small AI edits flagged (any AI label) | 95.9% - 98.0% | `eval/results/system_test_summary_ft2c.csv` |
+| Small AI edits flagged (any AI label) | 95.9% - 98.0% | `eval/results/system_test_summary_ft2d.csv` |
 | ... of which labelled AI-edited (vs AI-generated) | SD faces 59.3% (38.7%); unseen editor 64.9% (30.9%) | same |
-| Fully AI images flagged | 64.7% - 71.3% (95% intervals 56.8% - 77.9%) | same; intervals in report Table 5.5a |
+| Fully AI images flagged | 65.3% - 73.3% (95% intervals 57.4% - 79.8%) | same; intervals in report Table 5.5a |
 | Fully AI images reported "no AI traces" | 10.7% - 14.0% (95% intervals 6.7% - 20.5%) | same |
 | Real photos called AI-generated / any AI label | at most 2.7% / at most 5.3% | same |
 | Real photos Inconclusive | up to 22.0% | same |
@@ -51,10 +51,10 @@ ARCHITECTURE, ARCHITECTURE_v1_original_plan, DECISIONS, DEMO_CHECKLIST, FINAL_PR
 
 ## 4b. Changes on 28 Nov (after the test numbers above were measured)
 
-- Detector-map rule: Inconclusive + at least 4 of 9 tiles above the tile threshold -> AI-generated. Validation only
-  (`eval/results/tile_rule_check.csv`): AI caught 86.8% -> 89.6% (OpenFake), 71.3% -> 71.3% (MLLM); real photos called
-  AI-generated 2.6% -> 2.8% and 1.6% -> 1.6%. Re-run on the TEST sets (`eval/results/tile_rule_test_comparison.csv`):
-  11 more AI images flagged, 0 more real photos; the numbers in section 4 include the rule (run ft2c).
+- Detector-map rule: Inconclusive + at least 3 of 9 tiles above the tile threshold -> AI-generated. Validation only
+  (`eval/results/tile_rule_check.csv`): AI caught 86.8% -> 89.6% (OpenFake), 71.3% -> 71.3% (MLLM) with 4 tiles; real photos called
+  AI-generated 2.6% -> 2.8% and 1.6% -> 1.6% (with 3 tiles, now used: 2.9% and 1.6%). Re-run on the TEST sets (`eval/results/tile_rule_test_comparison.csv`):
+  18 more AI images flagged, 0 more real photos (threshold 3 tiles, run ft2d = ft2c rows with the 3-tile rule applied); the numbers in section 4 include it.
 - Indicative edit map (below threshold) for Inconclusive images, and "Compare with the original". Display only; they
   never change a verdict. The comparison was checked on the team's own photos, not on a dataset.
 

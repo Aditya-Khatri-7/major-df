@@ -80,6 +80,6 @@ ruff check .
 
 ## Limits (be honest in the report)
 Detection is probabilistic. Measured on unseen images: small AI edits are flagged 96-98% of the time, fully AI-generated
-images 64-71%, and 11-14% of AI images are wrongly reported as "no AI traces"; the newest generators and website
+images 65-73%, and 11-14% of AI images are wrongly reported as "no AI traces"; the newest generators and website
 screenshots are the main weakness. Classic face swaps are not covered by the v2 image detectors. Not in scope: legal
 chain-of-custody, load testing, prompt-injection red-teaming beyond the input-as-data hardening.

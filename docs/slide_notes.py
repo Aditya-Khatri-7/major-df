@@ -9,7 +9,7 @@ Used by docs/build_final_slides.py, and by docs/apply_slide_notes.py to update a
 
 NOTES = {
     2: "Outline. The box on the right is the one-line honest status of the final system: strong on small AI edits "
-       "(95.9 to 98.0 percent flagged), about two thirds of fully AI images flagged (64.7 to 71.3 percent), and very few "
+       "(95.9 to 98.0 percent flagged), about two thirds of fully AI images flagged (65.3 to 73.3 percent), and very few "
        "real photos called AI-generated (at most 2.7 percent). The system never says a file is authentic; the best it "
        "says is 'no AI traces found'.",
 
@@ -36,7 +36,7 @@ NOTES = {
        "combines tools, cites retrieved knowledge and checks disagreement before answering. On the right is our own "
        "evidence of that gap: at mid-semester the old face-swap system called all 6 versions of our Gemini image real, "
        "and resizing the same image moved its score anywhere from 0.09 to 0.50. The SWOT keeps the main weakness "
-       "visible: 28.7 to 35.3 percent of fully AI images are still not flagged.",
+       "visible: 26.7 to 34.7 percent of fully AI images are still not flagged.",
 
     7: "The main objective and the seven sub-objectives with honest status. The image pipeline is marked 'done, "
        "rebuilt' because the mid-semester version was replaced. Two items carry a caveat on purpose: evaluation is "
@@ -86,7 +86,7 @@ NOTES = {
 
     15: "The final system end to end, through the real app, on images it never saw: 150 per set, 97 for the unseen "
         "editor. Small AI edits: 95.9 to 98.0 percent flagged, including an editor held out of training. Fully AI "
-        "images: 64.7 to 71.3 percent flagged, including Qwen, a generator never seen. Real photos: at most 2.7 "
+        "images: 65.3 to 73.3 percent flagged, including Qwen, a generator never seen. Real photos: at most 2.7 "
         "percent called AI-generated, at most 5.3 percent given any AI label (edited or generated), and up to 22.0 percent "
         "Inconclusive. With 150 images per set, each share is uncertain by about 6 to 8 points. The weakness: 10.7 to 14.0 percent of fully "
         "AI images still pass as 'no AI traces'. Our own Gemini image: 6 of 6 versions now identified as AI, the "
@@ -109,7 +109,7 @@ NOTES = {
         "And a caching bug had scored one model as two; it was fixed and the two result files removed.",
 
     18: "Conclusion. The system is end to end for text and images, rebuilt for current AI images and edits. Small edits "
-        "95.9 to 98.0 percent flagged with a map; fully AI images 64.7 to 71.3 percent flagged; at most 2.7 percent of "
+        "95.9 to 98.0 percent flagged with a map; fully AI images 65.3 to 73.3 percent flagged; at most 2.7 percent of "
         "real photos called AI. The limitations are on the slide in our own words: about a third of fully AI images "
         "are not flagged, website screenshots cost about 10 points on the newest generators, classic face swaps are "
         "not covered, and the four-detector choice was made after seeing test results, so the team's own test set is "

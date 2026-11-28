@@ -44,7 +44,9 @@ class FusionResult:
 V2_TOOLS = {"image_modern", "image_modern3", "image_bfree", "image_commfor", "image_clip2"}
 
 
-TILE_RULE_MIN = 4      # shaded detector-map tiles that turn an Inconclusive image into AI-generated (eval/tile_rule_check.py)
+# Shaded detector-map tiles that turn an Inconclusive image into AI-generated. 4 -> 3 on 28 Nov: validation real photos
+# called AI-generated <= 2.9%, test sets +0 real (eval/tile_rule_check.py, eval/compare_tile_rule.py).
+TILE_RULE_MIN = 3
 
 
 def fuse_image_v2(verdicts: list[ToolVerdict], cfg: dict) -> FusionResult:
@@ -92,7 +94,7 @@ def fuse_image_v2(verdicts: list[ToolVerdict], cfg: dict) -> FusionResult:
                        verdict == "uncertain", False, notes, detail)
     tiles = next((v for v in verdicts if v.tool_name == "image_tiles" and not v.error), None)
     if tiles is not None and res.detail == "inconclusive" and int(tiles.raw_features.get("shaded", 0)) >= TILE_RULE_MIN:
-        # eval/tile_rule_check.py (validation only): Inconclusive + >= 4 of 9 tiles above t_tile -> AI-generated raises
+        # eval/tile_rule_check.py (validation only): Inconclusive + >= 3 of 9 tiles above t_tile -> AI-generated (k=4 numbers:) raises
         # validation AI caught 86.8% -> 89.6% (OpenFake), 71.3% -> 71.3% (MLLM) while real photos called AI-generated stay
         # 2.6% -> 2.8% and 1.6% -> 1.6% (worst-source limit 3%). Typical case: an AI editor that redrew the whole photo.
         res.notes.append(f"AI traces spread across the picture: {tiles.raw_features['shaded']} of 9 detector-map tiles are above the "

@@ -1,6 +1,6 @@
 """Does the detector-map rule (agents/fusion.TILE_RULE_MIN) help or hurt on the TEST sets?
 
-Reads eval/results/system_test_ft2c.csv (final system WITH the rule; column tile_rule marks images the rule changed),
+Reads eval/results/system_test_ft2d.csv (final system WITH the rule; column tile_rule marks images the rule changed),
 rebuilds the same run WITHOUT the rule (those images go back to Inconclusive), and compares per set.
 
 Keep rule only if:  every real-photo set stays at or below 3% AI-generated (the calibration limit), AND
@@ -18,7 +18,7 @@ RES = Path(__file__).resolve().parents[1] / "eval" / "results"
 
 
 def main():
-    d = pd.read_csv(RES / "system_test_ft2c.csv")
+    d = pd.read_csv(RES / "system_test_ft2d.csv")
     without = d.detail.where(~d.tile_rule.astype(bool), "inconclusive")
     rows = []
     for name, g in d.groupby("set"):
