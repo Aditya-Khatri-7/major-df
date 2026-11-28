@@ -924,3 +924,12 @@ System test with 5 detectors (`system_test_ft3.csv`) vs 4 detectors (`system_tes
 - Test numbers now (ft2c): fully AI flagged **64.7-71.3%** (was 64.0-70.7), OpenFake 66.7 -> 70.7, WhatsApp copies 69.3 -> 71.3, MLLM 64.0 -> 64.7, Qwen 70.7 -> 71.3; "no AI traces" on AI images unchanged at 10.7-14.0%; edits and real photos unchanged.
 - Rounding slip found and fixed: the summary CSV rounded each share to 3 places before the builders added them (e.g. 64.6 instead of 64.7). It now uses 4 places. This also corrects two published figures: edits flagged start at **95.9%** (93/97, was printed 95.8%) and real photos with any AI label are **5.3%** (8/150, was 5.4%).
 - Report (24 pp, new paragraph on the tile rule with its validation and test evidence; TOC updated), slides (slide 15 checked), notes, script, DOCUMENTS_INDEX rebuilt from ft2c. 116 tests pass, ruff clean, **demo self-check ALL CHECKS PASSED**.
+
+## Prompt 49 (28 Nov): "analyse, check and fix the bugs found in this chat"
+Fixed, with tests (118 pass, ruff clean):
+1. **A partly read long text showed high confidence** ("authentic 95%" with 21% read). The verifier now caps confidence at the share read and refers the case to a person. Live: a 4,000-word text gives confidence 0.23 with a referral.
+2. **Hint-map threshold did not match the statistic in its caption.** The caption cites real photos with more than 1% of pixels marked, but the code showed hints from 0.5%. Now 1%. The user's girl / hair-colour images still get hints (7.4% / 9.0%); the real photo gets none.
+3. **The "strongest instrument" line could name the tile count or the logo finder.** It now names a detector.
+4. **"Compare with the original" accepted unrelated pictures** and drew boxes everywhere. It now returns same_scene=false when no points match and the pictures clearly differ; the UI says so. Checked: the user's edits vs their original still compare (8 and 2 regions); an unrelated portrait is refused.
+- Live re-check: all demo findings correct, 24 edge cases 0 failures. Timing checks failed only because the laptop was on battery (GPU 285 MHz). Plug in before the demo.
+- Still open (not code bugs): port 8765 conflict with another program; case memory holds test runs (user's decision); Docker / CI never run; judge and Reflexion unmeasured.

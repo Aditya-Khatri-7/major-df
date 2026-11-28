@@ -97,5 +97,8 @@ def compare_images(suspect_path, reference_path, out_path) -> dict:
     cv2.putText(side, "submitted: changed regions", (sus.shape[1] + 10, 30), cv2.FONT_HERSHEY_SIMPLEX, 0.9, (0, 0, 0), 1)
     Path(out_path).parent.mkdir(parents=True, exist_ok=True)
     cv2.imwrite(str(out_path), side)
+    # no feature match AND the typical pixel already differs clearly (median Lab difference) -> not the same picture
+    same_scene = not (method == "resize" and (changed > 0.25 or med > 20.0))
     return {"method": method, "changed_share": round(changed, 4), "regions": regions, "threshold": round(t, 1),
+            "same_scene": same_scene,
             "map_file": Path(out_path).name}

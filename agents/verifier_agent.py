@@ -76,6 +76,14 @@ def run_verifier(state: ForensicState) -> dict:
         verdict, confidence, escalate, detail = "uncertain", 0.0, True, ("inconclusive" if modality == "image" else detail)
         notes.insert(0, gate)                  # first note: the referral box on the web page shows it
 
+    # Long text read only partly (classifier window limit): a 4,000-word text read to 21% showed "confidence 95%" (27 Nov).
+    cov = next((v.raw_features.get("coverage") for v in state["tool_verdicts"] if v.tool_name == "text_dl" and not v.error), None)
+    if modality == "text" and cov is not None and cov < 0.9 and verdict != "uncertain":
+        confidence = min(confidence, round(cov, 2))
+        escalate = True
+        notes.append(f"Only about {cov:.0%} of this long text was read by the classifier; confidence is capped at that share "
+                     "and the rest should be checked by a person.")
+
     for ev in state.get("retrieved_evidence", []):
         # Unconfirmed earlier examination of the SAME content (picture fingerprint or exact text): report any change of
         # answer openly. This is the consistency check behind the "same image, different answer" complaint.

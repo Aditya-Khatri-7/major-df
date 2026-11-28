@@ -341,6 +341,7 @@
         const img = h("img", { alt: "Original and submitted image with the changed regions marked" });
         loadFigure(img, j.map_url);
         const share = Math.round(j.changed_share * 1000) / 10;
+        if (j.same_scene === false) { out.textContent = "These two images do not appear to show the same scene (no matching points), so no comparison is shown. Upload the original this image was made from."; return; }
         out.replaceChildren(
           h("p", { class: "lede", text: j.regions.length
             ? `${j.regions.length} changed region(s) found, covering ${share}% of the image. They are outlined in red on the right.`

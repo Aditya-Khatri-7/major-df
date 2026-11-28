@@ -56,3 +56,23 @@ def test_hint_map_route_404_for_unknown_job():
 
     from api.main import app
     assert TestClient(app).get(f"/jobs/{uuid.uuid4()}/hint-map").status_code == 404
+
+
+def test_unrelated_pictures_are_not_compared(tmp_path):
+    rng = np.random.default_rng(3)
+    Image.fromarray(rng.integers(0, 255, (600, 400, 3), dtype=np.uint8)).save(tmp_path / "a.png")
+    Image.new("RGB", (400, 600), (30, 120, 200)).save(tmp_path / "b.png")
+    r = compare_images(tmp_path / "a.png", tmp_path / "b.png", tmp_path / "map.png")
+    assert r["same_scene"] is False
+
+
+def test_partly_read_long_text_caps_confidence_and_refers():
+    from agents.schemas import ToolVerdict
+    from agents.verifier_agent import run_verifier
+    tv = [ToolVerdict(tool_name="text_dl", modality="text", score=0.02, confidence=0.95, explanation="x",
+                      raw_features={"coverage": 0.21})]
+    out = run_verifier({"modality": "text", "input_ref": " ".join(["word"] * 4000), "tool_verdicts": tv,
+                        "retrieved_evidence": [], "retries": 0, "job_id": "j"})
+    if out["final_verdict"] != "uncertain":
+        assert out["final_confidence"] <= 0.21 and out["escalate_to_human"]
+        assert "Only about 21%" in out["verifier_notes"]

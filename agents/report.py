@@ -44,7 +44,8 @@ def _summary(state: ForensicState, citations: list[str]) -> str:
     detail = state.get("verdict_detail")
     if detail in ("ai_generated", "no_traces", "inconclusive"):      # whole-image question: the edit localiser is not the evidence
         detectors = [v for v in detectors if v.tool_name != "image_trufor"] or detectors
-    strongest = max(detectors, key=lambda v: v.confidence, default=None)
+    named = [v for v in detectors if v.tool_name not in ("image_tiles", "image_watermark")] or detectors
+    strongest = max(named, key=lambda v: v.confidence, default=None)
     if strongest:
         parts.append(f"Strongest instrument reading: {strongest.explanation}")
     cov = next((v.raw_features.get("coverage") for v in state["tool_verdicts"] if v.tool_name == "text_dl" and not v.error), None)
