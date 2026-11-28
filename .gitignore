@@ -44,6 +44,7 @@ Agentic_RAG_Digital_Forensics_Synopsis_Report.docx
 Project Presentation Template.pptx
 
 ForensicsAgent_Portable/
+ForensicsAgent_Portable_OLD_5Oct/
 third_party/
 
 # downloads, Word lock files, local submission copies (not source)
@@ -51,3 +52,7 @@ third_party/
 ~$*
 major project docs submitted/
 .claude/settings.local.json
+
+# personal team test photos: never publish
+team_test_27nov/*
+!team_test_27nov/README.txt

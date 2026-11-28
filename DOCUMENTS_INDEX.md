@@ -28,7 +28,7 @@ Which documents describe the final system (release tag `final-v2`, 27 Nov 2026),
 Everything in `docs/legacy/` (moved there on 27 Nov 2026, each file marked SUPERSEDED). It describes the face-swap / Grad-CAM / EfficientNet system:
 ARCHITECTURE, ARCHITECTURE_v1_original_plan, DECISIONS, DEMO_CHECKLIST, FINAL_PROJECT_REPORT, HOW_IT_WORKS, MODELS, PROGRESS_REPORT, RESULTS_AND_PRESENTATION, STRESS_TEST_FINDINGS, TRAINING_GUIDE, WORKLOG, and the mid-semester script and Q&A.
 
-`ForensicsAgent_Portable/` (not in git) is the OLD 5 Oct system. Do not demo from it.
+`ForensicsAgent_Portable/` (not in git) was rebuilt on 28 Nov with the final system (guide: `SHOWCASE_GUIDE.docx` inside it). `ForensicsAgent_Portable_OLD_5Oct/` is the old system: do not demo from it.
 
 ## 4. Where each headline number comes from
 

@@ -86,6 +86,19 @@ def training_rows() -> pd.DataFrame:
     return df.reset_index(drop=True)
 
 
+def _pico(split: str) -> pd.DataFrame:
+    """Pico-Banana-400K pairs (real Flickr photo + Nano-Banana edit), same size and JPEG quality for both.
+    Split by pair, fixed by id: 80 % train, 10 % val, 10 % test (test is never read here)."""
+    base = ROOT / "data" / "raw" / "pico_banana"
+    rows = []
+    for r in json.loads((base / "pairs.json").read_text(encoding="utf-8")):
+        k = r["id"] % 10
+        if split == ("test" if k == 9 else "val" if k == 8 else "train"):
+            for d, lbl in (("real", 0), ("edit", 1)):
+                rows.append({"path": str(base / d / f"{r['id']:05d}.jpg"), "label": lbl, "source": f"pico_{split}"})
+    return pd.DataFrame(rows)
+
+
 def validation_rows() -> pd.DataFrame:
     parts = []
     m = IMG / "mllm_split.csv"
@@ -251,6 +264,7 @@ def main():
     ap.add_argument("--tag", default="", help="output to models/detector_ft/<backbone><tag> (keeps earlier runs)")
     ap.add_argument("--shot-prob", type=float, default=0.0, help="share of training images damaged as a website screenshot")
     ap.add_argument("--val-shot", action="store_true", help="validate on every image as given AND as a website screenshot")
+    ap.add_argument("--pico", action="store_true", help="add Pico-Banana real/edit pairs")
     a = ap.parse_args()
     torch.manual_seed(0)
     dev = "cuda"
@@ -259,6 +273,9 @@ def main():
     cls, size, resize_short = BACKBONES[a.backbone]
 
     tr, va = training_rows(), validation_rows()
+    if a.pico:
+        tr = pd.concat([tr, _pico("train")], ignore_index=True)
+        va = pd.concat([va, _pico("val")], ignore_index=True)
     if a.val_shot:
         va = pd.concat([va.assign(shot=0), va.assign(shot=1, source=va.source + "_shot")], ignore_index=True)
     print("train sources:\n", tr.groupby(["source", "label"]).size().to_string(), flush=True)

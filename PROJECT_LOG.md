@@ -939,3 +939,38 @@ Fixed, with tests (118 pass, ruff clean):
 - Tile rule 4 -> 3, checked first: test rows of ft2c (`shaded` column) give 0 more real photos and more AI on every AI set; validation real photos <= 2.9% (limit 3%); k=2 would give real MLLM 3.3%, rejected. Caveat: k chosen after seeing test rows, so slight selection bias (validation also passes).
 - ft2d = ft2c rows with the 3-tile rule applied (exact: the rule acts only on non-gated Inconclusive rows after fusion). `compare_tile_rule.py`: 18 AI images gained, 0 real. Fully AI flagged now **65.3-73.3%** (OpenFake 73.3, WhatsApp 72.0, MLLM 65.3, Qwen 72.0); "no AI traces" on AI images unchanged at 10.7-14.0%; real photos unchanged.
 - Report, slides, notes, script, index and README rebuilt from ft2d; 118 tests pass; ruff clean. Live: pose edit -> ai_generated, hairstyle ai_generated, girl Inconclusive, both real photos no_traces. Demo findings all correct (timing failed on battery only).
+
+## Prompt 51 (28 Nov): "read all chats in this project, tell where our model fails and what we can do"
+- Looked at the other chat transcripts by script (user messages, up to the last 25 per chat and shortened, plus the last two long failure-related replies per chat; NOT every line), the end of this log, DOCUMENTS_INDEX, the 26 Nov audit, and the ft2d summary.
+- Answered with the failure list and a plan. Noted: `team_test_27nov/` holds only its README (no fresh team images there); PROJECT_AUDIT_26NOV.md still shows pre-final numbers and statuses.
+- No code changed.
+
+## Prompt 52 (28 Nov): "I added images (some AI, some real); your test"
+- `scripts/run_folder.py team_test_27nov`, 7 images, on battery, no code or threshold change. Results: `team_test_27nov/results.csv`.
+- 3 Gemini PNGs: declared_ai (Content Credentials, valid). WhatsApp 11.57 PM and the sitting-photo JPG: no_traces. WhatsApp 12.01 and 12.05 AM: inconclusive.
+- Labels removed (re-saved as JPEG 90): 3 of 3 still ai_generated. Mean detector z: pose 0.60 (flagged only by the 3-tile rule), hair 1.20 (just over 1.15), suit 1.54.
+- Ground truth is INFERRED (Gemini sparkle / credentials; mirror readings match the log's slim and added-girl cases); not yet confirmed by the user. On that basis: real 2 of 2 no_traces; mirror AI edits 0 of 2 flagged, 0 wrongly cleared.
+- NOT a fresh test: several pictures were examined on 28 Nov before, and the 3-tile rule was changed after the pose edit. Do not quote as accuracy.
+- Found: on the real sitting photo the verifier notes say earlier examinations "of the same content" gave 'synthetic', now 'authentic'. Those cases have a different file hash (06d4364... vs 5ade584...): a look-alike picture (the hairstyle edit case) matched by fingerprint. Wording is misleading and uses 'authentic'. Not fixed yet.
+
+## Prompt 53 (28 Nov): "your readings are correct; why is the model not more capable?"
+- The user confirmed the ground truth of all 7 images in Prompt 52. On these: real 2 of 2 no_traces; AI 3 of 5 flagged (via credentials; also 3 of 3 with credentials removed), 2 of 5 Inconclusive, 0 cleared.
+- Explained the likely causes, separating measured readings from hypotheses. No code changed.
+
+## Prompt 54 (28 Nov): "update the portable folder for another laptop, with one good doc (not report / synopsis)"
+- Old folder kept as `ForensicsAgent_Portable_OLD_5Oct/` (added to .gitignore; it contains the old .env). New `ForensicsAgent_Portable/` (6.9 GB): portable Python 3.12 (CPU torch) + timm, opencv, c2pa, yacs and their dependencies copied from this laptop (no downloads), git-tracked app code, the final models, offline model cache, knowledge base rebuilt (46 chunks), empty case history then filled only by the demo samples. API keys blanked; no team photos or old cases copied.
+- Test (this laptop, CPU, offline settings, own model cache): demo_check findings 10 of 10 correct; timing checks fail (images 38-83 s in the mains run; texts 1-2 s); peak app memory 13.8-14.1 GB. Light mode: 4 samples correct, peak 10.0 GB. Known: image warm-up logs an AutoImageProcessor ImportError; later requests work.
+- CHECK_SETUP.bat passes; START_DEMO_LIGHT.bat tested on a spare port (wait line swapped for ping in the automated run): app, UI and a saved case answered.
+- `SHOWCASE_GUIDE.docx` (setup, demo plan, pipeline, changes, results, script, Q&A) built from the script/Q&A and faculty pipeline docs with old ft2b numbers updated to ft2d. `BACKUP_CASES.html` opens saved demo cases. docs/ holds the slides and the guide (no report, no synopsis).
+- NOT done: no test on the other laptop; guide layout not checked in Word.
+
+## Prompt 55 (28 Nov): "the other laptop has 16 GB"
+- Advised START_DEMO_LIGHT.bat (measured peak 10.0 GB on the main laptop, 4 samples). Not yet tested on the other laptop.
+
+## Prompt 56 (28 Nov, ~11:56): "do you need more datasets? download them and train"
+- Free disk 808 GB; laptop on battery. Looked up public datasets (web search; dataset pages read by a fetch agent). Candidate: apple Pico-Banana-400K (real Open Images photos + Nano-Banana edits, CC BY-NC-ND 4.0, size not stated). GPT-Image-Edit-1.5M: repo 4.53 TB, originals not stated to be real. julienlucas set: 3.12 GB, no pairs.
+- Nothing downloaded or trained yet; waiting for the user to approve the download.
+
+## Prompts 57-59 (28 Nov): download approved; push to GitHub
+- Pico-Banana download: first try 0 pairs (Flickr HTTP 429); switched to Open Images storage; that run was stopped when the app session ended. Nothing trained yet.
+- Push to the public repo Aditya-Khatri-7/major-df was blocked by the permission classifier (sensitive information). Committed locally only.
